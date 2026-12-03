@@ -58,7 +58,7 @@ A browser window asks you to sign in to GitHub the first time.
 
    ```toml
    ANTHROPIC_API_KEY = "sk-ant-...your key..."
-   APP_PASSWORD = "a password you will give Abhishek"
+   APP_PASSWORD = "a password you will give your stakeholder"
    ```
 
 5. Click **Deploy**. The first build takes 2-5 minutes.
@@ -78,7 +78,7 @@ app restarts.
 
 ## 5. Share
 
-Send Abhishek the link, and the password in a separate message.
+Send your stakeholder the link, and the password in a separate message.
 
 ## Good to know
 
