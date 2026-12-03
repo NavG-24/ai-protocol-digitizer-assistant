@@ -15,6 +15,10 @@ MODELS = {"fast": "claude-haiku-5-5",     # cheap passes over a whole document
 # USD per million tokens (input, output), from Anthropic's published pricing.
 PRICES = {"claude-haiku-5-5": (0.10, 0.50), "claude-opus-5-5": (4.00, 20.00)}
 
+# Models the user can pick for the careful reading; the first is the default.
+CHOICES = {MODELS["strong"]: "Claude Opus 5.5 (default)",
+           MODELS["fast"]: "Claude Haiku 5.5 (cheaper, accuracy not tested)"}
+
 _clients = {}
 
 
@@ -66,6 +70,16 @@ def client():
     return _clients[key]
 
 
+def model_for(tier):
+    """Model id for a tier. The sidebar setting (st.session_state["model"]) only changes the
+    "strong" tier; the cheap page search always uses the fast model."""
+    if tier != "strong":
+        return MODELS[tier]
+    import streamlit as st
+    picked = st.session_state.get("model")
+    return picked if picked in CHOICES else MODELS[tier]
+
+
 def cost(model, usage):
     """Approximate USD cost of one call."""
     price_in, price_out = PRICES[model]
@@ -88,7 +102,7 @@ def call_json(tier, content, schema, max_tokens=8000, effort="low", system=None)
     """Ask for output that must match a JSON schema. content is a list of blocks
     (text and/or PDF). Returns (text of the JSON, cost)."""
     import json  # noqa: F401  (callers parse the text)
-    model = MODELS[tier]
+    model = model_for(tier)
     kwargs = dict(model=model, max_tokens=max_tokens,
                   output_config={"effort": effort,
                                  "format": {"type": "json_schema", "schema": schema}},
@@ -104,7 +118,7 @@ def call_json(tier, content, schema, max_tokens=8000, effort="low", system=None)
 
 def call_text(tier, system, messages, max_tokens=4000, effort="low"):
     """Plain chat answer. system may be a string or a list of blocks. Returns (text, cost)."""
-    model = MODELS[tier]
+    model = model_for(tier)
     with _explain_errors():
         response = client().messages.create(model=model, max_tokens=max_tokens,
                                             output_config={"effort": effort},
