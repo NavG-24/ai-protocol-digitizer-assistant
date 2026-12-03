@@ -1,7 +1,7 @@
 """The one place that talks to the language model.
 
 Every model call in the app goes through call_json() or call_text(), so switching
-provider (for example to a Fortrea-approved Azure-hosted model) means editing only
+provider (for example to an enterprise Azure OpenAI deployment) means editing only
 this file: change the client, the model names, the prices and the two functions."""
 
 import base64
