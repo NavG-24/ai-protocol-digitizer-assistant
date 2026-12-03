@@ -53,7 +53,7 @@
     "protocol_version": {
       "value": "Amendment 1 (Global), version 2.0",
       "page": 2,
-      "source_text": "Amendment Number: Amendment 1 (Global)\nProtocol Version: 2.0",
+      "source_text": "Amendment Number: Amendment 1 (Global) Protocol Version: 2.0",
       "confidence": "high",
       "method": "llm",
       "verified": true

@@ -1,0 +1,528 @@
+{
+  "name": "NCT04736199",
+  "design": {
+    "objectives": [
+      {
+        "level": "primary",
+        "text": "To determine if darolutamide in addition to ADT is superior to placebo plus ADT by improving rPFS in participants with mHSPC",
+        "endpoints": [
+          {
+            "text": "rPFS assessed by central review based on RECIST v. 1.1 criteria for soft tissue metastases and PCWG3 criteria for bone metastases",
+            "page": 30,
+            "source_text": "rPFS assessed by central review based on",
+            "verified": true
+          }
+        ],
+        "page": 30,
+        "source_text": "To determine if darolutamide in addition to ADT is",
+        "verified": true
+      },
+      {
+        "level": "secondary",
+        "text": "To evaluate efficacy of darolutamide in addition to ADT compared to placebo plus ADT by improving OS, time to progress to CRPC, time to initiation of subsequent anti-cancer therapy, time to PSA progression, and undetectable PSA rates",
+        "endpoints": [
+          {
+            "text": "OS – key secondary endpoint",
+            "page": 30,
+            "source_text": "OS – key secondary endpoint",
+            "verified": true
+          },
+          {
+            "text": "Time to CRPC",
+            "page": 30,
+            "source_text": "Time to CRPC",
+            "verified": true
+          },
+          {
+            "text": "Time to initiation of subsequent anti-cancer therapy",
+            "page": 30,
+            "source_text": "Time to initiation of subsequent anti-cancer",
+            "verified": true
+          },
+          {
+            "text": "Time to PSA progression",
+            "page": 30,
+            "source_text": "Time to PSA progression",
+            "verified": true
+          },
+          {
+            "text": "PSA undetectable rates (<0.2 ng/mL)",
+            "page": 30,
+            "source_text": "PSA undetectable rates (<0.2 ng/mL)",
+            "verified": true
+          }
+        ],
+        "page": 30,
+        "source_text": "To evaluate efficacy of darolutamide in addition to",
+        "verified": true
+      },
+      {
+        "level": "secondary",
+        "text": "To estimate the participant's quality of life benefit of darolutamide in addition to ADT compared to placebo plus ADT by improving symptomatic time to pain progression",
+        "endpoints": [
+          {
+            "text": "Time to pain progression (BPI-SF)",
+            "page": 30,
+            "source_text": "Time to pain progression (BPI-SF)",
+            "verified": true
+          }
+        ],
+        "page": 30,
+        "source_text": "To estimate the participant’s quality of life benefit of",
+        "verified": true
+      },
+      {
+        "level": "secondary",
+        "text": "To assess the safety of darolutamide in addition to ADT compared to placebo plus ADT in participants with mHSPC",
+        "endpoints": [
+          {
+            "text": "AE assessments using NCI CTCAE (v.5.0)",
+            "page": 30,
+            "source_text": "AE assessments using NCI CTCAE (v.5.0)",
+            "verified": true
+          }
+        ],
+        "page": 30,
+        "source_text": "To assess the safety of darolutamide in addition to",
+        "verified": true
+      },
+      {
+        "level": "exploratory",
+        "text": "To further evaluate efficacy of darolutamide in addition to ADT compared to placebo plus ADT by progression-free survival 2 as assessed by the investigator (PFS2)",
+        "endpoints": [
+          {
+            "text": "PFS2 as assessed by the investigator, time from randomization to clinical, biochemical, or radiological disease progression under first subsequent anti-cancer therapy or death, whichever occurs first",
+            "page": 30,
+            "source_text": "Progression-free survival 2 (PFS2) as assessed",
+            "verified": true
+          }
+        ],
+        "page": 30,
+        "source_text": "To further evaluate efficacy of darolutamide in",
+        "verified": true
+      },
+      {
+        "level": "exploratory",
+        "text": "To estimate the participant's quality of life benefit by improving time to first SSE",
+        "endpoints": [
+          {
+            "text": "Time to symptomatic skeletal event, defined as time from date of randomization to the date of first SSE",
+            "page": 30,
+            "source_text": "Time to symptomatic skeletal event, defined as",
+            "verified": true
+          }
+        ],
+        "page": 30,
+        "source_text": "placebo plus ADT by improving time to first SSE",
+        "verified": true
+      },
+      {
+        "level": "exploratory",
+        "text": "To investigate tumor and circulating biomarkers and changes in tumor molecular status in ctDNA related to response and resistance to darolutamide",
+        "endpoints": [
+          {
+            "text": "Alterations of markers related to prostate cancer and androgen receptor inhibition such as AR alterations, AR splice variants (e.g. AR V7), PTEN loss",
+            "page": 30,
+            "source_text": "Alterations of markers related to prostate",
+            "verified": true
+          }
+        ],
+        "page": 30,
+        "source_text": "To investigate tumor* and circulating biomarkers",
+        "verified": true
+      },
+      {
+        "level": "exploratory",
+        "text": "To further investigate the study drug and similar drugs and pathomechanisms deemed relevant to cancer and associated health problems",
+        "endpoints": [
+          {
+            "text": "Various biomarkers (e.g. diagnostic, safety, pharmacodynamic, monitoring, or potentially predictive biomarkers)",
+            "page": 30,
+            "source_text": "Various biomarkers (e.g. diagnostic, safety,",
+            "verified": true
+          }
+        ],
+        "page": 30,
+        "source_text": "To further investigate the study drug and similar",
+        "verified": true
+      },
+      {
+        "level": "exploratory",
+        "text": "To estimate the participant's quality of life benefit by improving time to deterioration in FACT-P total score",
+        "endpoints": [
+          {
+            "text": "Time to deterioration in FACT-P total score",
+            "page": 30,
+            "source_text": "Time to deterioration in FACT-P total score",
+            "verified": true
+          }
+        ],
+        "page": 30,
+        "source_text": "improving time to deterioration in FACT-P total score",
+        "verified": true
+      },
+      {
+        "level": "exploratory",
+        "text": "To estimate the benefit by improving time to first prostate cancer-related invasive procedures",
+        "endpoints": [
+          {
+            "text": "Time to first prostate cancer-related invasive procedure (double-blind period), from randomization to first procedure",
+            "page": 30,
+            "source_text": "Time to first prostate cancer-related invasive",
+            "verified": true
+          }
+        ],
+        "page": 30,
+        "source_text": "To estimate the benefit of darolutamide in addition",
+        "verified": true
+      }
+    ],
+    "eligibility": [
+      {
+        "category": "inclusion",
+        "number": "1",
+        "text": "Written informed consent obtained. Capable of giving signed informed consent as described in Appendix 1 which includes compliance with the requirements and restrictions listed in the ICF and in this protocol.",
+        "page": 37,
+        "source_text": "1. Written informed consent obtained.",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "2",
+        "text": "Males ≥18 years of age.",
+        "page": 37,
+        "source_text": "2. Males ≥18 years of age.",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "3",
+        "text": "Histologically or cytologically confirmed adenocarcinoma of prostate.",
+        "page": 37,
+        "source_text": "3. Histologically or cytologically confirmed adenocarcinoma of prostate.",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "4",
+        "text": "Documented metastatic disease by conventional imaging method either by a positive 99mTc-phosphonate bone scan, or soft tissue or visceral metastases, by contrast-enhanced abdominal/pelvic/chest CT or MRI assessed by central review. Participants with baseline 'superscan' are ineligible. Metastatic disease defined as malignant lesions in bone scan or measurable lymph nodes above aortic bifurcation (short axis ≥15 mm) or soft tissue/visceral lesions (long axis ≥10 mm) per RECIST 1.1. Regional lymph node metastases only (N1) not eligible; only M1a, M1b and/or M1c per NCCN eligible.",
+        "page": 37,
+        "source_text": "4. Documented metastatic disease by conventional imaging method either by a positive",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "5",
+        "text": "Started ADT (LHRH agonist/antagonist or orchiectomy) with or without first generation anti–androgen, but not earlier than 12 weeks before randomization. For participants receiving LHRH agonists, treatment in combination with a first generation anti–androgen for at least 14 days prior to randomization is recommended.",
+        "page": 38,
+        "source_text": "5. Started ADT (LHRH agonist/antagonist or orchiectomy) with or without first generation",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "6",
+        "text": "First generation anti–androgen must be discontinued at least 1 day before study treatment start.",
+        "page": 38,
+        "source_text": "6. First generation anti–androgen must be discontinued at least 1 day before study treatment",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "7",
+        "text": "Eastern Cooperative Oncology Group (ECOG) Performance Status (PS) of 0, 1 or 2.",
+        "page": 38,
+        "source_text": "7. Eastern Cooperative Oncology Group (ECOG) Performance Status (PS) of 0, 1 or 2.",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "8",
+        "text": "Blood counts at Screening: hemoglobin ≥9.0 g/dL, ANC ≥1.5x10^9/L, platelet count ≥100x10^9/L (no growth factor within 4 weeks or blood transfusion within 7 days of screening hematology sample).",
+        "page": 38,
+        "source_text": "8. Blood counts at Screening: hemoglobin ≥9.0 g/dL, absolute neutrophil count ≥1.5x109/L,",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "9",
+        "text": "Screening ALT and AST ≤1.5 x ULN, total bilirubin ≤1.5 x ULN, creatinine ≤2.0 x ULN (for Canada: ALT and AST ≤1.5 x ULN, total bilirubin ≤1.5 x ULN).",
+        "page": 38,
+        "source_text": "9. Screening values of serum alanine aminotransferase (ALT) and aspartate aminotransferase",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "10",
+        "text": "Sexually active male participants must agree to use condoms and refrain from sperm donation, and/or their female partners of reproductive potential to use effective birth control, during treatment and for 4 weeks after the last dose of study drug.",
+        "page": 38,
+        "source_text": "10. Sexually active male participants must agree to use condoms as an effective barrier",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "11",
+        "text": "For Canada: At Screening eGFR ≥30 mL/min/1.73 m2 (CKD-EPI formula).",
+        "page": 38,
+        "source_text": "11. For Canada: At Screening; estimated glomerular filtration rate (eGFR)",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "1",
+        "text": "Pathological finding consistent with small cell, ductal or neuroendocrine carcinoma of the prostate.",
+        "page": 38,
+        "source_text": "1. Pathological finding consistent with small cell, ductal or neuroendocrine carcinoma of the",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "2",
+        "text": "Known brain/leptomeningeal metastases. Note: Brain CT/MRI scan should be performed only in case of symptoms.",
+        "page": 38,
+        "source_text": "2. Known brain/ leptomeningeal metastases",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "3",
+        "text": "Prior treatment with: LHRH agonist/antagonists started >12 weeks before randomization except neoadjuvant and/or adjuvant therapy ≤24 months and completed ≥12 months prior to randomization; second-generation AR inhibitors (enzalutamide, darolutamide, apalutamide or other investigational AR inhibitors); CYP17 inhibitor such as abiraterone acetate or oral ketoconazole as anti-cancer treatment; chemotherapy including docetaxel or immunotherapy for prostate cancer; systemic corticosteroid >10 mg prednisone equivalent/day within 28 days prior to randomization; radiopharmaceuticals; any other anti-cancer treatment for prostate cancer, excluding local therapies and ADT.",
+        "page": 38,
+        "source_text": "3. Prior treatment with:",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "4",
+        "text": "Treatment with radiotherapy (EBRT, brachytherapy) within 2 weeks before randomization.",
+        "page": 39,
+        "source_text": "4. Treatment with radiotherapy (external beam radiation therapy [EBRT], brachytherapy)",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "5",
+        "text": "Known hypersensitivity to any of the study drugs, study drug classes, or excipients in the formulation of the study drugs.",
+        "page": 39,
+        "source_text": "5. Known hypersensitivity to any of the study drugs, study drug classes, or excipients in the",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "6",
+        "text": "Contraindication to iodinated CT and gadolinium chelate MRI intravenous contrast agent(s).",
+        "page": 39,
+        "source_text": "6. Contraindication to iodinated CT and gadolinium chelate MRI intravenous contrast",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "7",
+        "text": "Any prior malignancy (other than adequately treated basal cell or squamous cell skin cancer, superficial bladder cancer, or any other cancer in situ currently in complete remission) within 5 years prior to randomization.",
+        "page": 39,
+        "source_text": "7. Any prior malignancy (other than adequately treated basal cell or squamous cell skin",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "8",
+        "text": "Active viral hepatitis (HBsAg reactive or detectable HBV DNA, or HCV RNA detected), known HIV infection with detectable viral load, or chronic liver disease with a need of treatment. No testing required unless mandated by local authority.",
+        "page": 39,
+        "source_text": "8. An active viral hepatitis (defined as Hepatitis B surface antigen [HBsAg] reactive or",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "9",
+        "text": "Had any of the following within 6 months before randomization: stroke, myocardial infarction, severe/unstable angina pectoris, coronary/peripheral artery bypass graft, congestive heart failure (NYHA Class III or IV).",
+        "page": 39,
+        "source_text": "9. Had any of the following within 6 months before randomization: stroke, myocardial",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "10",
+        "text": "Uncontrolled hypertension as indicated by a resting systolic BP ≥160 mmHg or diastolic BP ≥100 mmHg despite medical management.",
+        "page": 39,
+        "source_text": "10. Uncontrolled hypertension as indicated by a resting systolic BP ≥ 160 mmHg or diastolic",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "11",
+        "text": "A gastrointestinal (GI) disorder or procedure which is expected to interfere significantly with absorption of study drug.",
+        "page": 39,
+        "source_text": "11. A gastrointestinal (GI) disorder or procedure which is expected to interfere significantly",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "12",
+        "text": "Previous (within 28 days before start of study drug or 5 half-lives of the previous investigational treatment, whichever is longer) or concomitant participation in another clinical study with investigational medicinal product(s).",
+        "page": 39,
+        "source_text": "12. Previous (within 28 days before the start of study drug or 5 half–lives of the",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "13",
+        "text": "Any other serious or unstable illness, or medical, social, or psychological condition that could jeopardize safety and/or compliance or interfere with participation or evaluation of results.",
+        "page": 39,
+        "source_text": "13. Any other serious or unstable illness, or medical, social, or psychological condition, that",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "14",
+        "text": "Inability to swallow oral medications.",
+        "page": 39,
+        "source_text": "14. Inability to swallow oral medications.",
+        "verified": true
+      }
+    ],
+    "interventions": [
+      {
+        "name": "Darolutamide",
+        "role": "investigational",
+        "type": "drug",
+        "dose": "600 mg (2 tablets of 300 mg), total daily dose 1200 mg",
+        "route": "Oral",
+        "frequency": "Twice daily with food",
+        "page": 31,
+        "source_text": "Darolutamide 600 mg (2 tablets of 300 mg) twice daily with food, equivalent to a total",
+        "verified": true
+      },
+      {
+        "name": "Placebo",
+        "role": "placebo",
+        "type": "drug",
+        "dose": "Matched tablets (2 tablets)",
+        "route": "Oral",
+        "frequency": "Twice daily with food",
+        "page": 31,
+        "source_text": "Placebo darolutamide matched tablets in appearance, twice daily with food",
+        "verified": true
+      },
+      {
+        "name": "Androgen deprivation therapy (ADT)",
+        "role": "background",
+        "type": "other",
+        "dose": "Investigator's choice (LHRH agonist/antagonists or orchiectomy), per local prescribing information",
+        "route": "As per local prescribing information",
+        "frequency": "Continuous basis",
+        "page": 41,
+        "source_text": "investigator’s choice (LHRH agonist/antagonists or orchiectomy) as standard therapy, not",
+        "verified": true
+      }
+    ],
+    "arms": [
+      {
+        "name": "Darolutamide + ADT",
+        "type": "investigational",
+        "description": "Darolutamide 600 mg twice daily with food plus ADT",
+        "interventions": [
+          "Darolutamide",
+          "Androgen deprivation therapy (ADT)"
+        ],
+        "page": 31,
+        "source_text": "Darolutamide 600 mg (2 tablets of 300 mg) twice daily with food, equivalent to a total",
+        "verified": true
+      },
+      {
+        "name": "Placebo + ADT",
+        "type": "placebo control",
+        "description": "Placebo matched tablets twice daily with food plus ADT",
+        "interventions": [
+          "Placebo",
+          "Androgen deprivation therapy (ADT)"
+        ],
+        "page": 31,
+        "source_text": "Placebo darolutamide matched tablets in appearance, twice daily with food",
+        "verified": true
+      }
+    ],
+    "epochs": [
+      {
+        "name": "Screening",
+        "type": "screening",
+        "description": "Up to 28-day screening period",
+        "page": 16,
+        "source_text": "After an up to 28-day screening period, participants who satisfy all eligibility criteria (see",
+        "verified": true
+      },
+      {
+        "name": "Treatment",
+        "type": "blinded treatment",
+        "description": "Double-blind study drug until radiological progression, unacceptable toxicity or withdrawal",
+        "page": 31,
+        "source_text": "The study will comprise 4 consecutive periods: Screening, Treatment, Active Follow–up, and",
+        "verified": true
+      },
+      {
+        "name": "Active Follow-up",
+        "type": "follow-up",
+        "description": "Clinic visits for approximately 1 year after discontinuation of study drug",
+        "page": 17,
+        "source_text": "After discontinuation of study drug, participants will enter the Active Follow-up period where",
+        "verified": true
+      },
+      {
+        "name": "Long-term (survival) Follow-up",
+        "type": "long-term follow-up",
+        "description": "Telephone contact for survival",
+        "page": 31,
+        "source_text": "Long–term (survival) Follow–up.",
+        "verified": true
+      },
+      {
+        "name": "Open-label phase",
+        "type": "open label treatment",
+        "description": "Open-label darolutamide offered after positive primary analysis and unblinding",
+        "page": 31,
+        "source_text": "assessment for darolutamide considering feedback from the study Steering Committee and/or",
+        "verified": true
+      }
+    ],
+    "design": {
+      "model": "parallel",
+      "blinding": "double blind",
+      "randomized": true,
+      "planned_enrollment": 665,
+      "healthy_volunteers": false,
+      "page": 31,
+      "source_text": "Approximately 665 participants who meet the eligibility criteria including confirmation of",
+      "verified": true
+    },
+    "pages_read": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      29,
+      30,
+      31,
+      35,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+    ]
+  },
+  "reviewed": []
+}

@@ -1,0 +1,103 @@
+{
+  "name": "NCT04701983",
+  "fields": {
+    "full_title": {
+      "value": "Randomized, double-blind, placebo-controlled, parallel-group Phase 3 study to evaluate the efficacy, safety, and tolerability of SAR440340/REGN3500/itepekimab (anti-IL-33 mAb) in patients with moderate-to-severe chronic obstructive pulmonary disease (COPD)",
+      "page": 1,
+      "source_text": "Randomized, double-blind, placebo-controlled, parallel-group Phase 3 study to evaluate the efficacy, safety, and tolerability of SAR440340/REGN3500/itepekimab (anti-IL-33 mAb) in patients with moderate-to-severe chronic obstructive pulmonary disease (COPD)",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "short_title": {
+      "value": "Study to assess the efficacy, safety, and tolerability of SAR440340/REGN3500/itepekimab in chronic obstructive pulmonary disease (COPD) (AERIFY-1)",
+      "page": 1,
+      "source_text": "Study to assess the efficacy, safety, and tolerability of SAR440340/REGN3500/itepekimab in chronic obstructive pulmonary disease (COPD) (AERIFY-1)",
+      "confidence": "high",
+      "acronym": "AERIFY-1",
+      "method": "llm",
+      "verified": true
+    },
+    "sponsor_protocol_number": {
+      "value": "EFC16750",
+      "page": 1,
+      "source_text": "Protocol number: EFC16750",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "nct_number": {
+      "value": "NCT04701983",
+      "page": 1,
+      "source_text": "NCT04701983",
+      "confidence": "high",
+      "method": "rule",
+      "verified": true
+    },
+    "other_ids": {
+      "value": "EudraCT: 2020-001818-38; IND: 134401",
+      "page": 1,
+      "source_text": "EudraCT: \n2020-001818-38",
+      "confidence": "high",
+      "method": "rule",
+      "verified": true
+    },
+    "sponsor_name": {
+      "value": "Sanofi-Aventis Recherche & Développement",
+      "page": 1,
+      "source_text": "Sponsor name: Sanofi-Aventis Recherche & Développement",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "protocol_version": {
+      "value": "Amended Clinical Trial Protocol 02 (Amendment 02), version 1.0 (electronic 2.0)",
+      "page": 2,
+      "source_text": "Amended Clinical Trial Protocol 02 All 27 September 2023, version 1.0 (electronic 2.0)",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "protocol_date": {
+      "value": "27-Sep-2023",
+      "page": 1,
+      "source_text": "Date: 27-Sep-2023",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "study_phase": {
+      "value": "Phase 3",
+      "page": 1,
+      "source_text": "Study phase: Phase 3",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "indication": {
+      "value": "Moderate-to-severe chronic obstructive pulmonary disease (COPD) in former smokers",
+      "page": 1,
+      "source_text": "in patients with moderate-to-severe chronic obstructive pulmonary disease (COPD)",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "investigational_products": {
+      "value": "itepekimab (SAR440340/REGN3500)",
+      "page": 1,
+      "source_text": "Compound number (INN/Trademark): SAR440340/REGN3500 itepekimab",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "primary_objective": {
+      "value": "Evaluate the efficacy of itepekimab compared with placebo on the annualized rate of acute moderate-or-severe COPD exacerbations in former smokers with moderate-to-severe COPD",
+      "page": 38,
+      "source_text": "Evaluate the efficacy of itepekimab compared with placebo on the annualized rate of acute moderate-or-severe COPD exacerbations in former smokers with moderate-to-severe COPD",
+      "confidence": "low",
+      "method": "llm",
+      "verified": false
+    }
+  },
+  "reviewed": []
+}

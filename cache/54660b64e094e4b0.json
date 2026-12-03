@@ -1,0 +1,941 @@
+{
+  "name": "NCT04701983",
+  "pages": [
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "soa": {
+    "study": "SAR440340/REGN3500-EFC16750 - itepekimab (Amended Clinical Trial Protocol 02)",
+    "visits": [
+      {
+        "visit": "Visit 1A",
+        "period": "Screening",
+        "timing": "Week -5 to -3",
+        "window": "",
+        "page": 21
+      },
+      {
+        "visit": "Visit 1B",
+        "period": "Screening (Run-in)",
+        "timing": "Week -2 (recommended)",
+        "window": "",
+        "page": 21
+      },
+      {
+        "visit": "Visit 2",
+        "period": "Randomization/Baseline",
+        "timing": "Week 0",
+        "window": "",
+        "page": 21
+      },
+      {
+        "visit": "Visit 3",
+        "period": "Interventional treatment period",
+        "timing": "Week 2",
+        "window": "±3 days",
+        "page": 21
+      },
+      {
+        "visit": "Visit 4",
+        "period": "Interventional treatment period",
+        "timing": "Week 4",
+        "window": "±3 days",
+        "page": 21
+      },
+      {
+        "visit": "Visit 5",
+        "period": "Interventional treatment period",
+        "timing": "Week 6 (phone if home IMP administration)",
+        "window": "±3 days",
+        "page": 21
+      },
+      {
+        "visit": "Visit 6",
+        "period": "Interventional treatment period",
+        "timing": "Week 8",
+        "window": "±3 days",
+        "page": 21
+      },
+      {
+        "visit": "Visit 7",
+        "period": "Interventional treatment period",
+        "timing": "Week 10 (phone if home IMP administration)",
+        "window": "±3 days",
+        "page": 21
+      },
+      {
+        "visit": "Visit 8",
+        "period": "Interventional treatment period",
+        "timing": "Week 12",
+        "window": "±3 days",
+        "page": 21
+      },
+      {
+        "visit": "Visit 9",
+        "period": "Interventional treatment period",
+        "timing": "Week 14 (phone if home IMP administration)",
+        "window": "±3 days",
+        "page": 21
+      },
+      {
+        "visit": "Visit 10",
+        "period": "Interventional treatment period",
+        "timing": "Week 16",
+        "window": "±3 days",
+        "page": 21
+      },
+      {
+        "visit": "Visit 11",
+        "period": "Interventional treatment period",
+        "timing": "Week 18 (phone if home IMP administration)",
+        "window": "±3 days",
+        "page": 21
+      },
+      {
+        "visit": "Visit 12",
+        "period": "Interventional treatment period",
+        "timing": "Week 20 (phone if home IMP administration)",
+        "window": "±3 days",
+        "page": 21
+      },
+      {
+        "visit": "Visit 13",
+        "period": "Interventional treatment period",
+        "timing": "Week 22 (phone if home IMP administration)",
+        "window": "±3 days",
+        "page": 21
+      },
+      {
+        "visit": "Visit 14",
+        "period": "Interventional treatment period",
+        "timing": "Week 24 (may be replaced by early EOT visit)",
+        "window": "±3 days",
+        "page": 21
+      },
+      {
+        "visit": "Visit 15",
+        "period": "Interventional treatment period",
+        "timing": "Week 26 (phone if home IMP administration)",
+        "window": "±3 days",
+        "page": 21
+      },
+      {
+        "visit": "Visit 16",
+        "period": "Interventional treatment period",
+        "timing": "Week 28 (phone if home IMP administration)",
+        "window": "±3 days",
+        "page": 21
+      },
+      {
+        "visit": "Visit 17",
+        "period": "Interventional treatment period",
+        "timing": "Week 30 (phone if home IMP administration)",
+        "window": "±3 days",
+        "page": 21
+      },
+      {
+        "visit": "Visit 18",
+        "period": "Interventional treatment period",
+        "timing": "Week 32 (may be replaced by early EOT visit)",
+        "window": "±3 days",
+        "page": 21
+      },
+      {
+        "visit": "Visit 19",
+        "period": "Interventional treatment period",
+        "timing": "Week 34 (phone if home IMP administration)",
+        "window": "±3 days",
+        "page": 21
+      },
+      {
+        "visit": "Visit 20",
+        "period": "Interventional treatment period",
+        "timing": "Week 36 (may be replaced by early EOT visit)",
+        "window": "±3 days",
+        "page": 21
+      },
+      {
+        "visit": "Visit 21",
+        "period": "Interventional treatment period",
+        "timing": "Week 38 (phone if home IMP administration)",
+        "window": "±3 days",
+        "page": 21
+      },
+      {
+        "visit": "Visit 22",
+        "period": "Interventional treatment period",
+        "timing": "Week 40 (may be replaced by early EOT visit)",
+        "window": "±3 days",
+        "page": 21
+      },
+      {
+        "visit": "Visit 23",
+        "period": "Interventional treatment period",
+        "timing": "Week 42 (phone if home IMP administration)",
+        "window": "±3 days",
+        "page": 21
+      },
+      {
+        "visit": "Visit 24",
+        "period": "Interventional treatment period",
+        "timing": "Week 44 (phone if home IMP administration)",
+        "window": "±3 days",
+        "page": 21
+      },
+      {
+        "visit": "Visit 25",
+        "period": "Interventional treatment period",
+        "timing": "Week 46 (phone if home IMP administration)",
+        "window": "±3 days",
+        "page": 21
+      },
+      {
+        "visit": "Visit 26",
+        "period": "Interventional treatment period",
+        "timing": "Week 48 (may be replaced by early EOT visit)",
+        "window": "±3 days",
+        "page": 21
+      },
+      {
+        "visit": "Visit 27",
+        "period": "Interventional treatment period",
+        "timing": "Week 50 (phone if home IMP administration)",
+        "window": "±3 days",
+        "page": 21
+      },
+      {
+        "visit": "Visit 28",
+        "period": "Interventional treatment period (EOT)",
+        "timing": "Week 52",
+        "window": "±3 days",
+        "page": 21
+      },
+      {
+        "visit": "Visit 29",
+        "period": "Follow-up period",
+        "timing": "EOT + 6 weeks",
+        "window": "±5 days",
+        "page": 21
+      },
+      {
+        "visit": "Visit 30",
+        "period": "Follow-up period",
+        "timing": "EOT + 14 weeks (by phone)",
+        "window": "±5 days",
+        "page": 21
+      },
+      {
+        "visit": "Visit 31",
+        "period": "Follow-up period (EOS)",
+        "timing": "EOT + 20 weeks",
+        "window": "±5 days",
+        "page": 21
+      }
+    ],
+    "assessments": [
+      {
+        "assessment": "Informed consent",
+        "category": "Screening/Baseline",
+        "visits": [
+          "Visit 1A"
+        ],
+        "notes": "",
+        "page": 21
+      },
+      {
+        "assessment": "Participant demographics",
+        "category": "Screening/Baseline",
+        "visits": [
+          "Visit 1A"
+        ],
+        "notes": "",
+        "page": 21
+      },
+      {
+        "assessment": "Previous medical and surgical history",
+        "category": "Screening/Baseline",
+        "visits": [
+          "Visit 1A"
+        ],
+        "notes": "",
+        "page": 21
+      },
+      {
+        "assessment": "Chest X-ray",
+        "category": "Screening/Baseline",
+        "visits": [
+          "Visit 1B"
+        ],
+        "notes": "To be performed unless a <6-month-old chest X-ray/chest CT scan/chest MRI scan is available. If chest X-ray not feasible due to local regulations, an MRI scan will be performed.",
+        "page": 21
+      },
+      {
+        "assessment": "Inclusion/exclusion criteria",
+        "category": "Screening/Baseline",
+        "visits": [
+          "Visit 1A",
+          "Visit 2"
+        ],
+        "notes": "",
+        "page": 21
+      },
+      {
+        "assessment": "CAT",
+        "category": "Screening/Baseline",
+        "visits": [
+          "Visit 1A",
+          "Visit 2"
+        ],
+        "notes": "Inclusion criteria will be based on the CAT score.",
+        "page": 21
+      },
+      {
+        "assessment": "Participant-reported smoking status",
+        "category": "Screening/Baseline",
+        "visits": [
+          "Visit 1A",
+          "Visit 2",
+          "Visit 3",
+          "Visit 4",
+          "Visit 5",
+          "Visit 6",
+          "Visit 7",
+          "Visit 8",
+          "Visit 9",
+          "Visit 10",
+          "Visit 11",
+          "Visit 12",
+          "Visit 13",
+          "Visit 14",
+          "Visit 15",
+          "Visit 16",
+          "Visit 17",
+          "Visit 18",
+          "Visit 19",
+          "Visit 20",
+          "Visit 21",
+          "Visit 22",
+          "Visit 23",
+          "Visit 24",
+          "Visit 25",
+          "Visit 26",
+          "Visit 27",
+          "Visit 28",
+          "Visit 29",
+          "Visit 30",
+          "Visit 31"
+        ],
+        "notes": "By phone in case of IMP administration at participant's home (Visits 5, 7, 9, 11, 12, 13, 15, 16, 17, 19, 21, 23, 24, 25, 27, 30).",
+        "page": 21
+      },
+      {
+        "assessment": "Prior and concomitant medications",
+        "category": "Screening/Baseline",
+        "visits": [
+          "Visit 1A",
+          "Visit 2",
+          "Visit 3",
+          "Visit 4",
+          "Visit 5",
+          "Visit 6",
+          "Visit 7",
+          "Visit 8",
+          "Visit 9",
+          "Visit 10",
+          "Visit 11",
+          "Visit 12",
+          "Visit 13",
+          "Visit 14",
+          "Visit 15",
+          "Visit 16",
+          "Visit 17",
+          "Visit 18",
+          "Visit 19",
+          "Visit 20",
+          "Visit 21",
+          "Visit 22",
+          "Visit 23",
+          "Visit 24",
+          "Visit 25",
+          "Visit 26",
+          "Visit 27",
+          "Visit 28",
+          "Visit 29",
+          "Visit 30",
+          "Visit 31"
+        ],
+        "notes": "By phone in case of IMP administration at participant's home.",
+        "page": 21
+      },
+      {
+        "assessment": "IVRS/IWRS",
+        "category": "Study treatment administration",
+        "visits": [
+          "Visit 1A",
+          "Visit 2",
+          "Visit 3",
+          "Visit 4",
+          "Visit 6",
+          "Visit 8",
+          "Visit 10",
+          "Visit 14",
+          "Visit 18",
+          "Visit 20",
+          "Visit 22",
+          "Visit 26",
+          "Visit 28",
+          "Visit 31"
+        ],
+        "notes": "",
+        "page": 21
+      },
+      {
+        "assessment": "Randomization",
+        "category": "Study treatment administration",
+        "visits": [
+          "Visit 2"
+        ],
+        "notes": "",
+        "page": 21
+      },
+      {
+        "assessment": "IMP administration",
+        "category": "Study treatment administration",
+        "visits": [
+          "Visit 2",
+          "Visit 3",
+          "Visit 4",
+          "Visit 5",
+          "Visit 6",
+          "Visit 7",
+          "Visit 8",
+          "Visit 9",
+          "Visit 10",
+          "Visit 11",
+          "Visit 12",
+          "Visit 13",
+          "Visit 14",
+          "Visit 15",
+          "Visit 16",
+          "Visit 17",
+          "Visit 18",
+          "Visit 19",
+          "Visit 20",
+          "Visit 21",
+          "Visit 22",
+          "Visit 23",
+          "Visit 24",
+          "Visit 25",
+          "Visit 26",
+          "Visit 27"
+        ],
+        "notes": "IMP (itepekimab or placebo) administered every 2 weeks; last dose 2 weeks prior to planned EOT Visit (Week 24 to 52) unless participant enters LTS18133. Monitor at least 30 minutes after administration. Starting from Visit 5 (Week 6), IMP may be administered at home by participant, caregiver, or healthcare professional, or in a healthcare facility.",
+        "page": 21
+      },
+      {
+        "assessment": "Dispense or review of eDiary",
+        "category": "Study treatment administration",
+        "visits": [
+          "Visit 1B",
+          "Visit 2",
+          "Visit 3",
+          "Visit 4",
+          "Visit 6",
+          "Visit 8",
+          "Visit 10",
+          "Visit 14",
+          "Visit 18",
+          "Visit 20",
+          "Visit 22",
+          "Visit 26",
+          "Visit 28",
+          "Visit 31"
+        ],
+        "notes": "eDiary records EQ-5D-5L, SGRQ, PGIC, PGIS, E-RS:COPD and puffs of controller/reliever medication; dispensed at Run-in (Visit 1B), returned at EOS (or at EOT for participants entering LTS18133).",
+        "page": 21
+      },
+      {
+        "assessment": "Physical examination",
+        "category": "Safety",
+        "visits": [
+          "Visit 1A",
+          "Visit 2",
+          "Visit 8",
+          "Visit 14",
+          "Visit 20",
+          "Visit 28",
+          "Visit 31"
+        ],
+        "notes": "Complete physical exam. Height at Screening (Visit 1A) only. Body weight at Visit 1A, Visit 2, Week 24 (Visit 14), EOT and EOS.",
+        "page": 21
+      },
+      {
+        "assessment": "Vital signs",
+        "category": "Safety",
+        "visits": [
+          "Visit 1A",
+          "Visit 2",
+          "Visit 3",
+          "Visit 4",
+          "Visit 6",
+          "Visit 8",
+          "Visit 10",
+          "Visit 14",
+          "Visit 18",
+          "Visit 20",
+          "Visit 22",
+          "Visit 26",
+          "Visit 28",
+          "Visit 29",
+          "Visit 31"
+        ],
+        "notes": "Systolic/diastolic BP, pulse rate, body temperature, respiratory rate at Screening, Baseline and every subsequent on-site visit.",
+        "page": 21
+      },
+      {
+        "assessment": "Electrocardiogram (12-lead)",
+        "category": "Safety",
+        "visits": [
+          "Visit 1A",
+          "Visit 2",
+          "Visit 14",
+          "Visit 28",
+          "Visit 31"
+        ],
+        "notes": "Single 12-lead ECG centrally read, preferably before lab assessments and spirometry. ECG at Visit 2 only required if screening ECG performed >6 weeks prior to Baseline.",
+        "page": 22
+      },
+      {
+        "assessment": "Hematology, clinical chemistry, urinalysis",
+        "category": "Safety",
+        "visits": [
+          "Visit 1A",
+          "Visit 2",
+          "Visit 3",
+          "Visit 4",
+          "Visit 6",
+          "Visit 8",
+          "Visit 14",
+          "Visit 20",
+          "Visit 28",
+          "Visit 29",
+          "Visit 31"
+        ],
+        "notes": "Fasting glucose; abnormal dipstick urinalysis sent to central lab; microscopic analysis if abnormal for protein/RBC.",
+        "page": 22
+      },
+      {
+        "assessment": "Routine urine cotinine dipstick test",
+        "category": "Safety",
+        "visits": [
+          "Visit 1A",
+          "Visit 2",
+          "Visit 3",
+          "Visit 4",
+          "Visit 6",
+          "Visit 8",
+          "Visit 10",
+          "Visit 14",
+          "Visit 18",
+          "Visit 20",
+          "Visit 22",
+          "Visit 26",
+          "Visit 28",
+          "Visit 29",
+          "Visit 31"
+        ],
+        "notes": "",
+        "page": 22
+      },
+      {
+        "assessment": "High-sensitivity urine cotinine/anabasine test",
+        "category": "Safety",
+        "visits": [
+          "Visit 1A",
+          "Visit 14",
+          "Visit 28"
+        ],
+        "notes": "",
+        "page": 22
+      },
+      {
+        "assessment": "Hepatitis and HIV serology tests",
+        "category": "Safety",
+        "visits": [
+          "Visit 1A"
+        ],
+        "notes": "HBsAg, HBsAb, HBcAb (IgM and Total), HCVAb, anti-HIV-1/2; HBV DNA or HCV RNA testing if indicated to rule out false positivity.",
+        "page": 22
+      },
+      {
+        "assessment": "TB Assessment",
+        "category": "Safety",
+        "visits": [
+          "Visit 1A"
+        ],
+        "notes": "Per local guidelines or, if not available, central laboratory Quantiferon test.",
+        "page": 22
+      },
+      {
+        "assessment": "Pregnancy (β-HCG blood) test",
+        "category": "Safety",
+        "visits": [
+          "Visit 1A"
+        ],
+        "notes": "Only for women of childbearing potential; negative result required at Visit 1A.",
+        "page": 22
+      },
+      {
+        "assessment": "Urine pregnancy test",
+        "category": "Safety",
+        "visits": [
+          "Visit 2",
+          "Visit 3",
+          "Visit 4",
+          "Visit 6",
+          "Visit 8",
+          "Visit 10",
+          "Visit 12",
+          "Visit 14",
+          "Visit 16",
+          "Visit 18",
+          "Visit 20",
+          "Visit 22",
+          "Visit 24",
+          "Visit 26",
+          "Visit 28",
+          "Visit 29",
+          "Visit 31"
+        ],
+        "notes": "Only for women of childbearing potential; negative result required at Visit 2 prior to randomization. Tests at Week 20, 28 and 44 (home IMP/phone visits) performed by participant at home. Positive urine test: withhold treatment and confirm by serum test.",
+        "page": 22
+      },
+      {
+        "assessment": "SARS-CoV-2 (COVID-19) test",
+        "category": "Safety",
+        "visits": [
+          "Visit 1A"
+        ],
+        "notes": "Nasopharyngeal/oropharyngeal swab with quantitative PCR or antigen test at local or central lab.",
+        "page": 22
+      },
+      {
+        "assessment": "Adverse event reporting, including SAEs",
+        "category": "Safety",
+        "visits": [
+          "Visit 1A",
+          "Visit 1B",
+          "Visit 2",
+          "Visit 3",
+          "Visit 4",
+          "Visit 5",
+          "Visit 6",
+          "Visit 7",
+          "Visit 8",
+          "Visit 9",
+          "Visit 10",
+          "Visit 11",
+          "Visit 12",
+          "Visit 13",
+          "Visit 14",
+          "Visit 15",
+          "Visit 16",
+          "Visit 17",
+          "Visit 18",
+          "Visit 19",
+          "Visit 20",
+          "Visit 21",
+          "Visit 22",
+          "Visit 23",
+          "Visit 24",
+          "Visit 25",
+          "Visit 26",
+          "Visit 27",
+          "Visit 28",
+          "Visit 29",
+          "Visit 30",
+          "Visit 31"
+        ],
+        "notes": "By phone in case of IMP administration at participant's home.",
+        "page": 22
+      },
+      {
+        "assessment": "Serum PK samples for itepekimab concentration",
+        "category": "Pharmacokinetics and ADA",
+        "visits": [
+          "Visit 2",
+          "Visit 3",
+          "Visit 4",
+          "Visit 6",
+          "Visit 8",
+          "Visit 14",
+          "Visit 20",
+          "Visit 28",
+          "Visit 29",
+          "Visit 31"
+        ],
+        "notes": "Collected prior to dosing. Additional samples may be collected at/near onset of SAE or AESI.",
+        "page": 22
+      },
+      {
+        "assessment": "Anti-itepekimab antibody",
+        "category": "Pharmacokinetics and ADA",
+        "visits": [
+          "Visit 2",
+          "Visit 8",
+          "Visit 14",
+          "Visit 28",
+          "Visit 31"
+        ],
+        "notes": "Collected prior to dosing. Additional samples may be collected at/near onset of SAE or AESI.",
+        "page": 22
+      },
+      {
+        "assessment": "Total IL-33",
+        "category": "Biomarkers",
+        "visits": [
+          "Visit 2",
+          "Visit 4",
+          "Visit 8",
+          "Visit 14",
+          "Visit 28",
+          "Visit 29",
+          "Visit 31"
+        ],
+        "notes": "For China: if local regulations restrict sample exportation, this biomarker can be considered optional.",
+        "page": 23
+      },
+      {
+        "assessment": "Whole blood RNA (optional)",
+        "category": "Biomarkers",
+        "visits": [
+          "Visit 2",
+          "Visit 8",
+          "Visit 14",
+          "Visit 20",
+          "Visit 28"
+        ],
+        "notes": "",
+        "page": 23
+      },
+      {
+        "assessment": "DNA pharmacogenomic (optional)",
+        "category": "Biomarkers",
+        "visits": [
+          "Visit 2"
+        ],
+        "notes": "Optional DNA sample may be collected once during the study.",
+        "page": 23
+      },
+      {
+        "assessment": "Serum/plasma for archival samples (optional)",
+        "category": "Biomarkers",
+        "visits": [
+          "Visit 2",
+          "Visit 8",
+          "Visit 14",
+          "Visit 28"
+        ],
+        "notes": "Optional archived samples may be used for research related to respiratory/inflammatory diseases, pathway biology, safety assessments, or bioassay development.",
+        "page": 23
+      },
+      {
+        "assessment": "COPD exacerbation reporting by the Investigator",
+        "category": "Efficacy",
+        "visits": [
+          "Visit 2",
+          "Visit 3",
+          "Visit 4",
+          "Visit 5",
+          "Visit 6",
+          "Visit 7",
+          "Visit 8",
+          "Visit 9",
+          "Visit 10",
+          "Visit 11",
+          "Visit 12",
+          "Visit 13",
+          "Visit 14",
+          "Visit 15",
+          "Visit 16",
+          "Visit 17",
+          "Visit 18",
+          "Visit 19",
+          "Visit 20",
+          "Visit 21",
+          "Visit 22",
+          "Visit 23",
+          "Visit 24",
+          "Visit 25",
+          "Visit 26",
+          "Visit 27",
+          "Visit 28",
+          "Visit 29",
+          "Visit 30",
+          "Visit 31"
+        ],
+        "notes": "By phone in case of IMP administration at participant's home.",
+        "page": 23
+      },
+      {
+        "assessment": "Spirometry (pre-BD)",
+        "category": "Efficacy",
+        "visits": [
+          "Visit 1A",
+          "Visit 2",
+          "Visit 3",
+          "Visit 4",
+          "Visit 6",
+          "Visit 8",
+          "Visit 10",
+          "Visit 14",
+          "Visit 18",
+          "Visit 20",
+          "Visit 22",
+          "Visit 26",
+          "Visit 28",
+          "Visit 29",
+          "Visit 31"
+        ],
+        "notes": "Per ERS/ATS 2005 guidance, during washout of bronchodilators per ERS/ATS 2019 guidance.",
+        "page": 23
+      },
+      {
+        "assessment": "Spirometry (post-BD)",
+        "category": "Efficacy",
+        "visits": [
+          "Visit 1A",
+          "Visit 2",
+          "Visit 3",
+          "Visit 4",
+          "Visit 6",
+          "Visit 8",
+          "Visit 14",
+          "Visit 20",
+          "Visit 28",
+          "Visit 31"
+        ],
+        "notes": "Performed after 4 actuations of SABA, at least 15 minutes after last actuation.",
+        "page": 23
+      },
+      {
+        "assessment": "SGRQ",
+        "category": "Efficacy",
+        "visits": [
+          "Visit 2",
+          "Visit 8",
+          "Visit 14",
+          "Visit 20",
+          "Visit 28",
+          "Visit 31"
+        ],
+        "notes": "Recorded via eDiary.",
+        "page": 23
+      },
+      {
+        "assessment": "E-RS:COPD",
+        "category": "Efficacy",
+        "visits": [
+          "Visit 1B",
+          "Visit 2",
+          "Visit 3",
+          "Visit 4",
+          "Visit 5",
+          "Visit 6",
+          "Visit 7",
+          "Visit 8",
+          "Visit 9",
+          "Visit 10",
+          "Visit 11",
+          "Visit 12",
+          "Visit 13",
+          "Visit 14",
+          "Visit 15",
+          "Visit 16",
+          "Visit 17",
+          "Visit 18",
+          "Visit 19",
+          "Visit 20",
+          "Visit 21",
+          "Visit 22",
+          "Visit 23",
+          "Visit 24",
+          "Visit 25",
+          "Visit 26",
+          "Visit 27",
+          "Visit 28",
+          "Visit 29",
+          "Visit 31"
+        ],
+        "notes": "Daily from Run-in and throughout treatment period via eDiary; score over 7 days needed prior to Baseline/Randomization (Visit 2).",
+        "page": 23
+      },
+      {
+        "assessment": "PGIC",
+        "category": "Efficacy",
+        "visits": [
+          "Visit 14",
+          "Visit 28"
+        ],
+        "notes": "Recorded via eDiary.",
+        "page": 23
+      },
+      {
+        "assessment": "PGIS",
+        "category": "Efficacy",
+        "visits": [
+          "Visit 2",
+          "Visit 14",
+          "Visit 28"
+        ],
+        "notes": "Recorded via eDiary.",
+        "page": 23
+      },
+      {
+        "assessment": "BODE Index score, includes 6-minute walk test, and mMRC; pulse oximetry",
+        "category": "Efficacy",
+        "visits": [
+          "Visit 2",
+          "Visit 28"
+        ],
+        "notes": "mMRC measured as part of BODE Index; oxygen saturation and respiratory rate at start and end of 6MWD. BMI calculated at Screening (Visit 1A) for eligibility, and at Visit 2 and EOT for BODE Index. Supplemental oxygen continued at same rate if used.",
+        "page": 23
+      },
+      {
+        "assessment": "EQ-5D-5L",
+        "category": "Health economic evaluation",
+        "visits": [
+          "Visit 2",
+          "Visit 28",
+          "Visit 31"
+        ],
+        "notes": "Recorded via eDiary.",
+        "page": 24
+      },
+      {
+        "assessment": "Healthcare resource utilization",
+        "category": "Health economic evaluation",
+        "visits": [
+          "Visit 2",
+          "Visit 4",
+          "Visit 6",
+          "Visit 8",
+          "Visit 10",
+          "Visit 14",
+          "Visit 18",
+          "Visit 20",
+          "Visit 22",
+          "Visit 26",
+          "Visit 28",
+          "Visit 29",
+          "Visit 31"
+        ],
+        "notes": "Healthcare resource utilization/productivity recorded in the eCRF.",
+        "page": 24
+      }
+    ]
+  }
+}

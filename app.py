@@ -18,12 +18,14 @@ import answer_key
 import ctgov
 import design as D
 import fields as F
+import llm
 import parse
 import rules
 import soa
 import usdm
 import views
 
+NO_KEY = "Enter the demo password or your own Anthropic API key in the sidebar first."
 CACHE = Path(__file__).parent / "cache"  # saved extractions, so a protocol is only paid for once
 
 st.set_page_config(page_title="Protocol Assistant", layout="wide")
@@ -103,6 +105,20 @@ def load(pdf_bytes, name):
     st.session_state.protocol = data
     st.session_state.pdf = pdf_bytes
     st.session_state.chat = []
+
+
+def paid_button(label, extract, data, box=st, **kw):
+    """A button that spends API credit. It is off when this session has no key (the likely cause of
+    the 2 November demo crash), and a failed call shows its reason instead of a traceback."""
+    ready = bool(st.session_state.get("api_key"))
+    if not box.button(label, disabled=not ready, help=None if ready else NO_KEY, **kw):
+        return
+    try:
+        extract(data)
+    except llm.LLMError as e:
+        st.error(str(e))
+    else:
+        st.rerun()
 
 
 def extract_soa(data):
@@ -193,9 +209,7 @@ with main_fields:
         st.write("Extract the 12 study identification fields (titles, identifiers, sponsor, "
                  "version, date, phase, indication, products, primary objective), each with "
                  "its page and the sentence it came from.")
-        if st.button("Extract study fields (a few cents)", type="primary"):
-            extract_fields(data)
-            st.rerun()
+        paid_button("Extract study fields (a few cents)", extract_fields, data, type="primary")
     else:
         fl = data["fields"]
         found = sum(1 for f in fl.values() if f["value"] != F.NOT_STATED)
@@ -272,9 +286,7 @@ with main_fields:
         prov = pd.DataFrame(usdm.provenance(fl))
         d2.download_button("Download provenance (Excel)", views.df_excel({"Provenance": prov}),
                            file_name=f"{data['name']}-provenance.xlsx")
-        if d3.button("Re-extract fields (costs a few cents)"):
-            extract_fields(data)
-            st.rerun()
+        paid_button("Re-extract fields (costs a few cents)", extract_fields, data, box=d3)
         with st.expander("View the USDM JSON"):
             st.json(doc, expanded=False)
 
@@ -349,9 +361,7 @@ with main_design:
         st.write("Extract objectives and endpoints, inclusion and exclusion criteria, study "
                  "interventions, arms, epochs and the overall design (model, blinding, "
                  "randomization, planned enrollment). Every item is cited to a PDF page.")
-        if st.button("Extract study design (about a minute, roughly $0.25)", type="primary"):
-            extract_design(data)
-            st.rerun()
+        paid_button("Extract study design (about a minute, roughly $0.25)", extract_design, data, type="primary")
     else:
         d = data["design"]
         items = list(D._items(d))
@@ -431,9 +441,7 @@ with main_design:
                        "checked by a person")
         else:
             st.write("Nothing was extracted for this section.")
-        if st.button("Re-extract study design (about $0.25)"):
-            extract_design(data)
-            st.rerun()
+        paid_button("Re-extract study design (about $0.25)", extract_design, data)
 
 
 # ---------------- Schedule of Activities ----------------
@@ -541,9 +549,7 @@ with main_soa:
     if not data["soa_done"]:
         st.write("Find the Schedule of Activities and turn it into a visit-by-assessment grid "
                  "with a page citation on every row.")
-        if st.button("Extract the Schedule of Activities (about a minute)", type="primary"):
-            extract_soa(data)
-            st.rerun()
+        paid_button("Extract the Schedule of Activities (about a minute)", extract_soa, data, type="primary")
     elif not data["soa"]:
         st.warning("No Schedule of Activities table was found in this protocol.")
     else:
@@ -585,11 +591,15 @@ for turn in st.session_state.chat:
     st.chat_message(turn["role"]).write(turn["content"])
 
 question = st.chat_input("e.g. What is the primary objective? At which visits is an ECG done?",
-                         disabled=not ask)
+                         disabled=not ask or not st.session_state.get("api_key"))
 if question:
     st.chat_message("user").write(question)
     with st.spinner("Thinking..."):
-        reply, spent = soa.answer(ask, st.session_state.chat, question)
+        try:
+            reply, spent = soa.answer(ask, st.session_state.chat, question)
+        except llm.LLMError as e:
+            st.error(str(e))
+            st.stop()
     st.session_state.spent += spent
     st.chat_message("assistant").write(reply)
     st.session_state.chat += [{"role": "user", "content": question},
