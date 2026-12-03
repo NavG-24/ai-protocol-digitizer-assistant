@@ -142,6 +142,11 @@ def show_model(data, part):
                "Read by model: not recorded (saved before the model setting was added)")
 
 
+def has_visits(data):
+    """False when no schedule was found or the model returned one with no visits."""
+    return bool(data["soa"] and data["soa"].get("visits"))
+
+
 def extract_soa(data):
     with st.spinner("Finding the Schedule of Activities and extracting it (about a minute)..."):
         table, pages, spent = soa.process(st.session_state.pdf)
@@ -246,7 +251,7 @@ with main_fields:
         show_model(data, "fields")
         found = sum(1 for f in fl.values() if f["value"] != F.NOT_STATED)
         verified = sum(1 for f in fl.values() if f.get("verified"))
-        doc, notes = usdm.build(fl, data["soa"] if st.session_state.get("include_soa") else None,
+        doc, notes = usdm.build(fl, data["soa"] if st.session_state.get("include_soa") and has_visits(data) else None,
                                 name=data["name"], design=data["design"])
         errors = usdm.validate(doc)
         c1, c2, c3, c4 = st.columns(4)
@@ -300,7 +305,7 @@ with main_fields:
 
         st.markdown("#### USDM v4.0 output")
         st.checkbox("Include the Schedule of Activities (visits, assessments and the visit timeline)",
-                    key="include_soa", disabled=not data["soa"],
+                    key="include_soa", disabled=not has_visits(data),
                     help="Extract the Schedule of Activities first to enable this.")
         st.caption("Study design (Sprints 2-3): " + ("included" if data["design"] else
                    "not extracted yet; extract it on the Study design tab to add endpoints, "
@@ -329,7 +334,7 @@ with main_checks:
         st.info("Extract the study fields first (first tab). Both checks run on the extracted data "
                 "and cost nothing.")
     else:
-        doc5, _ = usdm.build(data["fields"], data["soa"] if st.session_state.get("include_soa") else None,
+        doc5, _ = usdm.build(data["fields"], data["soa"] if st.session_state.get("include_soa") and has_visits(data) else None,
                              name=data["name"], design=data["design"])
         st.markdown("#### Rule checks on the USDM file")
         st.caption("Schema validation checks the file's shape. These rules check that it makes sense: "
@@ -587,6 +592,11 @@ with main_soa:
         paid_button("Extract the Schedule of Activities (about a minute)", extract_soa, data, type="primary")
     elif not data["soa"]:
         st.warning("No Schedule of Activities table was found in this protocol.")
+    elif not has_visits(data):
+        show_model(data, "soa")
+        st.warning("No visits were extracted from the Schedule of Activities, so there is no schedule to "
+                   "show. Check the table in the PDF, or try the extraction again.")
+        paid_button("Extract the Schedule of Activities again (about a minute)", extract_soa, data)
     else:
         show_model(data, "soa")
         soa_section(data)
