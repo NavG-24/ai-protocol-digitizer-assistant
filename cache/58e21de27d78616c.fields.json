@@ -1,0 +1,103 @@
+{
+  "name": "NCT04959032",
+  "fields": {
+    "full_title": {
+      "value": "A Randomized, Double-blind, Placebo-controlled, Parallel-group Study of Lumateperone for the Prevention of Relapse in Patients with Schizophrenia",
+      "page": 2,
+      "source_text": "A Randomized, Double-blind, Placebo-controlled, Parallel-group Study of Lumateperone for the Prevention of Relapse in Patients with Schizophrenia",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "short_title": {
+      "value": "Schizophrenia Relapse Prevention Study",
+      "page": 2,
+      "source_text": "Schizophrenia Relapse Prevention Study",
+      "confidence": "medium",
+      "acronym": "not stated",
+      "method": "llm",
+      "verified": true
+    },
+    "sponsor_protocol_number": {
+      "value": "ITI-007-304",
+      "page": 2,
+      "source_text": "Protocol Number: ITI-007-304",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "nct_number": {
+      "value": "NCT04959032",
+      "page": 1,
+      "source_text": "NCT04959032",
+      "confidence": "high",
+      "method": "rule",
+      "verified": true
+    },
+    "other_ids": {
+      "value": "not stated",
+      "page": 0,
+      "source_text": "",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "sponsor_name": {
+      "value": "Intra-Cellular Therapies, Inc.",
+      "page": 2,
+      "source_text": "Sponsor Intra-Cellular Therapies, Inc.",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "protocol_version": {
+      "value": "Amendment #2 (Protocol Version 2)",
+      "page": 2,
+      "source_text": "Amendment #2 Date 23 May 2022",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "protocol_date": {
+      "value": "23 May 2022",
+      "page": 2,
+      "source_text": "Amendment #2 Date 23 May 2022",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "study_phase": {
+      "value": "Phase 3",
+      "page": 13,
+      "source_text": "Development Phase Phase 3",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "indication": {
+      "value": "Schizophrenia (relapse prevention)",
+      "page": 13,
+      "source_text": "A Randomized, Double-blind, Placebo-controlled, Parallel-group Study of Lumateperone for the Prevention of Relapse in Patients with Schizophrenia",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "investigational_products": {
+      "value": "Lumateperone",
+      "page": 14,
+      "source_text": "Lumateperone 42 mg capsules, oral administration; 42 mg once daily",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "primary_objective": {
+      "value": "To evaluate the efficacy and safety of lumateperone relative to placebo in the prevention of relapse of symptoms in patients with schizophrenia.",
+      "page": 25,
+      "source_text": "The primary objective of this study is to evaluate the efficacy and safety of lumateperone relative to placebo in the prevention of relapse of symptoms in patients with schizophrenia.",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    }
+  },
+  "reviewed": []
+}

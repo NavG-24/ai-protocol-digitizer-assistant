@@ -1,0 +1,1644 @@
+{
+  "nct": "NCT04959032",
+  "fetched": "2026-12-03T00:10",
+  "record": {
+    "protocolSection": {
+      "identificationModule": {
+        "nctId": "NCT04959032",
+        "orgStudyIdInfo": {
+          "id": "ITI-007-304"
+        },
+        "organization": {
+          "fullName": "Intra-Cellular Therapies, Inc.",
+          "class": "INDUSTRY"
+        },
+        "briefTitle": "Lumateperone for the Prevention of Relapse in Patients With Schizophrenia",
+        "officialTitle": "A Randomized, Double-blind, Placebo-controlled, Parallel-group Study of Lumateperone for the Prevention of Relapse in Patients With Schizophrenia"
+      },
+      "statusModule": {
+        "statusVerifiedDate": "2026-10",
+        "overallStatus": "COMPLETED",
+        "expandedAccessInfo": {
+          "hasExpandedAccess": false
+        },
+        "startDateStruct": {
+          "date": "2021-07-08",
+          "type": "ACTUAL"
+        },
+        "primaryCompletionDateStruct": {
+          "date": "2024-07-25",
+          "type": "ACTUAL"
+        },
+        "completionDateStruct": {
+          "date": "2024-08-07",
+          "type": "ACTUAL"
+        },
+        "studyFirstSubmitDate": "2021-06-30",
+        "studyFirstSubmitQcDate": "2021-07-08",
+        "studyFirstPostDateStruct": {
+          "date": "2021-07-12",
+          "type": "ACTUAL"
+        },
+        "resultsFirstSubmitDate": "2025-09-25",
+        "resultsFirstSubmitQcDate": "2026-10-01",
+        "resultsFirstPostDateStruct": {
+          "date": "2026-10-05",
+          "type": "ACTUAL"
+        },
+        "lastUpdateSubmitDate": "2026-10-01",
+        "lastUpdatePostDateStruct": {
+          "date": "2026-10-05",
+          "type": "ACTUAL"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "responsibleParty": {
+          "type": "SPONSOR"
+        },
+        "leadSponsor": {
+          "name": "Intra-Cellular Therapies, Inc.",
+          "class": "INDUSTRY"
+        }
+      },
+      "oversightModule": {
+        "oversightHasDmc": false,
+        "isFdaRegulatedDrug": true,
+        "isFdaRegulatedDevice": false
+      },
+      "descriptionModule": {
+        "briefSummary": "This is a multicenter, randomized, double-blind, placebo-controlled, parallel-group, fixed-dose study in adult patients with a primary diagnosis of schizophrenia according to criteria of the Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, (DSM-5).",
+        "detailedDescription": "The study will be conducted in the following 5 phases:\n\n* A no-drug Screening Phase up to 7 days in duration during which patient eligibility will be assessed;\n* A 6-week, open-label Run-in Phase (RIP) during which all patients will receive oral lumateperone 42 mg/day;\n* A 12-week, open-label Stabilization Phase (SP) during which all patients will receive oral lumateperone 42 mg/day;\n* A Double-blind Treatment Phase (DBTP) 26 weeks in duration during which patients receive either lumateperone 42 mg or placebo (1:1 ratio);\n* A 2-week Safety Follow-up (SFU) Phase."
+      },
+      "conditionsModule": {
+        "conditions": [
+          "Schizophrenia"
+        ],
+        "keywords": [
+          "Schizophrenia",
+          "Relapse Prevention",
+          "Maintenance Design"
+        ]
+      },
+      "designModule": {
+        "studyType": "INTERVENTIONAL",
+        "phases": [
+          "PHASE3"
+        ],
+        "designInfo": {
+          "allocation": "RANDOMIZED",
+          "interventionModel": "PARALLEL",
+          "primaryPurpose": "TREATMENT",
+          "maskingInfo": {
+            "masking": "QUADRUPLE",
+            "whoMasked": [
+              "PARTICIPANT",
+              "CARE_PROVIDER",
+              "INVESTIGATOR",
+              "OUTCOMES_ASSESSOR"
+            ]
+          }
+        },
+        "enrollmentInfo": {
+          "count": 592,
+          "type": "ACTUAL"
+        }
+      },
+      "armsInterventionsModule": {
+        "armGroups": [
+          {
+            "label": "Lumateperone 42 mg",
+            "type": "EXPERIMENTAL",
+            "interventionNames": [
+              "Drug: Lumateperone 42 mg"
+            ]
+          },
+          {
+            "label": "Placebo",
+            "type": "PLACEBO_COMPARATOR",
+            "interventionNames": [
+              "Drug: Placebo"
+            ]
+          }
+        ],
+        "interventions": [
+          {
+            "type": "DRUG",
+            "name": "Lumateperone 42 mg",
+            "description": "Lumateperone 42 mg capsules administered orally, once daily.",
+            "armGroupLabels": [
+              "Lumateperone 42 mg"
+            ]
+          },
+          {
+            "type": "DRUG",
+            "name": "Placebo",
+            "description": "Matching capsules administered orally, once daily.",
+            "armGroupLabels": [
+              "Placebo"
+            ]
+          }
+        ]
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Time to First Symptom Relapse During the Double-blind Treatment Phase",
+            "description": "Relapse during the DBTP was defined as meeting any one of the following criteria:\n\n* Psychiatric hospitalization or need for increased level of psychiatric care due to worsening of the patient's underlying condition;\n* Increase in PANSS total score by ≥ 30% for patients who scored 50 or higher at randomization or a 10-point or more increase in PANSS total score for patients who scored less than 50 at randomization ;\n* Increase in the Visit 14 CGI-S score by 2 or more points;\n* Deliberate self-injury or aggressive/violent behavior;\n* Any suicidal ideation or homicidal ideation;\n* Score of greater than 4 on 1 or more of the following PANSS items: P1, P2, P3, P6, P7, G8 or G14",
+            "timeFrame": "Number of days from the randomization date to the first relapse date up to 26 weeks."
+          }
+        ]
+      },
+      "eligibilityModule": {
+        "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female, 18 to 60 years of age, inclusive.\n* Current diagnosis of schizophrenia according to DSM-5 criteria as determined by the modified Structured Clinical Interview for DSM-5 (modified SCID-5).\n* Diagnosis of schizophrenia for a minimum of 1 year before Visit 1.\n* Current psychotic episode \\< 4 weeks duration at Visit 1.\n* PANSS total score ≥ 70 and ≤ 120 at Visit 1 and Visit 2.\n* Rating of at least 4 (moderate) on at least two of the following four PANSS positive symptoms: delusions (P1), hallucinatory behavior (P3), conceptual disorganization (P2), suspiciousness/persecution (P6) at Visit 1 and Visit 2.\n* Patient must identify a caregiver who provides consents to participate in the study.\n* In the opinion of the Investigator, the patient has significant risk for suicidal behavior during the course of his/her participation in the study.\n\nExclusion Criteria:\n\n* Currently meeting DSM-5 criteria for any of the following:\n\nSchizoaffective disorder, schizophreniform disorder, and other psychotic disorders; Bipolar I or Bipolar II Disorder; Intellectual developmental disorder, delirium, dementia, amnestic and other cognitive disorders; Known or suspected borderline or antisocial personality disorder or other DSM 5 personality disorder of sufficient severity to interfere with participation in this study; Substance use disorder (other than nicotine) within the 3 months prior to Visit 1 of this study.\n\n* Patients in their first episode of psychosis.\n* Treatment-resistant schizophrenia over the last 2 years, defined as little or no symptomatic response to at least 2 courses of antipsychotic treatment of an adequate duration (at least 6 weeks) and at a therapeutic dose (according to the package insert for the antipsychotic treatment).",
+        "healthyVolunteers": false,
+        "sex": "ALL",
+        "minimumAge": "18 Years",
+        "maximumAge": "60 Years",
+        "stdAges": [
+          "ADULT"
+        ]
+      },
+      "contactsLocationsModule": {
+        "locations": [
+          {
+            "facility": "Clinical Site",
+            "city": "Little Rock",
+            "state": "Arkansas",
+            "zip": "72211",
+            "country": "United States",
+            "geoPoint": {
+              "lat": 34.74648,
+              "lon": -92.28959
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Bellflower",
+            "state": "California",
+            "zip": "907006",
+            "country": "United States",
+            "geoPoint": {
+              "lat": 33.88168,
+              "lon": -118.11701
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Cerritos",
+            "state": "California",
+            "zip": "90703",
+            "country": "United States",
+            "geoPoint": {
+              "lat": 33.85835,
+              "lon": -118.06479
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Culver City",
+            "state": "California",
+            "zip": "90230",
+            "country": "United States",
+            "geoPoint": {
+              "lat": 34.02112,
+              "lon": -118.39647
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Garden Grove",
+            "state": "California",
+            "zip": "92845",
+            "country": "United States",
+            "geoPoint": {
+              "lat": 33.77391,
+              "lon": -117.94145
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Lemon Grove",
+            "state": "California",
+            "zip": "91945",
+            "country": "United States",
+            "geoPoint": {
+              "lat": 32.74255,
+              "lon": -117.03142
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Montclair",
+            "state": "California",
+            "zip": "91763",
+            "country": "United States",
+            "geoPoint": {
+              "lat": 34.07751,
+              "lon": -117.68978
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Orange",
+            "state": "California",
+            "zip": "92869",
+            "country": "United States",
+            "geoPoint": {
+              "lat": 33.78779,
+              "lon": -117.85311
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Hollywood",
+            "state": "Florida",
+            "zip": "33021",
+            "country": "United States",
+            "geoPoint": {
+              "lat": 26.0112,
+              "lon": -80.14949
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Miami Lakes",
+            "state": "Florida",
+            "zip": "33016",
+            "country": "United States",
+            "geoPoint": {
+              "lat": 25.90871,
+              "lon": -80.30866
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Oakland Park",
+            "state": "Florida",
+            "zip": "33334",
+            "country": "United States",
+            "geoPoint": {
+              "lat": 26.17231,
+              "lon": -80.13199
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Atlanta",
+            "state": "Georgia",
+            "zip": "30331",
+            "country": "United States",
+            "geoPoint": {
+              "lat": 33.749,
+              "lon": -84.38798
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Chicago",
+            "state": "Illinois",
+            "zip": "60640",
+            "country": "United States",
+            "geoPoint": {
+              "lat": 41.85003,
+              "lon": -87.65005
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Boston",
+            "state": "Massachusetts",
+            "zip": "02114",
+            "country": "United States",
+            "geoPoint": {
+              "lat": 42.35843,
+              "lon": -71.05977
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "St Louis",
+            "state": "Missouri",
+            "zip": "63141",
+            "country": "United States",
+            "geoPoint": {
+              "lat": 38.62727,
+              "lon": -90.19789
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Las Vegas",
+            "state": "Nevada",
+            "zip": "89102",
+            "country": "United States",
+            "geoPoint": {
+              "lat": 36.17497,
+              "lon": -115.13722
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Berlin",
+            "state": "New Jersey",
+            "zip": "08009",
+            "country": "United States",
+            "geoPoint": {
+              "lat": 39.79123,
+              "lon": -74.92905
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "North Canton",
+            "state": "Ohio",
+            "zip": "44720",
+            "country": "United States",
+            "geoPoint": {
+              "lat": 40.87589,
+              "lon": -81.40234
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Austin",
+            "state": "Texas",
+            "zip": "78754",
+            "country": "United States",
+            "geoPoint": {
+              "lat": 30.26715,
+              "lon": -97.74306
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "DeSoto",
+            "state": "Texas",
+            "zip": "75115",
+            "country": "United States",
+            "geoPoint": {
+              "lat": 32.58986,
+              "lon": -96.85695
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Richardson",
+            "state": "Texas",
+            "zip": "75080",
+            "country": "United States",
+            "geoPoint": {
+              "lat": 32.94818,
+              "lon": -96.72972
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Burgas",
+            "zip": "8000",
+            "country": "Bulgaria",
+            "geoPoint": {
+              "lat": 42.50651,
+              "lon": 27.46886
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Kardzhali",
+            "zip": "6600",
+            "country": "Bulgaria",
+            "geoPoint": {
+              "lat": 41.64502,
+              "lon": 25.36578
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Kazanlak",
+            "zip": "6100",
+            "country": "Bulgaria",
+            "geoPoint": {
+              "lat": 42.61667,
+              "lon": 25.4
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Lovech",
+            "zip": "5500",
+            "country": "Bulgaria",
+            "geoPoint": {
+              "lat": 43.13227,
+              "lon": 24.71763
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Novi Iskar",
+            "zip": "1282",
+            "country": "Bulgaria",
+            "geoPoint": {
+              "lat": 42.80191,
+              "lon": 23.34147
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Pleven",
+            "zip": "5800",
+            "country": "Bulgaria",
+            "geoPoint": {
+              "lat": 43.41791,
+              "lon": 24.61666
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Plovdiv",
+            "zip": "4002",
+            "country": "Bulgaria",
+            "geoPoint": {
+              "lat": 42.15387,
+              "lon": 24.75001
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Rousse",
+            "zip": "7003",
+            "country": "Bulgaria",
+            "geoPoint": {
+              "lat": 43.84872,
+              "lon": 25.9534
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Sofia",
+            "zip": "1377",
+            "country": "Bulgaria",
+            "geoPoint": {
+              "lat": 42.69751,
+              "lon": 23.32415
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Targovishte",
+            "zip": "7700",
+            "country": "Bulgaria",
+            "geoPoint": {
+              "lat": 43.2512,
+              "lon": 26.57215
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Tsarev Brod",
+            "zip": "9747",
+            "country": "Bulgaria",
+            "geoPoint": {
+              "lat": 43.33333,
+              "lon": 27.01667
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Tserova Koria",
+            "zip": "5047",
+            "country": "Bulgaria",
+            "geoPoint": {
+              "lat": 43.03333,
+              "lon": 25.75
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Veliko Tarnovo",
+            "zip": "5000",
+            "country": "Bulgaria",
+            "geoPoint": {
+              "lat": 43.08124,
+              "lon": 25.62904
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Vratsa",
+            "zip": "3000",
+            "country": "Bulgaria",
+            "geoPoint": {
+              "lat": 43.21052,
+              "lon": 23.56312
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Gdansk",
+            "zip": "80-214",
+            "country": "Poland",
+            "geoPoint": {
+              "lat": 54.35227,
+              "lon": 18.64912
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Gdansk",
+            "zip": "80-282",
+            "country": "Poland",
+            "geoPoint": {
+              "lat": 54.35227,
+              "lon": 18.64912
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Gorlice",
+            "zip": "3-8300",
+            "country": "Poland",
+            "geoPoint": {
+              "lat": 49.65563,
+              "lon": 21.16035
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Tuszyn",
+            "zip": "95080",
+            "country": "Poland",
+            "geoPoint": {
+              "lat": 51.60949,
+              "lon": 19.53009
+            }
+          },
+          {
+            "facility": "Clinical site",
+            "city": "Belgrade",
+            "zip": "11000",
+            "country": "Serbia",
+            "geoPoint": {
+              "lat": 44.80401,
+              "lon": 20.46513
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Kovin",
+            "zip": "26220",
+            "country": "Serbia",
+            "geoPoint": {
+              "lat": 44.7475,
+              "lon": 20.97611
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Kragujevac",
+            "zip": "34000",
+            "country": "Serbia",
+            "geoPoint": {
+              "lat": 44.01667,
+              "lon": 20.91667
+            }
+          },
+          {
+            "facility": "Clinical Site",
+            "city": "Novi Kneževac",
+            "zip": "23330",
+            "country": "Serbia",
+            "geoPoint": {
+              "lat": 46.05,
+              "lon": 20.1
+            }
+          }
+        ]
+      },
+      "ipdSharingStatementModule": {
+        "ipdSharing": "NO"
+      }
+    },
+    "resultsSection": {
+      "participantFlowModule": {
+        "preAssignmentDetails": "A total of 866 patients were screened for this study.\n\n* 592 patients were enrolled in and received at least one dose of open-label lumateperone 42 mg in the Open-label Treatment Phase (OLTP).\n* 228 patients were randomized and entered the Double-blind Treatment Phase (DBTP).\n* 224 patients received at least one dose of double-blind study drug in the DBTP.",
+        "groups": [
+          {
+            "id": "FG000",
+            "title": "Lumateperone 42 mg Open-label Treatment Phase",
+            "description": "An 18-week Open-label Treatment Phase (6-week run-in + 12-week stabilization) during which patients received open-label lumateperone 42 mg/day."
+          },
+          {
+            "id": "FG001",
+            "title": "Lumateperone 42 mg - Double-blind Treatment Phase",
+            "description": "A 26 week Double-blind Treatment Phase where patients were randomized to Lumateperone 42 mg/day."
+          },
+          {
+            "id": "FG002",
+            "title": "Placebo - Double-blind Treatment Phase",
+            "description": "A 26 week Double-blind Treatment Phase where patients were randomized to placebo."
+          }
+        ],
+        "periods": [
+          {
+            "title": "18 Week Open-label Treatment Phase",
+            "milestones": [
+              {
+                "type": "STARTED",
+                "achievements": [
+                  {
+                    "groupId": "FG000",
+                    "numSubjects": "592"
+                  },
+                  {
+                    "groupId": "FG001",
+                    "numSubjects": "0"
+                  },
+                  {
+                    "groupId": "FG002",
+                    "numSubjects": "0"
+                  }
+                ]
+              },
+              {
+                "type": "COMPLETED",
+                "achievements": [
+                  {
+                    "groupId": "FG000",
+                    "numSubjects": "228"
+                  },
+                  {
+                    "groupId": "FG001",
+                    "numSubjects": "0"
+                  },
+                  {
+                    "groupId": "FG002",
+                    "numSubjects": "0"
+                  }
+                ]
+              },
+              {
+                "type": "NOT COMPLETED",
+                "achievements": [
+                  {
+                    "groupId": "FG000",
+                    "numSubjects": "364"
+                  },
+                  {
+                    "groupId": "FG001",
+                    "numSubjects": "0"
+                  },
+                  {
+                    "groupId": "FG002",
+                    "numSubjects": "0"
+                  }
+                ]
+              }
+            ],
+            "dropWithdraws": [
+              {
+                "type": "Adverse Event",
+                "reasons": [
+                  {
+                    "groupId": "FG000",
+                    "numSubjects": "54"
+                  },
+                  {
+                    "groupId": "FG001",
+                    "numSubjects": "0"
+                  },
+                  {
+                    "groupId": "FG002",
+                    "numSubjects": "0"
+                  }
+                ]
+              },
+              {
+                "type": "Lack of Efficacy",
+                "reasons": [
+                  {
+                    "groupId": "FG000",
+                    "numSubjects": "122"
+                  },
+                  {
+                    "groupId": "FG001",
+                    "numSubjects": "0"
+                  },
+                  {
+                    "groupId": "FG002",
+                    "numSubjects": "0"
+                  }
+                ]
+              },
+              {
+                "type": "Death",
+                "reasons": [
+                  {
+                    "groupId": "FG000",
+                    "numSubjects": "1"
+                  },
+                  {
+                    "groupId": "FG001",
+                    "numSubjects": "0"
+                  },
+                  {
+                    "groupId": "FG002",
+                    "numSubjects": "0"
+                  }
+                ]
+              },
+              {
+                "type": "Lost to Follow-up",
+                "reasons": [
+                  {
+                    "groupId": "FG000",
+                    "numSubjects": "46"
+                  },
+                  {
+                    "groupId": "FG001",
+                    "numSubjects": "0"
+                  },
+                  {
+                    "groupId": "FG002",
+                    "numSubjects": "0"
+                  }
+                ]
+              },
+              {
+                "type": "Protocol Violation",
+                "reasons": [
+                  {
+                    "groupId": "FG000",
+                    "numSubjects": "35"
+                  },
+                  {
+                    "groupId": "FG001",
+                    "numSubjects": "0"
+                  },
+                  {
+                    "groupId": "FG002",
+                    "numSubjects": "0"
+                  }
+                ]
+              },
+              {
+                "type": "Withdrawal by Subject",
+                "reasons": [
+                  {
+                    "groupId": "FG000",
+                    "numSubjects": "104"
+                  },
+                  {
+                    "groupId": "FG001",
+                    "numSubjects": "0"
+                  },
+                  {
+                    "groupId": "FG002",
+                    "numSubjects": "0"
+                  }
+                ]
+              },
+              {
+                "type": "inability to identify a caregiver and patient incarceration",
+                "reasons": [
+                  {
+                    "groupId": "FG000",
+                    "numSubjects": "2"
+                  },
+                  {
+                    "groupId": "FG001",
+                    "numSubjects": "0"
+                  },
+                  {
+                    "groupId": "FG002",
+                    "numSubjects": "0"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "26 Week Double-blind Treatment Phase",
+            "milestones": [
+              {
+                "type": "STARTED",
+                "achievements": [
+                  {
+                    "groupId": "FG000",
+                    "comment": "228 patients completed the open-label Treatment Phase; 228 patients were randomized to the Double-blind Treatment Phase; 224 patients took at least one dose of study drug in the Double-blind Treatment Phase.",
+                    "numSubjects": "0"
+                  },
+                  {
+                    "groupId": "FG001",
+                    "comment": "114 patients were randomized to the Lumateperone 42 mg group; 110 patients took at least one dose of study drug.",
+                    "numSubjects": "114"
+                  },
+                  {
+                    "groupId": "FG002",
+                    "comment": "114 patients were randomized to the Placebo group; 114 patients took at least one dose of study drug.",
+                    "numSubjects": "114"
+                  }
+                ]
+              },
+              {
+                "type": "COMPLETED",
+                "achievements": [
+                  {
+                    "groupId": "FG000",
+                    "numSubjects": "0"
+                  },
+                  {
+                    "groupId": "FG001",
+                    "numSubjects": "94"
+                  },
+                  {
+                    "groupId": "FG002",
+                    "numSubjects": "98"
+                  }
+                ]
+              },
+              {
+                "type": "NOT COMPLETED",
+                "achievements": [
+                  {
+                    "groupId": "FG000",
+                    "numSubjects": "0"
+                  },
+                  {
+                    "groupId": "FG001",
+                    "numSubjects": "20"
+                  },
+                  {
+                    "groupId": "FG002",
+                    "numSubjects": "16"
+                  }
+                ]
+              }
+            ],
+            "dropWithdraws": [
+              {
+                "type": "Adverse Event",
+                "reasons": [
+                  {
+                    "groupId": "FG000",
+                    "numSubjects": "0"
+                  },
+                  {
+                    "groupId": "FG001",
+                    "numSubjects": "2"
+                  },
+                  {
+                    "groupId": "FG002",
+                    "numSubjects": "2"
+                  }
+                ]
+              },
+              {
+                "type": "Lost to Follow-up",
+                "reasons": [
+                  {
+                    "groupId": "FG000",
+                    "numSubjects": "0"
+                  },
+                  {
+                    "groupId": "FG001",
+                    "numSubjects": "4"
+                  },
+                  {
+                    "groupId": "FG002",
+                    "numSubjects": "3"
+                  }
+                ]
+              },
+              {
+                "type": "Pregnancy",
+                "reasons": [
+                  {
+                    "groupId": "FG000",
+                    "numSubjects": "0"
+                  },
+                  {
+                    "groupId": "FG001",
+                    "numSubjects": "0"
+                  },
+                  {
+                    "groupId": "FG002",
+                    "numSubjects": "1"
+                  }
+                ]
+              },
+              {
+                "type": "Protocol Violation",
+                "reasons": [
+                  {
+                    "groupId": "FG000",
+                    "numSubjects": "0"
+                  },
+                  {
+                    "groupId": "FG001",
+                    "numSubjects": "5"
+                  },
+                  {
+                    "groupId": "FG002",
+                    "numSubjects": "2"
+                  }
+                ]
+              },
+              {
+                "type": "Withdrawal by Subject",
+                "reasons": [
+                  {
+                    "groupId": "FG000",
+                    "numSubjects": "0"
+                  },
+                  {
+                    "groupId": "FG001",
+                    "numSubjects": "9"
+                  },
+                  {
+                    "groupId": "FG002",
+                    "numSubjects": "8"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "baselineCharacteristicsModule": {
+        "groups": [
+          {
+            "id": "BG000",
+            "title": "Lumateperone 42 mg Open-label Treatment Phase",
+            "description": "An 18-week Open-label Treatment Phase (6-week run-in + 12-week stabilization) during which patients received open-label lumateperone 42 mg/day."
+          }
+        ],
+        "denoms": [
+          {
+            "units": "Participants",
+            "counts": [
+              {
+                "groupId": "BG000",
+                "value": "592"
+              }
+            ]
+          }
+        ],
+        "measures": [
+          {
+            "title": "Age, Continuous",
+            "paramType": "MEAN",
+            "dispersionType": "STANDARD_DEVIATION",
+            "unitOfMeasure": "years",
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "BG000",
+                        "value": "42.5",
+                        "spread": "10.80"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Sex: Female, Male",
+            "paramType": "COUNT_OF_PARTICIPANTS",
+            "unitOfMeasure": "Participants",
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "title": "Female",
+                    "measurements": [
+                      {
+                        "groupId": "BG000",
+                        "value": "178"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Male",
+                    "measurements": [
+                      {
+                        "groupId": "BG000",
+                        "value": "414"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Race/Ethnicity, Customized",
+            "paramType": "COUNT_OF_PARTICIPANTS",
+            "unitOfMeasure": "Participants",
+            "classes": [
+              {
+                "title": "White",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "BG000",
+                        "value": "299"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Black or African American",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "BG000",
+                        "value": "277"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Asian",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "BG000",
+                        "value": "8"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Native Hawaiian or Other Pacific Islander",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "BG000",
+                        "value": "1"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Other",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "BG000",
+                        "value": "2"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Multiple",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "BG000",
+                        "value": "5"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Region of Enrollment",
+            "paramType": "NUMBER",
+            "unitOfMeasure": "participants",
+            "classes": [
+              {
+                "title": "United States",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "BG000",
+                        "value": "382"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Poland",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "BG000",
+                        "value": "24"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Bulgaria",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "BG000",
+                        "value": "115"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Serbia",
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "BG000",
+                        "value": "71"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "outcomeMeasuresModule": {
+        "outcomeMeasures": [
+          {
+            "type": "PRIMARY",
+            "title": "Time to First Symptom Relapse During the Double-blind Treatment Phase",
+            "description": "Relapse during the DBTP was defined as meeting any one of the following criteria:\n\n* Psychiatric hospitalization or need for increased level of psychiatric care due to worsening of the patient's underlying condition;\n* Increase in PANSS total score by ≥ 30% for patients who scored 50 or higher at randomization or a 10-point or more increase in PANSS total score for patients who scored less than 50 at randomization ;\n* Increase in the Visit 14 CGI-S score by 2 or more points;\n* Deliberate self-injury or aggressive/violent behavior;\n* Any suicidal ideation or homicidal ideation;\n* Score of greater than 4 on 1 or more of the following PANSS items: P1, P2, P3, P6, P7, G8 or G14",
+            "populationDescription": "Double-blind Intent-to-Treat (DB ITT) Population includes all patients who were randomized into the DBTP, and took at least 1 dose of randomized study drug during the DBTP.",
+            "reportingStatus": "POSTED",
+            "paramType": "MEDIAN",
+            "dispersionType": "95% Confidence Interval",
+            "unitOfMeasure": "days",
+            "timeFrame": "Number of days from the randomization date to the first relapse date up to 26 weeks.",
+            "groups": [
+              {
+                "id": "OG000",
+                "title": "Lumateperone 42 mg",
+                "description": "Lumateperone 42 mg: Lumateperone 42 mg capsules administered orally, once daily."
+              },
+              {
+                "id": "OG001",
+                "title": "Placebo",
+                "description": "Placebo: Matching capsules administered orally, once daily."
+              }
+            ],
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "110"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "114"
+                  }
+                ]
+              }
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {
+                        "groupId": "OG000",
+                        "value": "NA",
+                        "lowerLimit": "NA",
+                        "upperLimit": "NA",
+                        "comment": "Not available due to insufficient number of events."
+                      },
+                      {
+                        "groupId": "OG001",
+                        "value": "NA",
+                        "lowerLimit": "NA",
+                        "upperLimit": "NA",
+                        "comment": "Not available due to insufficient number of events."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "analyses": [
+              {
+                "groupIds": [
+                  "OG000",
+                  "OG001"
+                ],
+                "nonInferiorityType": "SUPERIORITY",
+                "pValue": "0.0002",
+                "statisticalMethod": "Log Rank",
+                "paramType": "Hazard Ratio (HR)",
+                "paramValue": "0.37",
+                "ciPctValue": "95",
+                "ciNumSides": "TWO_SIDED",
+                "ciLowerLimit": "0.22",
+                "ciUpperLimit": "0.65"
+              }
+            ]
+          }
+        ]
+      },
+      "adverseEventsModule": {
+        "frequencyThreshold": "5",
+        "timeFrame": "From signing ICF until end of study procedures (up to 47 weeks), including 18 weeks of open-label treatment and up to 26 weeks of double-blind treatment.",
+        "description": "AE analysis for the Open-label Treatment Phase are based on the Run In Phase Safety Population which consists of all patients in the Enrolled Population who took at least 1 dose of open-label study drug during the Run In Phase. AE analysis for the Double-blind Treatment Phase (DBTP) are based on the Double-blind Safety Population which includes all patients who completed the Stabilization Phase, were randomized into the DBTP, and took at least 1 dose of randomized study drug during the DBTP.",
+        "eventGroups": [
+          {
+            "id": "EG000",
+            "title": "Lumateperone 42 mg Open-label Treatment Phase",
+            "description": "An 18-week Open-label Treatment Phase (6-week run-in + 12-week stabilization) during which patients received open-label lumateperone 42 mg/day.",
+            "deathsNumAffected": 1,
+            "deathsNumAtRisk": 592,
+            "seriousNumAffected": 23,
+            "seriousNumAtRisk": 592,
+            "otherNumAffected": 85,
+            "otherNumAtRisk": 592
+          },
+          {
+            "id": "EG001",
+            "title": "Lumateperone 42 mg Double-blind Treatment Phase",
+            "description": "An up-to-26-week Double-blind Treatment Phase (DBTP) during which patients were randomized in a 1:1 ratio to receive either lumateperone 42 mg/day or placebo.",
+            "deathsNumAffected": 0,
+            "deathsNumAtRisk": 110,
+            "seriousNumAffected": 1,
+            "seriousNumAtRisk": 110,
+            "otherNumAffected": 9,
+            "otherNumAtRisk": 110
+          },
+          {
+            "id": "EG002",
+            "title": "Placebo Double-blind Treatment Phase",
+            "description": "An up-to-26-week Double-blind Treatment Phase (DBTP) during which patients were randomized in a 1:1 ratio to receive either lumateperone 42 mg/day or placebo.",
+            "deathsNumAffected": 0,
+            "deathsNumAtRisk": 114,
+            "seriousNumAffected": 7,
+            "seriousNumAtRisk": 114,
+            "otherNumAffected": 10,
+            "otherNumAtRisk": 114
+          }
+        ],
+        "seriousEvents": [
+          {
+            "term": "Intestinal Obstruction",
+            "organSystem": "Gastrointestinal disorders",
+            "sourceVocabulary": "MedDRA 24.0",
+            "assessmentType": "SYSTEMATIC_ASSESSMENT",
+            "stats": [
+              {
+                "groupId": "EG000",
+                "numAffected": 1,
+                "numAtRisk": 592
+              },
+              {
+                "groupId": "EG001",
+                "numAffected": 0,
+                "numAtRisk": 110
+              },
+              {
+                "groupId": "EG002",
+                "numAffected": 0,
+                "numAtRisk": 114
+              }
+            ]
+          },
+          {
+            "term": "Covid-19",
+            "organSystem": "Infections and infestations",
+            "sourceVocabulary": "MedDRA 24.0",
+            "assessmentType": "SYSTEMATIC_ASSESSMENT",
+            "stats": [
+              {
+                "groupId": "EG000",
+                "numAffected": 1,
+                "numAtRisk": 592
+              },
+              {
+                "groupId": "EG001",
+                "numAffected": 0,
+                "numAtRisk": 110
+              },
+              {
+                "groupId": "EG002",
+                "numAffected": 0,
+                "numAtRisk": 114
+              }
+            ]
+          },
+          {
+            "term": "Acute Psychosis",
+            "organSystem": "Psychiatric disorders",
+            "sourceVocabulary": "MedDRA 24.0",
+            "assessmentType": "SYSTEMATIC_ASSESSMENT",
+            "stats": [
+              {
+                "groupId": "EG000",
+                "numAffected": 1,
+                "numAtRisk": 592
+              },
+              {
+                "groupId": "EG001",
+                "numAffected": 0,
+                "numAtRisk": 110
+              },
+              {
+                "groupId": "EG002",
+                "numAffected": 0,
+                "numAtRisk": 114
+              }
+            ]
+          },
+          {
+            "term": "Completed Suicide",
+            "organSystem": "Psychiatric disorders",
+            "sourceVocabulary": "MedDRA 24.0",
+            "assessmentType": "SYSTEMATIC_ASSESSMENT",
+            "stats": [
+              {
+                "groupId": "EG000",
+                "numAffected": 1,
+                "numAtRisk": 592
+              },
+              {
+                "groupId": "EG001",
+                "numAffected": 0,
+                "numAtRisk": 110
+              },
+              {
+                "groupId": "EG002",
+                "numAffected": 0,
+                "numAtRisk": 114
+              }
+            ]
+          },
+          {
+            "term": "Psychotic Disorder",
+            "organSystem": "Psychiatric disorders",
+            "sourceVocabulary": "MedDRA 24.0",
+            "assessmentType": "SYSTEMATIC_ASSESSMENT",
+            "stats": [
+              {
+                "groupId": "EG000",
+                "numAffected": 7,
+                "numAtRisk": 592
+              },
+              {
+                "groupId": "EG001",
+                "numAffected": 0,
+                "numAtRisk": 110
+              },
+              {
+                "groupId": "EG002",
+                "numAffected": 0,
+                "numAtRisk": 114
+              }
+            ]
+          },
+          {
+            "term": "Schizophrenia",
+            "organSystem": "Psychiatric disorders",
+            "sourceVocabulary": "MedDRA 24.0",
+            "assessmentType": "SYSTEMATIC_ASSESSMENT",
+            "stats": [
+              {
+                "groupId": "EG000",
+                "numAffected": 9,
+                "numAtRisk": 592
+              },
+              {
+                "groupId": "EG001",
+                "numAffected": 1,
+                "numAtRisk": 110
+              },
+              {
+                "groupId": "EG002",
+                "numAffected": 6,
+                "numAtRisk": 114
+              }
+            ]
+          },
+          {
+            "term": "Suicidal Ideation",
+            "organSystem": "Psychiatric disorders",
+            "sourceVocabulary": "MedDRA 24.0",
+            "assessmentType": "SYSTEMATIC_ASSESSMENT",
+            "stats": [
+              {
+                "groupId": "EG000",
+                "numAffected": 3,
+                "numAtRisk": 592
+              },
+              {
+                "groupId": "EG001",
+                "numAffected": 0,
+                "numAtRisk": 110
+              },
+              {
+                "groupId": "EG002",
+                "numAffected": 0,
+                "numAtRisk": 114
+              }
+            ]
+          },
+          {
+            "term": "Muscle Injury",
+            "organSystem": "Injury, poisoning and procedural complications",
+            "sourceVocabulary": "MedDRA 24.0",
+            "assessmentType": "SYSTEMATIC_ASSESSMENT",
+            "stats": [
+              {
+                "groupId": "EG000",
+                "numAffected": 0,
+                "numAtRisk": 592
+              },
+              {
+                "groupId": "EG001",
+                "numAffected": 0,
+                "numAtRisk": 110
+              },
+              {
+                "groupId": "EG002",
+                "numAffected": 1,
+                "numAtRisk": 114
+              }
+            ]
+          },
+          {
+            "term": "Acute Kidney Injury",
+            "organSystem": "Renal and urinary disorders",
+            "sourceVocabulary": "MedDRA 24.0",
+            "assessmentType": "SYSTEMATIC_ASSESSMENT",
+            "stats": [
+              {
+                "groupId": "EG000",
+                "numAffected": 0,
+                "numAtRisk": 592
+              },
+              {
+                "groupId": "EG001",
+                "numAffected": 0,
+                "numAtRisk": 110
+              },
+              {
+                "groupId": "EG002",
+                "numAffected": 1,
+                "numAtRisk": 114
+              }
+            ]
+          }
+        ],
+        "otherEvents": [
+          {
+            "term": "Headache",
+            "organSystem": "Nervous system disorders",
+            "sourceVocabulary": "MedDRA 24.0",
+            "assessmentType": "SYSTEMATIC_ASSESSMENT",
+            "stats": [
+              {
+                "groupId": "EG000",
+                "numAffected": 78,
+                "numAtRisk": 592
+              },
+              {
+                "groupId": "EG001",
+                "numAffected": 9,
+                "numAtRisk": 110
+              },
+              {
+                "groupId": "EG002",
+                "numAffected": 4,
+                "numAtRisk": 114
+              }
+            ]
+          },
+          {
+            "term": "Schizophrenia",
+            "organSystem": "Psychiatric disorders",
+            "sourceVocabulary": "MedDRA 24.0",
+            "assessmentType": "SYSTEMATIC_ASSESSMENT",
+            "stats": [
+              {
+                "groupId": "EG000",
+                "numAffected": 9,
+                "numAtRisk": 592
+              },
+              {
+                "groupId": "EG001",
+                "numAffected": 0,
+                "numAtRisk": 110
+              },
+              {
+                "groupId": "EG002",
+                "numAffected": 6,
+                "numAtRisk": 114
+              }
+            ]
+          }
+        ]
+      },
+      "moreInfoModule": {
+        "certainAgreement": {
+          "piSponsorEmployee": false,
+          "restrictiveAgreement": true
+        },
+        "pointOfContact": {
+          "title": "ITI Clinical Trials",
+          "organization": "Intra-Cellular Therapies, Inc.",
+          "email": "Participate-In-This-Study1@its.jnj.com",
+          "phone": "844-434-4210"
+        }
+      }
+    },
+    "documentSection": {
+      "largeDocumentModule": {
+        "largeDocs": [
+          {
+            "typeAbbrev": "Prot",
+            "hasProtocol": true,
+            "hasSap": false,
+            "hasIcf": false,
+            "label": "Study Protocol",
+            "date": "2022-05-23",
+            "uploadDate": "2025-09-23T17:40",
+            "filename": "Prot_000.pdf",
+            "size": 1103134
+          },
+          {
+            "typeAbbrev": "SAP",
+            "hasProtocol": false,
+            "hasSap": true,
+            "hasIcf": false,
+            "label": "Statistical Analysis Plan",
+            "date": "2024-09-19",
+            "uploadDate": "2025-09-24T12:07",
+            "filename": "SAP_001.pdf",
+            "size": 2145472
+          }
+        ]
+      }
+    },
+    "derivedSection": {
+      "miscInfoModule": {
+        "versionHolder": "2026-12-02",
+        "submissionTracking": {
+          "firstMcpInfo": {
+            "postDateStruct": {
+              "date": "2025-10-14",
+              "type": "ACTUAL"
+            }
+          }
+        }
+      },
+      "conditionBrowseModule": {
+        "meshes": [
+          {
+            "id": "D012559",
+            "term": "Schizophrenia"
+          }
+        ],
+        "ancestors": [
+          {
+            "id": "D019967",
+            "term": "Schizophrenia Spectrum and Other Psychotic Disorders"
+          },
+          {
+            "id": "D001523",
+            "term": "Mental Disorders"
+          }
+        ]
+      },
+      "interventionBrowseModule": {
+        "meshes": [
+          {
+            "id": "C000705749",
+            "term": "lumateperone"
+          }
+        ]
+      }
+    },
+    "hasResults": true
+  }
+}

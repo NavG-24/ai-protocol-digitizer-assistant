@@ -1,0 +1,261 @@
+{
+  "name": "NCT06238817",
+  "design": {
+    "objectives": [
+      {
+        "level": "primary",
+        "text": "To establish the efficacy of ruxolitinib cream in participants with moderate AD who had an inadequate response to, or are intolerant to, or contraindicated to TCSs and TCIs.",
+        "endpoints": [
+          {
+            "text": "Proportion of participants with EASI75 from baseline at Week 8.",
+            "page": 25,
+            "source_text": "• Proportion of participants with EASI75 from",
+            "verified": true
+          },
+          {
+            "text": "Proportion of participants with IGA-TS at Week 8.",
+            "page": 25,
+            "source_text": "• Proportion of participants with IGA-TS at Week 8.",
+            "verified": true
+          }
+        ],
+        "page": 25,
+        "source_text": "To establish the efficacy of ruxolitinib cream in",
+        "verified": true
+      },
+      {
+        "level": "secondary",
+        "text": "Key Secondary: To further assess the treatment effects of ruxolitinib cream in participants with moderate AD who had an inadequate response to, or are intolerant to, or contraindicated to TCSs and TCIs.",
+        "endpoints": [
+          {
+            "text": "Proportion of participants with ITCH4 from baseline to Week 8.",
+            "page": 25,
+            "source_text": "• Proportion of participants with ITCH4 from baseline",
+            "verified": true
+          },
+          {
+            "text": "Proportion of participants with ITCH4 from baseline to Day 7.",
+            "page": 25,
+            "source_text": "to Day 7.",
+            "verified": true
+          },
+          {
+            "text": "Proportion of participants with ITCH4 from baseline to Day 3.",
+            "page": 25,
+            "source_text": "to Day 3.",
+            "verified": true
+          },
+          {
+            "text": "Proportion of participants with ITCH4 from baseline to Day 2.",
+            "page": 25,
+            "source_text": "to Day 2.",
+            "verified": true
+          }
+        ],
+        "page": 25,
+        "source_text": "To further assess the treatment effects of ruxolitinib",
+        "verified": true
+      },
+      {
+        "level": "secondary",
+        "text": "To evaluate the safety and tolerability of ruxolitinib cream in participants with moderate AD who had an inadequate response to, or are intolerant to, or contraindicated to TCSs and TCIs.",
+        "endpoints": [
+          {
+            "text": "The type, frequency, and severity of AEs as well as changes from baseline in vital signs and laboratory data for hematology and serum chemistry.",
+            "page": 25,
+            "source_text": "• The type, frequency, and severity of AEs as well as",
+            "verified": true
+          }
+        ],
+        "page": 25,
+        "source_text": "To evaluate the safety and tolerability of ruxolitinib",
+        "verified": true
+      },
+      {
+        "level": "secondary",
+        "text": "To further evaluate the efficacy of ruxolitinib cream in participants with moderate AD who had an inadequate response to, or are intolerant to, or contraindicated to TCSs and TCIs.",
+        "endpoints": [
+          {
+            "text": "Proportion of participants with EASI75 from baseline at each postbaseline visit except Week 8.",
+            "page": 25,
+            "source_text": "baseline at each postbaseline visit except Week 8.",
+            "verified": true
+          },
+          {
+            "text": "Proportion of participants with IGA-TS from baseline at each postbaseline visit except Week 8.",
+            "page": 25,
+            "source_text": "• Proportion of participants with IGA-TS from",
+            "verified": true
+          },
+          {
+            "text": "Proportion of participants with ITCH4 from baseline at each postbaseline visit except Week 8.",
+            "page": 25,
+            "source_text": "at each postbaseline visit except Week 8.",
+            "verified": true
+          },
+          {
+            "text": "Time to achieve ITCH4 during the VC period.",
+            "page": 25,
+            "source_text": "• Time to achieve ITCH4 during the VC period.",
+            "verified": true
+          },
+          {
+            "text": "Time to achieve ITCH2 during the VC period.",
+            "page": 25,
+            "source_text": "• Time to achieve ITCH2 during the VC period.",
+            "verified": true
+          },
+          {
+            "text": "Change from baseline (pre–study cream application) in current Itch NRS score at 5, 15, 30, 45, and 60 minutes and 2, 4, and 6 hours post–initial dose on Day 1.",
+            "page": 25,
+            "source_text": "• Change from baseline (pre–study cream application)",
+            "verified": true
+          },
+          {
+            "text": "Proportion of participants achieving at least a 2-point decrease from baseline in current Itch NRS score at 5, 15, 30, 45, and 60 minutes and 2, 4, and 6 hours post–initial dose on Day 1.",
+            "page": 25,
+            "source_text": "• Proportion of participants achieving at least a 2-point",
+            "verified": true
+          }
+        ],
+        "page": 25,
+        "source_text": "To further evaluate the efficacy of ruxolitinib cream in",
+        "verified": true
+      }
+    ],
+    "eligibility": [],
+    "interventions": [
+      {
+        "name": "Ruxolitinib 1.5% cream",
+        "role": "investigational",
+        "type": "drug",
+        "dose": "1.5%",
+        "route": "topical",
+        "frequency": "BID",
+        "page": 28,
+        "source_text": "randomized 2:1 to blinded treatment with ruxolitinib 1.5% cream BID or vehicle cream BID,",
+        "verified": true
+      },
+      {
+        "name": "Vehicle cream",
+        "role": "placebo",
+        "type": "drug",
+        "dose": "vehicle",
+        "route": "topical",
+        "frequency": "BID",
+        "page": 28,
+        "source_text": "randomized 2:1 to blinded treatment with ruxolitinib 1.5% cream BID or vehicle cream BID,",
+        "verified": true
+      }
+    ],
+    "arms": [
+      {
+        "name": "Ruxolitinib 1.5% cream BID",
+        "type": "investigational",
+        "description": "Blinded ruxolitinib 1.5% cream BID for 8-week VC period, continuing in VCE period if EASI50 achieved",
+        "interventions": [
+          "Ruxolitinib 1.5% cream"
+        ],
+        "page": 28,
+        "source_text": "randomized 2:1 to blinded treatment with ruxolitinib 1.5% cream BID or vehicle cream BID,",
+        "verified": true
+      },
+      {
+        "name": "Vehicle cream BID",
+        "type": "placebo control",
+        "description": "Blinded vehicle cream BID for 8-week VC period, continuing in VCE period if EASI50 achieved",
+        "interventions": [
+          "Vehicle cream"
+        ],
+        "page": 28,
+        "source_text": "randomized 2:1 to blinded treatment with ruxolitinib 1.5% cream BID or vehicle cream BID,",
+        "verified": true
+      },
+      {
+        "name": "Ruxolitinib 1.5% cream open-label escape arm",
+        "type": "other",
+        "description": "Open-label ruxolitinib 1.5% cream for participants not achieving EASI50 at Week 8 or losing EASI50 during VCE",
+        "interventions": [
+          "Ruxolitinib 1.5% cream"
+        ],
+        "page": 28,
+        "source_text": "response. Participants will be eligible to enter the ruxolitinib 1.5% cream open-label escape arm",
+        "verified": true
+      }
+    ],
+    "epochs": [
+      {
+        "name": "Screening",
+        "type": "screening",
+        "description": "28 (+ 7) days",
+        "page": 29,
+        "source_text": "28 (+ 7) days in the screening period, 8 weeks in the VC period, 16 weeks in the VCE period,",
+        "verified": true
+      },
+      {
+        "name": "Vehicle-controlled period",
+        "type": "blinded treatment",
+        "description": "8 weeks continuous BID treatment",
+        "page": 28,
+        "source_text": "During the 8-week VC period, participants will apply study cream BID to all areas identified for",
+        "verified": true
+      },
+      {
+        "name": "Vehicle-controlled extension period",
+        "type": "blinded treatment",
+        "description": "16 weeks as-needed treatment; escape arm open-label available",
+        "page": 29,
+        "source_text": "28 (+ 7) days in the screening period, 8 weeks in the VC period, 16 weeks in the VCE period,",
+        "verified": true
+      },
+      {
+        "name": "Safety follow-up",
+        "type": "follow-up",
+        "description": "30 (+ 7) days after Week 24 or ET",
+        "page": 29,
+        "source_text": "and 30 (+ 7) days in the safety follow-up period.",
+        "verified": true
+      }
+    ],
+    "design": {
+      "model": "parallel",
+      "blinding": "double blind",
+      "randomized": true,
+      "planned_enrollment": 225,
+      "healthy_volunteers": false,
+      "page": 28,
+      "source_text": "cream will be assigned at the Day 1/baseline visit. Approximately 225 participants will be",
+      "verified": true
+    },
+    "pages_read": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      28,
+      29,
+      30
+    ]
+  },
+  "reviewed": []
+}

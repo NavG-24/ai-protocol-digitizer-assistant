@@ -1,0 +1,869 @@
+{
+  "name": "NCT04959032",
+  "pages": [
+    17,
+    18,
+    19,
+    20
+  ],
+  "soa": {
+    "study": "Protocol ITI-007-304 (Schizophrenia Relapse Prevention Study), Amendment #2, 23 May 2022",
+    "visits": [
+      {
+        "visit": "Visit 1",
+        "period": "Screening",
+        "timing": "End of Study Week -1",
+        "window": "",
+        "page": 17
+      },
+      {
+        "visit": "Visit 2",
+        "period": "Baseline Day",
+        "timing": "End of Study Week 0",
+        "window": "",
+        "page": 17
+      },
+      {
+        "visit": "Visit 3",
+        "period": "Open-label Run In Phase",
+        "timing": "End of Study Week 1",
+        "window": "",
+        "page": 17
+      },
+      {
+        "visit": "Visit 4",
+        "period": "Open-label Run In Phase",
+        "timing": "End of Study Week 2",
+        "window": "",
+        "page": 17
+      },
+      {
+        "visit": "Visit 5",
+        "period": "Open-label Run In Phase",
+        "timing": "End of Study Week 3",
+        "window": "",
+        "page": 17
+      },
+      {
+        "visit": "Visit 6",
+        "period": "Open-label Run In Phase",
+        "timing": "End of Study Week 4",
+        "window": "",
+        "page": 17
+      },
+      {
+        "visit": "Visit 7",
+        "period": "Open-label Run In Phase",
+        "timing": "End of Study Week 5",
+        "window": "",
+        "page": 17
+      },
+      {
+        "visit": "Visit 8",
+        "period": "Open-label Run In Phase",
+        "timing": "End of Study Week 6",
+        "window": "",
+        "page": 17
+      },
+      {
+        "visit": "Visit 9",
+        "period": "Open-label Stabilization Phase",
+        "timing": "End of Study Week 8",
+        "window": "",
+        "page": 17
+      },
+      {
+        "visit": "Visit 10",
+        "period": "Open-label Stabilization Phase",
+        "timing": "End of Study Week 10",
+        "window": "",
+        "page": 17
+      },
+      {
+        "visit": "Visit 11",
+        "period": "Open-label Stabilization Phase",
+        "timing": "End of Study Week 12",
+        "window": "",
+        "page": 17
+      },
+      {
+        "visit": "Visit 12",
+        "period": "Open-label Stabilization Phase",
+        "timing": "End of Study Week 14",
+        "window": "",
+        "page": 17
+      },
+      {
+        "visit": "Visit 13",
+        "period": "Open-label Stabilization Phase",
+        "timing": "End of Study Week 16",
+        "window": "",
+        "page": 17
+      },
+      {
+        "visit": "Visit 14",
+        "period": "Open-label Stabilization Phase",
+        "timing": "End of Study Week 18",
+        "window": "",
+        "page": 17
+      },
+      {
+        "visit": "Visit 15",
+        "period": "Double-blind Treatment Phase",
+        "timing": "End of Study Week 19",
+        "window": "",
+        "page": 19
+      },
+      {
+        "visit": "Visit 16",
+        "period": "Double-blind Treatment Phase",
+        "timing": "End of Study Week 20",
+        "window": "",
+        "page": 19
+      },
+      {
+        "visit": "Visit 17",
+        "period": "Double-blind Treatment Phase",
+        "timing": "End of Study Week 21",
+        "window": "",
+        "page": 19
+      },
+      {
+        "visit": "Visit 18",
+        "period": "Double-blind Treatment Phase",
+        "timing": "End of Study Week 22",
+        "window": "",
+        "page": 19
+      },
+      {
+        "visit": "Visit 19",
+        "period": "Double-blind Treatment Phase",
+        "timing": "End of Study Week 24",
+        "window": "",
+        "page": 19
+      },
+      {
+        "visit": "Visit 20",
+        "period": "Double-blind Treatment Phase",
+        "timing": "End of Study Week 26",
+        "window": "",
+        "page": 19
+      },
+      {
+        "visit": "Visit 21",
+        "period": "Double-blind Treatment Phase",
+        "timing": "End of Study Week 28",
+        "window": "",
+        "page": 19
+      },
+      {
+        "visit": "Visit 22",
+        "period": "Double-blind Treatment Phase",
+        "timing": "End of Study Week 30",
+        "window": "",
+        "page": 19
+      },
+      {
+        "visit": "Visit 23",
+        "period": "Double-blind Treatment Phase",
+        "timing": "End of Study Week 32",
+        "window": "",
+        "page": 19
+      },
+      {
+        "visit": "Visit 24",
+        "period": "Double-blind Treatment Phase",
+        "timing": "End of Study Week 34",
+        "window": "",
+        "page": 19
+      },
+      {
+        "visit": "Visit 25",
+        "period": "Double-blind Treatment Phase",
+        "timing": "End of Study Week 36",
+        "window": "",
+        "page": 19
+      },
+      {
+        "visit": "Visit 26",
+        "period": "Double-blind Treatment Phase",
+        "timing": "End of Study Week 38",
+        "window": "",
+        "page": 19
+      },
+      {
+        "visit": "Visit 27",
+        "period": "Double-blind Treatment Phase",
+        "timing": "End of Study Week 40",
+        "window": "",
+        "page": 19
+      },
+      {
+        "visit": "Visit 28",
+        "period": "Double-blind Treatment Phase",
+        "timing": "End of Study Week 42",
+        "window": "",
+        "page": 19
+      },
+      {
+        "visit": "Visit 29/ET",
+        "period": "Double-blind Treatment Phase",
+        "timing": "End of Study Week 44",
+        "window": "",
+        "page": 19
+      },
+      {
+        "visit": "Visit 30",
+        "period": "SFU",
+        "timing": "End of Study Week 46",
+        "window": "",
+        "page": 19
+      }
+    ],
+    "assessments": [
+      {
+        "assessment": "Informed consent",
+        "category": "Screening/Eligibility",
+        "visits": [
+          "Visit 1"
+        ],
+        "notes": "",
+        "page": 17
+      },
+      {
+        "assessment": "Caregiver consent",
+        "category": "Screening/Eligibility",
+        "visits": [
+          "Visit 1"
+        ],
+        "notes": "Caregiver consent to be obtained at Visit 1 or at any time before the patient is discharged from the inpatient facility during the RIP.",
+        "page": 17
+      },
+      {
+        "assessment": "Inclusion/exclusion",
+        "category": "Screening/Eligibility",
+        "visits": [
+          "Visit 1",
+          "Visit 2"
+        ],
+        "notes": "",
+        "page": 17
+      },
+      {
+        "assessment": "Assess for SP eligibility",
+        "category": "Screening/Eligibility",
+        "visits": [
+          "Visit 8"
+        ],
+        "notes": "Patients may continue into the Stabilization Phase only if: completion of the 6-week RIP; PANSS total score ≤ 60 at Visit 8; at least 20% decrease in PANSS total score from RIP Baseline (Visit 2) to Visit 8; CGI-S score ≤ 4 at Visit 8; score ≤ 4 on each of PANSS items P1, P2, P3, P6, P7, G8, and G14 at Visit 8; no significant tolerability issues as judged by the Investigator at Visit 8.",
+        "page": 17
+      },
+      {
+        "assessment": "Assess randomization eligibility",
+        "category": "Screening/Eligibility",
+        "visits": [
+          "Visit 14"
+        ],
+        "notes": "For eligible patients, randomization for the DBTP will occur at Visit 14 (end of Week 18) which will serve as the DBTP baseline. Randomization (Visit 14) assessments must be performed in person.",
+        "page": 17
+      },
+      {
+        "assessment": "Medical and psychiatric history",
+        "category": "Medical History",
+        "visits": [
+          "Visit 1"
+        ],
+        "notes": "",
+        "page": 17
+      },
+      {
+        "assessment": "Prior medications",
+        "category": "Medications",
+        "visits": [
+          "Visit 1"
+        ],
+        "notes": "",
+        "page": 17
+      },
+      {
+        "assessment": "Physical examination",
+        "category": "Safety",
+        "visits": [
+          "Visit 1",
+          "Visit 14"
+        ],
+        "notes": "",
+        "page": 17
+      },
+      {
+        "assessment": "Clinical laboratory tests",
+        "category": "Safety/Laboratory",
+        "visits": [
+          "Visit 1",
+          "Visit 2",
+          "Visit 5",
+          "Visit 8",
+          "Visit 10",
+          "Visit 12",
+          "Visit 14"
+        ],
+        "notes": "At all visits after Visit 1, patients must have fasted for at least 8 hours. Hepatitis screening at Visit 1 only. HbA1c at Visits 1, 14, and 29/ET only; fasting insulin at Visits 2, 14, and 29/ET only. TSH at Screening only; if abnormal, free thyroxine and free triiodothyronine assayed. Unscheduled repeat laboratory assessments may be performed at any time for safety reasons or at Investigator discretion. Local laboratory testing permitted if on-site not feasible.",
+        "page": 17
+      },
+      {
+        "assessment": "Urine drug screen",
+        "category": "Safety/Laboratory",
+        "visits": [
+          "Visit 1",
+          "Visit 2",
+          "Visit 8",
+          "Visit 14"
+        ],
+        "notes": "An unscheduled visit for urine drug and alcohol screening test can be conducted at any time during the study at the Investigator's discretion.",
+        "page": 17
+      },
+      {
+        "assessment": "Pregnancy test",
+        "category": "Safety/Laboratory",
+        "visits": [
+          "Visit 1",
+          "Visit 2",
+          "Visit 5",
+          "Visit 8",
+          "Visit 10",
+          "Visit 12",
+          "Visit 14"
+        ],
+        "notes": "Urine and serum pregnancy tests administered to FOCBP. Urine pregnancy testing will use a urine dipstick.",
+        "page": 17
+      },
+      {
+        "assessment": "Vital signs",
+        "category": "Safety",
+        "visits": [
+          "Visit 1",
+          "Visit 2",
+          "Visit 3",
+          "Visit 4",
+          "Visit 5",
+          "Visit 6",
+          "Visit 7",
+          "Visit 8",
+          "Visit 9",
+          "Visit 10",
+          "Visit 11",
+          "Visit 12",
+          "Visit 13",
+          "Visit 14"
+        ],
+        "notes": "Include respiratory rate, body temperature, pulse rate, blood pressure, and body weight. BP and pulse assessed supine and standing. Height and BMI measured only at Visit 1. Waist circumference measured at Visits 1, 14, and 29/ET.",
+        "page": 17
+      },
+      {
+        "assessment": "12-lead ECG",
+        "category": "Safety",
+        "visits": [
+          "Visit 1",
+          "Visit 2",
+          "Visit 5",
+          "Visit 8",
+          "Visit 10",
+          "Visit 12",
+          "Visit 14"
+        ],
+        "notes": "Unscheduled visits for repeat ECG assessments may be performed at any time for safety reasons or at the discretion of the Investigator. Local ECG testing permitted if on-site not feasible.",
+        "page": 17
+      },
+      {
+        "assessment": "Modified SCID-5-CT",
+        "category": "Efficacy/Psychiatric",
+        "visits": [
+          "Visit 1"
+        ],
+        "notes": "",
+        "page": 17
+      },
+      {
+        "assessment": "SCI-PANSS",
+        "category": "Efficacy",
+        "visits": [
+          "Visit 1",
+          "Visit 2",
+          "Visit 3",
+          "Visit 4",
+          "Visit 5",
+          "Visit 6",
+          "Visit 7",
+          "Visit 8",
+          "Visit 9",
+          "Visit 10",
+          "Visit 11",
+          "Visit 12",
+          "Visit 13",
+          "Visit 14"
+        ],
+        "notes": "Remote assessment should be performed if possible with caregiver input if available; for visits requiring stability criteria, must be performed and documented at a minimum.",
+        "page": 17
+      },
+      {
+        "assessment": "CGI-S",
+        "category": "Efficacy",
+        "visits": [
+          "Visit 1",
+          "Visit 2",
+          "Visit 3",
+          "Visit 4",
+          "Visit 5",
+          "Visit 6",
+          "Visit 7",
+          "Visit 8",
+          "Visit 9",
+          "Visit 10",
+          "Visit 11",
+          "Visit 12",
+          "Visit 13",
+          "Visit 14"
+        ],
+        "notes": "Remote assessment should be performed if possible with caregiver input if available; for visits requiring stability criteria, must be performed and documented at a minimum.",
+        "page": 17
+      },
+      {
+        "assessment": "CDSS",
+        "category": "Efficacy",
+        "visits": [
+          "Visit 2",
+          "Visit 8",
+          "Visit 14"
+        ],
+        "notes": "Remote assessment should be performed if possible with caregiver input if available.",
+        "page": 17
+      },
+      {
+        "assessment": "PSP",
+        "category": "Efficacy",
+        "visits": [
+          "Visit 2",
+          "Visit 8",
+          "Visit 14"
+        ],
+        "notes": "Remote assessment should be performed if possible with caregiver input if available.",
+        "page": 17
+      },
+      {
+        "assessment": "C-SSRS",
+        "category": "Safety",
+        "visits": [
+          "Visit 1",
+          "Visit 2",
+          "Visit 3",
+          "Visit 4",
+          "Visit 5",
+          "Visit 6",
+          "Visit 7",
+          "Visit 8",
+          "Visit 9",
+          "Visit 10",
+          "Visit 11",
+          "Visit 12",
+          "Visit 13",
+          "Visit 14"
+        ],
+        "notes": "Remote assessment should be performed if possible with caregiver input if available; for visits requiring stability criteria, must be performed and documented at a minimum.",
+        "page": 17
+      },
+      {
+        "assessment": "BARS/AIMS/SAS",
+        "category": "Safety",
+        "visits": [
+          "Visit 1",
+          "Visit 2",
+          "Visit 3",
+          "Visit 4",
+          "Visit 5",
+          "Visit 6",
+          "Visit 7",
+          "Visit 8",
+          "Visit 9",
+          "Visit 10",
+          "Visit 11",
+          "Visit 12",
+          "Visit 13",
+          "Visit 14"
+        ],
+        "notes": "",
+        "page": 17
+      },
+      {
+        "assessment": "Adverse events",
+        "category": "Safety",
+        "visits": [
+          "Visit 2",
+          "Visit 3",
+          "Visit 4",
+          "Visit 5",
+          "Visit 6",
+          "Visit 7",
+          "Visit 8",
+          "Visit 9",
+          "Visit 10",
+          "Visit 11",
+          "Visit 12",
+          "Visit 13",
+          "Visit 14"
+        ],
+        "notes": "For visits requiring stability criteria, AE evaluation must be performed and documented at a minimum.",
+        "page": 17
+      },
+      {
+        "assessment": "Concomitant medications",
+        "category": "Medications",
+        "visits": [
+          "Visit 1",
+          "Visit 2",
+          "Visit 3",
+          "Visit 4",
+          "Visit 5",
+          "Visit 6",
+          "Visit 7",
+          "Visit 8",
+          "Visit 9",
+          "Visit 10",
+          "Visit 11",
+          "Visit 12",
+          "Visit 13",
+          "Visit 14"
+        ],
+        "notes": "",
+        "page": 17
+      },
+      {
+        "assessment": "Study drug dispensing",
+        "category": "Study Drug",
+        "visits": [
+          "Visit 2",
+          "Visit 3",
+          "Visit 4",
+          "Visit 5",
+          "Visit 6",
+          "Visit 7",
+          "Visit 8",
+          "Visit 9",
+          "Visit 10",
+          "Visit 11",
+          "Visit 12",
+          "Visit 13",
+          "Visit 14"
+        ],
+        "notes": "Site staff will administer open-label study drug while patients are in the inpatient facility. Dispensing performed by site staff after patients have been discharged from the inpatient facility.",
+        "page": 17
+      },
+      {
+        "assessment": "Study drug return",
+        "category": "Study Drug",
+        "visits": [
+          "Visit 3",
+          "Visit 4",
+          "Visit 5",
+          "Visit 6",
+          "Visit 7",
+          "Visit 8",
+          "Visit 9",
+          "Visit 10",
+          "Visit 11",
+          "Visit 12",
+          "Visit 13",
+          "Visit 14"
+        ],
+        "notes": "Study drug return performed by site staff after patients have been discharged from the inpatient facility.",
+        "page": 17
+      },
+      {
+        "assessment": "Physical exam",
+        "category": "Safety",
+        "visits": [
+          "Visit 29/ET"
+        ],
+        "notes": "",
+        "page": 19
+      },
+      {
+        "assessment": "Clinical laboratory tests",
+        "category": "Safety/Laboratory",
+        "visits": [
+          "Visit 18",
+          "Visit 20",
+          "Visit 24",
+          "Visit 29/ET"
+        ],
+        "notes": "Patients required to have fasted for at least 8 hours. Unscheduled repeat laboratory assessments may be performed at any time for safety reasons or at Investigator discretion. HbA1c and fasting insulin measured at Visit 29/ET only.",
+        "page": 19
+      },
+      {
+        "assessment": "Urine drug screen",
+        "category": "Safety/Laboratory",
+        "visits": [
+          "Visit 18",
+          "Visit 20",
+          "Visit 24",
+          "Visit 29/ET"
+        ],
+        "notes": "An unscheduled visit for urine drug and alcohol screening test can be conducted at any time during the study at the Investigator's discretion.",
+        "page": 19
+      },
+      {
+        "assessment": "Pregnancy test",
+        "category": "Safety/Laboratory",
+        "visits": [
+          "Visit 18",
+          "Visit 20",
+          "Visit 22",
+          "Visit 24",
+          "Visit 26",
+          "Visit 29/ET"
+        ],
+        "notes": "Urine and serum pregnancy tests administered to FOCBP. Urine pregnancy testing will use a urine dipstick.",
+        "page": 19
+      },
+      {
+        "assessment": "Vital signs",
+        "category": "Safety",
+        "visits": [
+          "Visit 15",
+          "Visit 16",
+          "Visit 17",
+          "Visit 18",
+          "Visit 19",
+          "Visit 20",
+          "Visit 21",
+          "Visit 22",
+          "Visit 23",
+          "Visit 24",
+          "Visit 25",
+          "Visit 26",
+          "Visit 27",
+          "Visit 28",
+          "Visit 29/ET",
+          "Visit 30"
+        ],
+        "notes": "Include respiratory rate, body temperature, pulse rate, blood pressure, and body weight. Waist circumference measured at Visits 18, 24, and 29/ET. BP and pulse assessed supine and standing.",
+        "page": 19
+      },
+      {
+        "assessment": "12-lead ECG",
+        "category": "Safety",
+        "visits": [
+          "Visit 18",
+          "Visit 20",
+          "Visit 24",
+          "Visit 29/ET"
+        ],
+        "notes": "Unscheduled visits for repeat ECG assessments may be performed at any time for safety reasons or at the discretion of the Investigator.",
+        "page": 19
+      },
+      {
+        "assessment": "SCI-PANSS",
+        "category": "Efficacy",
+        "visits": [
+          "Visit 15",
+          "Visit 16",
+          "Visit 17",
+          "Visit 18",
+          "Visit 19",
+          "Visit 20",
+          "Visit 21",
+          "Visit 22",
+          "Visit 23",
+          "Visit 24",
+          "Visit 25",
+          "Visit 26",
+          "Visit 27",
+          "Visit 28",
+          "Visit 29/ET"
+        ],
+        "notes": "Remote assessment should be performed if possible with caregiver input if available.",
+        "page": 19
+      },
+      {
+        "assessment": "CGI-S",
+        "category": "Efficacy",
+        "visits": [
+          "Visit 15",
+          "Visit 16",
+          "Visit 17",
+          "Visit 18",
+          "Visit 19",
+          "Visit 20",
+          "Visit 21",
+          "Visit 22",
+          "Visit 23",
+          "Visit 24",
+          "Visit 25",
+          "Visit 26",
+          "Visit 27",
+          "Visit 28",
+          "Visit 29/ET"
+        ],
+        "notes": "Remote assessment should be performed if possible with caregiver input if available.",
+        "page": 19
+      },
+      {
+        "assessment": "CDSS",
+        "category": "Efficacy",
+        "visits": [
+          "Visit 20",
+          "Visit 24",
+          "Visit 29/ET"
+        ],
+        "notes": "",
+        "page": 19
+      },
+      {
+        "assessment": "PSP",
+        "category": "Efficacy",
+        "visits": [
+          "Visit 20",
+          "Visit 24",
+          "Visit 29/ET"
+        ],
+        "notes": "",
+        "page": 19
+      },
+      {
+        "assessment": "C-SSRS",
+        "category": "Safety",
+        "visits": [
+          "Visit 15",
+          "Visit 16",
+          "Visit 17",
+          "Visit 18",
+          "Visit 19",
+          "Visit 20",
+          "Visit 21",
+          "Visit 22",
+          "Visit 23",
+          "Visit 24",
+          "Visit 25",
+          "Visit 26",
+          "Visit 27",
+          "Visit 28",
+          "Visit 29/ET"
+        ],
+        "notes": "",
+        "page": 19
+      },
+      {
+        "assessment": "BARS/AIMS/SAS",
+        "category": "Safety",
+        "visits": [
+          "Visit 15",
+          "Visit 16",
+          "Visit 17",
+          "Visit 18",
+          "Visit 19",
+          "Visit 20",
+          "Visit 21",
+          "Visit 22",
+          "Visit 23",
+          "Visit 25",
+          "Visit 27",
+          "Visit 29/ET"
+        ],
+        "notes": "",
+        "page": 19
+      },
+      {
+        "assessment": "Adverse events",
+        "category": "Safety",
+        "visits": [
+          "Visit 15",
+          "Visit 16",
+          "Visit 17",
+          "Visit 18",
+          "Visit 19",
+          "Visit 20",
+          "Visit 21",
+          "Visit 22",
+          "Visit 23",
+          "Visit 24",
+          "Visit 25",
+          "Visit 26",
+          "Visit 27",
+          "Visit 28",
+          "Visit 29/ET",
+          "Visit 30"
+        ],
+        "notes": "",
+        "page": 19
+      },
+      {
+        "assessment": "Concomitant medications",
+        "category": "Medications",
+        "visits": [
+          "Visit 15",
+          "Visit 16",
+          "Visit 17",
+          "Visit 18",
+          "Visit 19",
+          "Visit 20",
+          "Visit 21",
+          "Visit 22",
+          "Visit 23",
+          "Visit 24",
+          "Visit 25",
+          "Visit 26",
+          "Visit 27",
+          "Visit 28",
+          "Visit 29/ET",
+          "Visit 30"
+        ],
+        "notes": "",
+        "page": 19
+      },
+      {
+        "assessment": "Study drug dispensing",
+        "category": "Study Drug",
+        "visits": [
+          "Visit 15",
+          "Visit 16",
+          "Visit 17",
+          "Visit 18",
+          "Visit 19",
+          "Visit 20",
+          "Visit 21",
+          "Visit 22",
+          "Visit 23",
+          "Visit 24",
+          "Visit 25",
+          "Visit 26",
+          "Visit 27",
+          "Visit 28"
+        ],
+        "notes": "",
+        "page": 19
+      },
+      {
+        "assessment": "Study drug return",
+        "category": "Study Drug",
+        "visits": [
+          "Visit 15",
+          "Visit 16",
+          "Visit 17",
+          "Visit 18",
+          "Visit 19",
+          "Visit 20",
+          "Visit 21",
+          "Visit 22",
+          "Visit 23",
+          "Visit 24",
+          "Visit 25",
+          "Visit 26",
+          "Visit 27",
+          "Visit 28",
+          "Visit 29/ET"
+        ],
+        "notes": "",
+        "page": 19
+      }
+    ]
+  }
+}
