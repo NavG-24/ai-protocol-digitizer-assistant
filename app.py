@@ -107,6 +107,13 @@ def load(pdf_bytes, name):
     st.session_state.chat = []
 
 
+def missing_criteria(data):
+    """Warnings about eligibility criteria that look missing from the extracted design."""
+    if not data["design"]:
+        return []
+    return D.completeness_warnings(data["design"], parse.page_texts(st.session_state.pdf))
+
+
 def paid_button(label, extract, data, box=st, **kw):
     """A button that spends API credit. It is off when this session has no key (the likely cause of
     the 2 November demo crash), and a failed call shows its reason instead of a traceback."""
@@ -304,7 +311,7 @@ with main_checks:
                    "references point to real objects, visits and epochs are in order, every arm has a "
                    "cell in every epoch, the timeline starts and ends, and key content is present. "
                    "They are modelled on CDISC CORE rules but are not the official engine.")
-        found = rules.check(doc5)
+        found = rules.check(doc5, missing_criteria(data))
         failed = {r["Rule"] for r in found}
         c1, c2, c3 = st.columns(3)
         c1.metric("Rules passed", f"{len(rules.RULES) - len(failed)} of {len(rules.RULES)}")
@@ -373,6 +380,8 @@ with main_design:
         c3.metric("Arms", len(d["arms"]))
         c4.metric("Epochs", len(d["epochs"]))
         c5.metric("On cited page", f"{sum(1 for i in items if i.get('verified'))} of {len(items)}")
+        for message in missing_criteria(data):
+            st.warning(f"**Eligibility may be incomplete.** {message} Check the PDF or re-extract.")
         info = d["design"]
         st.info(f"**Design:** {info['model']}, {info['blinding']}, "
                 f"{'randomized' if info['randomized'] else 'not randomized'}, planned enrollment "
