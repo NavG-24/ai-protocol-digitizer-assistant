@@ -1,0 +1,856 @@
+{
+  "name": "NCT04701983",
+  "design": {
+    "objectives": [
+      {
+        "level": "primary",
+        "text": "Evaluate the efficacy of itepekimab compared with placebo on the annualized rate of acute moderate-or-severe COPD exacerbations in former smokers with moderate-to-severe COPD",
+        "endpoints": [
+          {
+            "text": "Annualized rate of moderate or severe acute exacerbation of COPD (AECOPD) over the placebo-controlled treatment period",
+            "page": 38,
+            "source_text": "Annualized rate of moderate or severe acute",
+            "verified": true
+          }
+        ],
+        "page": 38,
+        "source_text": "Evaluate the efficacy of itepekimab compared with",
+        "verified": true
+      },
+      {
+        "level": "secondary",
+        "text": "Evaluate the efficacy of itepekimab compared with placebo on pulmonary function in former smokers with moderate-to-severe COPD",
+        "endpoints": [
+          {
+            "text": "[Key Secondary] Change from baseline in pre-BD FEV1 at Week 24",
+            "page": 38,
+            "source_text": "[Key Secondary] Change from baseline in pre-BD",
+            "verified": true
+          },
+          {
+            "text": "Change from baseline in post-BD FEV1 at Week 24 and at Week 52",
+            "page": 38,
+            "source_text": "Change from baseline in post-BD FEV1 at Week 24",
+            "verified": true
+          },
+          {
+            "text": "Change from baseline in pre-BD FEV1 at Week 52",
+            "page": 38,
+            "source_text": "Change from baseline in pre-BD FEV1 at Week 52",
+            "verified": true
+          }
+        ],
+        "page": 38,
+        "source_text": "placebo on pulmonary function in former smokers",
+        "verified": true
+      },
+      {
+        "level": "secondary",
+        "text": "Evaluate the efficacy of itepekimab compared with placebo on occurrence of AECOPD",
+        "endpoints": [
+          {
+            "text": "Time to first moderate or severe AECOPD over the placebo-controlled treatment period",
+            "page": 38,
+            "source_text": "Time to first moderate or severe AECOPD over the",
+            "verified": true
+          }
+        ],
+        "page": 38,
+        "source_text": "placebo on occurrence of AECOPD in former",
+        "verified": true
+      },
+      {
+        "level": "secondary",
+        "text": "Evaluate the efficacy of itepekimab compared with placebo on severe AECOPD",
+        "endpoints": [
+          {
+            "text": "Annualized rate of severe AECOPD over the placebo-controlled treatment period",
+            "page": 38,
+            "source_text": "Annualized rate of severe AECOPD over the",
+            "verified": true
+          },
+          {
+            "text": "Time to first severe AECOPD over the placebo-controlled treatment period",
+            "page": 38,
+            "source_text": "Time to first severe AECOPD over the placebo-",
+            "verified": true
+          }
+        ],
+        "page": 38,
+        "source_text": "placebo on severe AECOPD in former smokers with",
+        "verified": true
+      },
+      {
+        "level": "secondary",
+        "text": "Evaluate the efficacy of itepekimab compared with placebo on corticosteroid-treated AECOPD",
+        "endpoints": [
+          {
+            "text": "Annualized rate of corticosteroid-treated AECOPD over the placebo-controlled treatment period",
+            "page": 38,
+            "source_text": "Annualized rate of corticosteroid-treated AECOPD",
+            "verified": true
+          }
+        ],
+        "page": 38,
+        "source_text": "placebo on corticosteroid-treated AECOPD in former",
+        "verified": true
+      },
+      {
+        "level": "secondary",
+        "text": "Evaluate the efficacy of itepekimab compared with placebo on respiratory symptoms",
+        "endpoints": [
+          {
+            "text": "Change from baseline in E-RS:COPD total score at Week 24 and at Week 52",
+            "page": 38,
+            "source_text": "Change from baseline in E-RS:COPD total score at",
+            "verified": true
+          }
+        ],
+        "page": 38,
+        "source_text": "placebo on respiratory symptoms in former smokers",
+        "verified": true
+      },
+      {
+        "level": "secondary",
+        "text": "Evaluate the efficacy of itepekimab compared with placebo on FEV1 slope",
+        "endpoints": [
+          {
+            "text": "Rate of change in post-BD FEV1 (L) from baseline (post-BD FEV1 slope) after 4-12 weeks",
+            "page": 38,
+            "source_text": "Rate of change in post-BD FEV1 (L) from baseline",
+            "verified": true
+          }
+        ],
+        "page": 38,
+        "source_text": "placebo on FEV1 slope in former smokers with",
+        "verified": true
+      },
+      {
+        "level": "secondary",
+        "text": "Evaluate the efficacy of itepekimab compared with placebo on HRQoL as assessed by SGRQ",
+        "endpoints": [
+          {
+            "text": "Change from baseline in SGRQ total score at Week 24 and at Week 52",
+            "page": 38,
+            "source_text": "Change from baseline in SGRQ total score at Week",
+            "verified": true
+          },
+          {
+            "text": "Proportion of participants with a decrease from baseline of at least 4 points in SGRQ total score at Week 24 and at Week 52",
+            "page": 38,
+            "source_text": "Proportion of participants with a decrease from",
+            "verified": true
+          }
+        ],
+        "page": 38,
+        "source_text": "placebo on HRQoL as assessed by SGRQ in former",
+        "verified": true
+      },
+      {
+        "level": "secondary",
+        "text": "Evaluate the safety and tolerability of itepekimab",
+        "endpoints": [
+          {
+            "text": "Incidence of TEAEs, AESIs, SAEs, and AEs leading to permanent treatment discontinuation",
+            "page": 38,
+            "source_text": "Incidence of TEAEs, AESIs, SAEs, and AEs leading",
+            "verified": true
+          },
+          {
+            "text": "Incidence of potentially clinically significant laboratory test, vital signs, and ECGs abnormalities in the treatment-emergent period",
+            "page": 38,
+            "source_text": "Incidence of potentially clinically significant laboratory",
+            "verified": true
+          }
+        ],
+        "page": 38,
+        "source_text": "Evaluate the safety and tolerability of itepekimab in",
+        "verified": true
+      },
+      {
+        "level": "secondary",
+        "text": "Evaluate the PK profile of itepekimab",
+        "endpoints": [
+          {
+            "text": "Functional itepekimab concentrations in serum from baseline to end of study",
+            "page": 39,
+            "source_text": "Functional itepekimab concentrations in serum from",
+            "verified": true
+          }
+        ],
+        "page": 39,
+        "source_text": "Evaluate the PK profile of itepekimab in former",
+        "verified": true
+      },
+      {
+        "level": "secondary",
+        "text": "Evaluate immunogenicity to itepekimab",
+        "endpoints": [
+          {
+            "text": "Incidence of treatment-emergent anti-itepekimab antibodies responses throughout the study",
+            "page": 39,
+            "source_text": "Incidence of treatment-emergent anti-itepekimab",
+            "verified": true
+          }
+        ],
+        "page": 39,
+        "source_text": "Evaluate immunogenicity to itepekimab in former",
+        "verified": true
+      },
+      {
+        "level": "exploratory",
+        "text": "Evaluate the efficacy of itepekimab compared with placebo on healthcare utilization",
+        "endpoints": [
+          {
+            "text": "Annualized number of days of healthcare resource utilization over the placebo-controlled treatment period",
+            "page": 39,
+            "source_text": "Annualized number of days of healthcare resource",
+            "verified": true
+          }
+        ],
+        "page": 39,
+        "source_text": "placebo on healthcare utilization in former smokers",
+        "verified": true
+      },
+      {
+        "level": "exploratory",
+        "text": "Evaluate the efficacy of itepekimab compared with placebo on predictors of mortality",
+        "endpoints": [
+          {
+            "text": "Annualized number of ER and hospital days related to AECOPD",
+            "page": 39,
+            "source_text": "Annualized number of ER and hospital days related",
+            "verified": true
+          },
+          {
+            "text": "Proportion of participants with BODE Index score >1 point decrease at Week 52",
+            "page": 39,
+            "source_text": "Proportion of participants with BODE Index score",
+            "verified": true
+          }
+        ],
+        "page": 39,
+        "source_text": "placebo on predictors of mortality in former smokers",
+        "verified": true
+      },
+      {
+        "level": "exploratory",
+        "text": "Evaluate the efficacy of itepekimab compared with placebo on pulmonary function",
+        "endpoints": [
+          {
+            "text": "Proportion of participants with pre-BD FEV1 improvement ≥100mL at Week 24 and at Week 52",
+            "page": 39,
+            "source_text": "Proportion of participants with pre-BD FEV1",
+            "verified": true
+          }
+        ],
+        "page": 39,
+        "source_text": "placebo on pulmonary function in former smokers",
+        "verified": true
+      },
+      {
+        "level": "exploratory",
+        "text": "Evaluate the efficacy of itepekimab compared with placebo on reduction in oral corticosteroid and antibiotic use",
+        "endpoints": [
+          {
+            "text": "Number of days on oral corticosteroids and antibiotics over the placebo-controlled treatment period",
+            "page": 39,
+            "source_text": "Number of days on oral corticosteroids and",
+            "verified": true
+          }
+        ],
+        "page": 39,
+        "source_text": "placebo on reduction in oral corticosteroid and",
+        "verified": true
+      },
+      {
+        "level": "exploratory",
+        "text": "Evaluate the efficacy of itepekimab compared with placebo on respiratory vital signs",
+        "endpoints": [
+          {
+            "text": "Change from baseline in resting oxygen saturation at Week 52",
+            "page": 39,
+            "source_text": "Change from baseline in resting oxygen saturation at",
+            "verified": true
+          }
+        ],
+        "page": 39,
+        "source_text": "placebo on respiratory vital signs in former smokers",
+        "verified": true
+      },
+      {
+        "level": "exploratory",
+        "text": "Evaluate the effect of itepekimab compared with placebo on biomarkers",
+        "endpoints": [
+          {
+            "text": "Change from baseline in blood eosinophils and neutrophils at Weeks 4, 8, 12, 24, 36, and 52",
+            "page": 39,
+            "source_text": "Change from baseline in blood eosinophils and",
+            "verified": true
+          },
+          {
+            "text": "Change from baseline at Weeks 4, 12, 24, and 52 in blood total IL-33 and blood CRP",
+            "page": 39,
+            "source_text": "Change from baseline at Weeks 4, 12, 24, and 52 in",
+            "verified": true
+          }
+        ],
+        "page": 39,
+        "source_text": "Evaluate the effect of itepekimab compared with",
+        "verified": true
+      },
+      {
+        "level": "exploratory",
+        "text": "To characterize the effects of itepekimab on gene expression and to study genetic factors that may predict itepekimab safety/efficacy",
+        "endpoints": [
+          {
+            "text": "Pharmacogenomics analysis (optional): DNA sampling, RNA sampling",
+            "page": 39,
+            "source_text": "Pharmacogenomics analysis (optional)",
+            "verified": true
+          }
+        ],
+        "page": 39,
+        "source_text": "To characterize the effects of itepekimab on gene",
+        "verified": true
+      }
+    ],
+    "eligibility": [
+      {
+        "category": "inclusion",
+        "number": "I 01",
+        "text": "Participant must be 40 to 85 years of age inclusive, at the time of signing the informed consent.",
+        "page": 45,
+        "source_text": "I 01. Participant must be 40 to 85 years of age inclusive, at the time of signing the informed",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "I 02",
+        "text": "Participants with a physician diagnosis of COPD for at least 1 year (based on GOLD definition).",
+        "page": 45,
+        "source_text": "I 02. Participants with a physician diagnosis of COPD for at least 1 year (based on GOLD",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "I 03",
+        "text": "Participants with a smoking history of ≥10 pack-years, but who are not currently smoking, and smoking cessation must have occurred 6 months prior to Screening (Visit 1A) with an intention to quit permanently. Note: Urine cotinine levels will be tested at Screening and each subsequent visit.",
+        "page": 45,
+        "source_text": "I 03. Participants with a smoking history of ≥10 pack-years, but who are not currently smoking,",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "I 04",
+        "text": "Participants with moderate-to-severe COPD with post-BD FEV1/FVC ratio <0.70 and a post-BD FEV1 % predicted ≥30% and <80% at Screening (Visit 1A) and at Baseline/Randomization (Visit 2).",
+        "page": 45,
+        "source_text": "I 04. Participants with moderate-to-severe COPD with post-BD FEV1/FVC ratio <0.70 and a",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "I 05",
+        "text": "Participants with COPD Assessment Test (CAT) score ≥10 at Screening (Visit 1A) and Baseline/Randomization (Visit 2).",
+        "page": 45,
+        "source_text": "I 05. Participants with COPD Assessment Test (CAT) score ≥10 at Screening (Visit 1A) and",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "I 06",
+        "text": "Participant-reported history of signs and symptoms of chronic bronchitis (chronic productive cough for at least 3 months in the year prior to screening in a participant in whom other causes of chronic cough have been excluded).",
+        "page": 45,
+        "source_text": "I 06. Participant-reported history of signs and symptoms of chronic bronchitis (chronic",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "I 07",
+        "text": "Documented history of high exacerbation risk: ≥2 moderate or ≥1 severe exacerbations within the year prior to Screening, with at least 1 treated with systemic corticosteroids; at least one while on current controller therapy. Moderate: acute worsening requiring systemic corticosteroids and/or antibiotics (antibiotics alone qualify only if documented necessary for COPD worsening). Severe: requiring hospitalization or observation >24 hours in emergency department/urgent care.",
+        "page": 45,
+        "source_text": "I 07. Participants with a documented history of high exacerbation risk defined as having had",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "I 08",
+        "text": "Participants with SoC controller therapy for 3 months prior to Screening and at a stable dose for at least 1 month prior to screening AND during screening, including either double therapy (ICS + LABA or LAMA + LABA) OR triple therapy (LAMA + LABA + ICS).",
+        "page": 46,
+        "source_text": "I 08. Participants with SoC controller therapy, for 3 months prior to Screening (Visit 1A) and",
+        "verified": false
+      },
+      {
+        "category": "inclusion",
+        "number": "I 09",
+        "text": "Body mass index (BMI) ≥18.0 kg/m2, or BMI ≥16.0 kg/m2 for participants enrolled in East-Asian countries.",
+        "page": 46,
+        "source_text": "I 09. Body mass index (BMI) ≥18.0 kg/m2, or BMI ≥16.0 kg/m2 for participants enrolled in",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "I 10",
+        "text": "Male or female. a) Male: no contraceptive measures required. b) Female: not pregnant, not breastfeeding, and either not a WOCBP or a WOCBP agreeing to follow contraceptive guidance during intervention and for at least 20 weeks after last dose.",
+        "page": 46,
+        "source_text": "I 10. Male or female",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "I 11",
+        "text": "Capable of giving signed informed consent, including compliance with ICF and protocol requirements.",
+        "page": 46,
+        "source_text": "I 11. Capable of giving signed informed consent as described in Appendix 1 (Section 10.1.3) of",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 01",
+        "text": "Current diagnosis of asthma per GINA, or documented history of asthma unless resolved before 18 years of age and not recurred.",
+        "page": 47,
+        "source_text": "E 01. Participants with a current diagnosis of asthma according to the Global Initiative for",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 02",
+        "text": "Active smoking or vaping of any products within 6 months prior to Screening; confirmed positive cotinine test at Screening or Visit 2 in absence of NRT with negative anabasine test.",
+        "page": 47,
+        "source_text": "E 02. Active smoking or vaping of any products (eg, nicotine, tetrahydrocannabinol [THC])",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 03",
+        "text": "Clinically significant new abnormal ECG within 6 months prior to, or at Screening that may affect participation.",
+        "page": 47,
+        "source_text": "E 03. Clinically significant new abnormal electrocardiogram (ECG) within 6 months prior to, or",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 04",
+        "text": "Clinically significant and current pulmonary disease other than COPD.",
+        "page": 47,
+        "source_text": "E 04. Clinically significant and current pulmonary disease other than COPD, eg, sarcoidosis,",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 05",
+        "text": "Diagnosis of cor pulmonale, evidence of right cardiac failure, or moderate-to-severe pulmonary hypertension.",
+        "page": 47,
+        "source_text": "E 05. Diagnosis of cor pulmonale, evidence of right cardiac failure, or moderate-to-severe",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 06",
+        "text": "Long-term treatment with oxygen >4.0 L/min OR requiring more than 2.0 L/min to maintain oxygen saturation >88%.",
+        "page": 47,
+        "source_text": "E 06. Long-term treatment with oxygen >4.0 L/min OR if a participant requires more than",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 07",
+        "text": "Hypercapnia requiring bilevel positive airway pressure (BiPAP).",
+        "page": 47,
+        "source_text": "E 07. Hypercapnia requiring bilevel positive airway pressure (BiPAP).",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 08",
+        "text": "Moderate or severe AECOPD within 4 weeks prior to Screening or during screening.",
+        "page": 47,
+        "source_text": "E 08. Moderate or severe exacerbation of COPD (AECOPD, as defined above in I 07 within",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 09",
+        "text": "Prior history of/planned lung pneumonectomy or lung volume reduction procedures for COPD. Surgical biopsy, segmentectomy, wedge resection, or lobectomy for other diseases not excluded.",
+        "page": 47,
+        "source_text": "E 09. Prior history of/planned: lung pneumonectomy for any reason, or lung volume reduction",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 10",
+        "text": "History of clinically significant medical illness or disorder which could interfere with the study (eg, poorly controlled insulin-dependent diabetes).",
+        "page": 47,
+        "source_text": "E 10. Participants with a history of clinically significant renal, hepatic, metabolic, neurologic,",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 11",
+        "text": "Unstable ischemic heart disease, including acute MI within 1 year prior to Screening, or unstable angina in 6 months prior to Screening or during screening.",
+        "page": 48,
+        "source_text": "E 11. Unstable ischemic heart disease, including acute myocardial infarction within the past",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 12",
+        "text": "Cardiac arrhythmias including paroxysmal atrial fibrillation (persistent controlled AF and isolated PVCs/PACs may be considered).",
+        "page": 48,
+        "source_text": "E 12. Cardiac arrhythmias including paroxysmal (eg, intermittent) atrial fibrillation are excluded.",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 13",
+        "text": "Cardiomyopathy (NYHA Stage III-IV cardiac failure) or other relevant cardiovascular disorder.",
+        "page": 48,
+        "source_text": "E 13. Cardiomyopathy, as defined by Stage III-IV (New York Heart Association) cardiac failure,",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 14",
+        "text": "Uncontrolled hypertension (systolic BP >180 mm Hg or diastolic BP >110 mm Hg).",
+        "page": 48,
+        "source_text": "E 14. Uncontrolled hypertension (ie, systolic blood pressure [BP] >180 mm Hg or diastolic BP",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 15",
+        "text": "Active TB, latent TB, incompletely treated TB, suspected extrapulmonary TB, high risk of TB, or BCG vaccination within 12 weeks prior to Screening, with stated exceptions for treated TB with specialist consultation and Sponsor approval.",
+        "page": 48,
+        "source_text": "E 15. Participants with active tuberculosis (TB), latent TB, a history of incompletely treated TB,",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 16",
+        "text": "History of HIV infection or positive HIV 1/2 serology at Screening.",
+        "page": 48,
+        "source_text": "E 16. History of human immunodeficiency virus (HIV) infection or positive HIV 1/2 serology at",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 17",
+        "text": "Positive hepatitis B (HBsAg, or HBcAb confirmed by HBV DNA) or hepatitis C (HCVAb confirmed by HCV RNA) at Screening.",
+        "page": 48,
+        "source_text": "E 17. Participants with any of the following result at Screening (Visit 1A): Positive (or",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 18",
+        "text": "Suspected/confirmed COVID-19 or exposure at Screening or during screening; COVID-19 within 4 weeks prior; mechanical ventilation/ECMO for COVID-19 within 3 months; not sufficiently recovered.",
+        "page": 49,
+        "source_text": "E 18. Suspicion of, or confirmed, coronavirus disease 2019 (COVID-19) infection or in contact",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 19",
+        "text": "Diagnosed active parasitic infection, suspected or high risk, unless ruled out before randomization.",
+        "page": 49,
+        "source_text": "E 19. Diagnosed active parasitic infection (eg, helminth), suspected or high risk of parasitic",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 20",
+        "text": "Acute or chronic infection requiring systemic anti-infective treatment within 4 weeks before Screening or during screening, or significant viral infections in that period.",
+        "page": 49,
+        "source_text": "E 20. Evidence of acute or chronic infection requiring systemic treatment with antibacterial,",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 21",
+        "text": "Active autoimmune disease or using immunosuppressive therapy for autoimmune disease.",
+        "page": 49,
+        "source_text": "E 21. Participants with active autoimmune disease or participants using immunosuppressive",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 22",
+        "text": "History of malignancy within 5 years before Screening or during screening, except completely treated in situ cervical carcinoma and resolved nonmetastatic squamous or basal cell skin carcinoma.",
+        "page": 49,
+        "source_text": "E 22. History of malignancy within 5 years before Screening (Visit 1A), or during the screening",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 23",
+        "text": "History of a systemic hypersensitivity reaction to a mAb.",
+        "page": 49,
+        "source_text": "E 23. Participants with a history of a systemic hypersensitivity reaction to a mAb.",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 24",
+        "text": "Known allergy to itepekimab excipients.",
+        "page": 49,
+        "source_text": "E 24. Known allergy to itepekimab excipients.",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 25",
+        "text": "Clinically significant lab abnormalities at Screening: ALT or AST >2 ULN; hemoglobin <10 g/100 mL male, <9 g/100 mL female; neutrophils <1500/mm3 (<1000/mm3 African descent); platelets <100 000/mm3; creatinine ≥150 μmol/L.",
+        "page": 49,
+        "source_text": "E 25. Clinically significant laboratory abnormalities at Screening (Visit 1A):",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 26",
+        "text": "Previous use of itepekimab.",
+        "page": 49,
+        "source_text": "E 26. Previous use of itepekimab.",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 27",
+        "text": "Live-attenuated vaccine(s) within 4 weeks prior to Screening or plans to receive during the study.",
+        "page": 49,
+        "source_text": "E 27. Live-attenuated vaccine(s) within 4 weeks prior to Screening (Visit 1A) or plans to receive",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 28",
+        "text": "Anti-IgE therapy within 130 days prior to Screening or other immune-directed biologic or systemic immunosuppressant within 2 months or 5 half-lives prior, whichever longer.",
+        "page": 50,
+        "source_text": "E 28. Anti-IgE therapy (eg, omalizumab) within 130 days prior to Screening (Visit 1A) or any",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 29",
+        "text": "Exposure to another investigative drug within <6 months or <5 half-lives for mAbs, or <30 days or <5 half-lives (whichever longer) for small molecules.",
+        "page": 50,
+        "source_text": "E 29. Exposure to another investigative drug (monoclonal antibodies as well as small molecules)",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 30",
+        "text": "Initiation of allergen immunotherapy within 3 months prior to Screening, dose change from 1 month prior, or plan to begin/change during screening or treatment.",
+        "page": 50,
+        "source_text": "E 30. Initiation of allergen immunotherapy within 3 months prior to Screening (Visit 1A), or",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 31",
+        "text": "Participants requiring nonselective β-1 adrenergic receptor blockers for any reason.",
+        "page": 50,
+        "source_text": "E 31.  Participants requiring nonselective β-1 adrenergic receptor blockers for any reason.",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 32",
+        "text": "Prohibited medications within 4 weeks before Screening or during screening: systemic steroids (except for AECOPD), roflumilast and macrolides (unless stable >6 months), methylxanthines, lipoxygenase inhibitors, cromones, LTRA, IVIG.",
+        "page": 50,
+        "source_text": "E 32. Prohibited medications (see Section 6.5) within 4 weeks before Screening (Visit 1A) or",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 33",
+        "text": "Individuals accommodated in an institution because of regulatory or legal order; prisoners or legally institutionalized.",
+        "page": 50,
+        "source_text": "E 33. Individuals accommodated in an institution because of regulatory or legal order; prisoners",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 34",
+        "text": "Any country-related specific regulation preventing entry.",
+        "page": 50,
+        "source_text": "E 34. Any country-related specific regulation that would prevent the participant from entering",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 35",
+        "text": "Participants not suitable for participation as judged by the Investigator, including risk of noncompliance.",
+        "page": 51,
+        "source_text": "E 35. Participants not suitable for participation, whatever the reason, as judged by the",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 36",
+        "text": "Employees of the study site or individuals directly involved in the study, or their immediate family.",
+        "page": 51,
+        "source_text": "E 36. Participants are employees of the clinical study site or other individuals directly involved",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 37",
+        "text": "Any specific situation during study implementation/course that may raise ethics considerations.",
+        "page": 51,
+        "source_text": "E 37. Any specific situation during study implementation/course that may raise ethics",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "E 38",
+        "text": "Sensitivity to any study interventions or components, or drug or other allergy contraindicating participation.",
+        "page": 51,
+        "source_text": "E 38. Sensitivity to any of the study interventions, or components thereof, or drug or other",
+        "verified": true
+      }
+    ],
+    "interventions": [
+      {
+        "name": "Itepekimab",
+        "role": "investigational",
+        "type": "biological",
+        "dose": "300 mg (Q2W arm) or 300 mg Q4W with alternating placebo",
+        "route": "SC injection",
+        "frequency": "Q2W or Q4W",
+        "page": 54,
+        "source_text": "Intervention name \nItepekimab",
+        "verified": true
+      },
+      {
+        "name": "Placebo matching itepekimab",
+        "role": "placebo",
+        "type": "biological",
+        "dose": "0 mg/mL",
+        "route": "SC injection",
+        "frequency": "Q2W",
+        "page": 54,
+        "source_text": "Placebo matching itepekimab",
+        "verified": true
+      },
+      {
+        "name": "Controller therapy (LAMA, LABA, ICS combinations)",
+        "role": "background",
+        "type": "drug",
+        "dose": "established stable dose",
+        "route": "oral inhalation",
+        "frequency": "as established",
+        "page": 54,
+        "source_text": "Participants must continue their established controller therapy. Participants must continue the",
+        "verified": true
+      }
+    ],
+    "arms": [
+      {
+        "name": "Arm A: Itepekimab 300 mg SC Q2W",
+        "type": "investigational",
+        "description": "Itepekimab 300 mg as single SC injection Q2W",
+        "interventions": [
+          "Itepekimab",
+          "Controller therapy (LAMA, LABA, ICS combinations)"
+        ],
+        "page": 15,
+        "source_text": "• Arm A: Itepekimab 300 mg SC Q2W.",
+        "verified": true
+      },
+      {
+        "name": "Arm B: Itepekimab 300 mg SC Q4W",
+        "type": "investigational",
+        "description": "Itepekimab 300 mg SC Q4W alternating with matching placebo at 2-week interval",
+        "interventions": [
+          "Itepekimab",
+          "Placebo matching itepekimab",
+          "Controller therapy (LAMA, LABA, ICS combinations)"
+        ],
+        "page": 15,
+        "source_text": "• Arm B: Itepekimab 300 mg SC Q4W.",
+        "verified": true
+      },
+      {
+        "name": "Arm C: Matching placebo SC Q2W",
+        "type": "placebo control",
+        "description": "Matching placebo SC Q2W",
+        "interventions": [
+          "Placebo matching itepekimab",
+          "Controller therapy (LAMA, LABA, ICS combinations)"
+        ],
+        "page": 15,
+        "source_text": "• Arm C: Matching placebo SC Q2W.",
+        "verified": true
+      }
+    ],
+    "epochs": [
+      {
+        "name": "Screening period",
+        "type": "screening",
+        "description": "3-5 weeks",
+        "page": 42,
+        "source_text": "• Screening period (3-5 weeks).",
+        "verified": true
+      },
+      {
+        "name": "Placebo-controlled treatment period",
+        "type": "blinded treatment",
+        "description": "52 weeks for first ~960 participants, 24 to 52 weeks for additional participants",
+        "page": 42,
+        "source_text": "• Placebo-controlled treatment period (52 weeks for first approximately n=960 randomized",
+        "verified": true
+      },
+      {
+        "name": "Post-IMP treatment follow-up period",
+        "type": "follow-up",
+        "description": "20 weeks, for participants not transitioning to LTS18133",
+        "page": 42,
+        "source_text": "• Post-IMP treatment follow-up period (20 weeks), for participants not transitioning to the",
+        "verified": true
+      }
+    ],
+    "design": {
+      "model": "parallel",
+      "blinding": "double blind",
+      "randomized": true,
+      "planned_enrollment": 960,
+      "healthy_volunteers": false,
+      "page": 41,
+      "source_text": "EFC16750 is a multinational, randomized, double-blind, placebo-controlled, parallel group",
+      "verified": true
+    },
+    "pages_read": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      53,
+      54
+    ]
+  },
+  "reviewed": []
+}

@@ -1,0 +1,103 @@
+{
+  "name": "NCT06238817",
+  "fields": {
+    "full_title": {
+      "value": "A Phase 3b, Double-Blind, Multicenter, Randomized, Vehicle-Controlled, Efficacy, and Safety Study of Ruxolitinib Cream in Adults With Moderate Atopic Dermatitis",
+      "page": 1,
+      "source_text": "A Phase 3b, Double-Blind, Multicenter, Randomized, Vehicle-Controlled, Efficacy, and Safety Study of Ruxolitinib Cream in Adults With Moderate Atopic Dermatitis",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "short_title": {
+      "value": "Topical Ruxolitinib Evaluation in Atopic Dermatitis Study",
+      "page": 1,
+      "source_text": "Topical Ruxolitinib Evaluation in Atopic Dermatitis Study (TRuE-AD4)",
+      "confidence": "high",
+      "acronym": "TRuE-AD4",
+      "method": "llm",
+      "verified": true
+    },
+    "sponsor_protocol_number": {
+      "value": "INCB 18424-326",
+      "page": 11,
+      "source_text": "Protocol Number: INCB 18424-326",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "nct_number": {
+      "value": "not stated",
+      "page": 0,
+      "source_text": "",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "other_ids": {
+      "value": "EU CT: 2023-505433-27-00",
+      "page": 1,
+      "source_text": "EU CT Number:  \n2023-505433-27-00",
+      "confidence": "high",
+      "method": "rule",
+      "verified": true
+    },
+    "sponsor_name": {
+      "value": "Incyte Corporation",
+      "page": 1,
+      "source_text": "Sponsor: Incyte Corporation",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "protocol_version": {
+      "value": "Amendment 2, Version 3",
+      "page": 1,
+      "source_text": "Protocol INCB 18424-326 Am 2 Version 3",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "protocol_date": {
+      "value": "08 AUG 2024",
+      "page": 1,
+      "source_text": "Amendment 2: 08 AUG 2024",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "study_phase": {
+      "value": "Phase 3b",
+      "page": 12,
+      "source_text": "Study Phase Phase 3b",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "indication": {
+      "value": "Moderate atopic dermatitis in adults",
+      "page": 12,
+      "source_text": "Clinical Indication Treatment of adults with moderate AD",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "investigational_products": {
+      "value": "Ruxolitinib cream 1.5%",
+      "page": 1,
+      "source_text": "Product: Ruxolitinib Cream",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "primary_objective": {
+      "value": "To establish the efficacy of ruxolitinib cream in participants with moderate AD who had an inadequate response to, or are intolerant to, or contraindicated to TCSs and TCIs.",
+      "page": 25,
+      "source_text": "To establish the efficacy of ruxolitinib cream in participants with moderate AD who had an inadequate response to, or are intolerant to, or contraindicated to TCSs and TCIs.",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    }
+  },
+  "reviewed": []
+}

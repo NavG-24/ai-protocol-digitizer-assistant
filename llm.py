@@ -1,10 +1,11 @@
 """The one place that talks to the language model.
 
 Every model call in the app goes through call_json() or call_text(), so switching
-provider (for example to a Fortrea-approved Azure-hosted model) means editing only
+provider (for example to an enterprise Azure OpenAI deployment) means editing only
 this file: change the client, the model names, the prices and the two functions."""
 
 import base64
+from contextlib import contextmanager
 
 import anthropic
 
@@ -17,6 +18,40 @@ PRICES = {"claude-haiku-5-5": (0.10, 0.50), "claude-opus-5-5": (4.00, 20.00)}
 _clients = {}
 
 
+class LLMError(RuntimeError):
+    """A model call that could not finish, with a message meant for the user."""
+
+
+@contextmanager
+def _explain_errors():
+    """Turn expected API failures into an LLMError that says what to do. Anything
+    else (a bug, a malformed request) is left to surface as it is."""
+    try:
+        yield
+    except (anthropic.AuthenticationError, anthropic.PermissionDeniedError) as e:
+        raise LLMError("Anthropic rejected the API key. Check or replace the key.") from e
+    except anthropic.RateLimitError as e:
+        raise LLMError("Anthropic's rate limit or the key's spend limit was reached. Wait a minute, "
+                       "or check the limits in the Anthropic Console.") from e
+    except anthropic.APIConnectionError as e:
+        raise LLMError("Could not reach Anthropic's API. Check the internet connection and try again.") from e
+    except anthropic.APIStatusError as e:
+        if e.status_code == 402 or "credit balance" in str(e).lower():
+            raise LLMError("The Anthropic account is out of API credit. Add credit in the Anthropic "
+                           "Console (Billing), then try again.") from e
+        if e.status_code >= 500:
+            raise LLMError("Anthropic's API is busy or down. Try again in a few minutes.") from e
+        raise
+
+
+def _check_finished(response):
+    """A cut-off or refused reply is not usable data, so say so before anyone parses it."""
+    if response.stop_reason == "max_tokens":
+        raise LLMError("The model's answer was cut off at its length limit, so it was not saved. Try again.")
+    if response.stop_reason == "refusal":
+        raise LLMError("The model declined to answer this request, so nothing was saved.")
+
+
 def client():
     """Client for this browser session's key. app.py puts the key in
     st.session_state["api_key"] (the owner's key after the demo password, or the
@@ -24,8 +59,8 @@ def client():
     import streamlit as st
     key = st.session_state.get("api_key")
     if not key:
-        raise RuntimeError("No API key for this session: enter the demo password or your "
-                           "own Anthropic API key in the sidebar. Saved extractions still work.")
+        raise LLMError("No API key for this session: enter the demo password or your "
+                       "own Anthropic API key in the sidebar. Saved extractions still work.")
     if key not in _clients:
         _clients[key] = anthropic.Anthropic(api_key=key)
     return _clients[key]
@@ -60,8 +95,9 @@ def call_json(tier, content, schema, max_tokens=8000, effort="low", system=None)
                   messages=[{"role": "user", "content": content}])
     if system:
         kwargs["system"] = system
-    with client().messages.stream(**kwargs) as stream:
+    with _explain_errors(), client().messages.stream(**kwargs) as stream:
         response = stream.get_final_message()
+    _check_finished(response)
     text = next(b.text for b in response.content if b.type == "text")
     return text, cost(model, response.usage)
 
@@ -69,8 +105,10 @@ def call_json(tier, content, schema, max_tokens=8000, effort="low", system=None)
 def call_text(tier, system, messages, max_tokens=4000, effort="low"):
     """Plain chat answer. system may be a string or a list of blocks. Returns (text, cost)."""
     model = MODELS[tier]
-    response = client().messages.create(model=model, max_tokens=max_tokens,
-                                        output_config={"effort": effort},
-                                        system=system, messages=messages)
+    with _explain_errors():
+        response = client().messages.create(model=model, max_tokens=max_tokens,
+                                            output_config={"effort": effort},
+                                            system=system, messages=messages)
+    _check_finished(response)
     text = "".join(b.text for b in response.content if b.type == "text").strip()
     return text, cost(model, response.usage)

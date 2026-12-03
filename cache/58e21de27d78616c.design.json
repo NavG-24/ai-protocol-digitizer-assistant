@@ -1,0 +1,501 @@
+{
+  "name": "NCT04959032",
+  "design": {
+    "objectives": [
+      {
+        "level": "primary",
+        "text": "To evaluate the efficacy and safety of lumateperone relative to placebo in the prevention of relapse of symptoms in patients with schizophrenia.",
+        "endpoints": [
+          {
+            "text": "Time to first symptom relapse during the DBTP, defined as the number of days from the randomization date to the first relapse date",
+            "page": 15,
+            "source_text": "The primary efficacy endpoint is time to first symptom relapse during the",
+            "verified": true
+          },
+          {
+            "text": "Additional efficacy endpoints: PANSS total score, CGI-S, CDSS, and PSP",
+            "page": 15,
+            "source_text": "PANSS total score, CGI-S, Calgary Depression Scale for Schizophrenia",
+            "verified": true
+          }
+        ],
+        "page": 13,
+        "source_text": "• To evaluate the efficacy and safety of lumateperone relative to",
+        "verified": true
+      }
+    ],
+    "eligibility": [
+      {
+        "category": "inclusion",
+        "number": "1",
+        "text": "Provide written informed consent (signed or thumb-printed in accordance with local regulations to ensure protection of patient's rights) before initiation of any study procedures",
+        "page": 30,
+        "source_text": "1. Provide written informed consent (signed or thumb-printed in accordance with local",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "2",
+        "text": "Patient must identify a caregiver who provides consents to participate in the study",
+        "page": 30,
+        "source_text": "2. Patient must identify a caregiver who provides consents to participate in the study (See",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "3",
+        "text": "Male or female, 18 to 60 years of age, inclusive",
+        "page": 30,
+        "source_text": "3. Male or female, 18 to 60 years of age, inclusive;",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "4",
+        "text": "Current diagnosis of schizophrenia according to DSM-5 criteria as determined by the modified SCID-5-CT",
+        "page": 30,
+        "source_text": "4. Current diagnosis of schizophrenia according to DSM-5 criteria as determined by the",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "5",
+        "text": "Diagnosis of schizophrenia for a minimum of 1 year before Visit 1",
+        "page": 30,
+        "source_text": "5. Diagnosis of schizophrenia for a minimum of 1 year before Visit 1;",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "6",
+        "text": "Current psychotic episode < 4 weeks duration at Visit 1",
+        "page": 30,
+        "source_text": "6. Current psychotic episode < 4 weeks duration at Visit 1;",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "7",
+        "text": "PANSS total score ≥ 70 and ≤ 120 at Visit 1 and Visit 2",
+        "page": 30,
+        "source_text": "7. PANSS total score ≥ 70 and ≤ 120 at Visit 1 and Visit 2;",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "8",
+        "text": "Rating of at least 4 (moderate) on at least two of the four PANSS positive symptoms: delusions (P1), hallucinatory behavior (P3), conceptual disorganization (P2), suspiciousness/persecution (P6) at Visit 1 and Visit 2",
+        "page": 30,
+        "source_text": "8. Rating of at least 4 (moderate) on at least two of the following four PANSS positive",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "9",
+        "text": "Patient is capable of being compliant with self-administration of medication or has caregiver that can ensure compliance with study drug administration",
+        "page": 30,
+        "source_text": "9. Patient is capable of being compliant with self-administration of medication or has",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "10",
+        "text": "Negative pregnancy test at screening (FOCBP only) and negative pregnancy test at Baseline (Visit 2)",
+        "page": 30,
+        "source_text": "10. Negative pregnancy test at screening (applies to female patients of childbearing",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "11",
+        "text": "Normal physical examination findings, vital signs, clinical laboratory test results, and ECG results or abnormal results judged not clinically significant by the Investigator",
+        "page": 30,
+        "source_text": "11. Normal physical examination findings, vital signs, clinical laboratory test results, and",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "12",
+        "text": "BMI between 18 and 40 kg/m2, inclusive",
+        "page": 30,
+        "source_text": "12. Body mass index (BMI) between 18 and 40 kg/m2, inclusive;",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "13",
+        "text": "Patient and caregiver must be able to speak and understand the local language sufficiently to understand the nature of the study",
+        "page": 30,
+        "source_text": "13. Patient and caregiver must be able to speak and understand the local language",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "1",
+        "text": "Currently meeting DSM-5 criteria for: a. schizoaffective, schizophreniform, other psychotic disorders except schizophrenia; b. Bipolar I or II; c. intellectual developmental disorder, delirium, dementia, amnestic and other cognitive disorders; d. known or suspected borderline/antisocial or other personality disorder interfering with participation; e. substance use disorder (other than nicotine) within 3 months prior to Visit 1",
+        "page": 31,
+        "source_text": "1.  Currently meeting DSM-5 criteria for any of the following:",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "2",
+        "text": "Patients in their first episode of psychosis",
+        "page": 31,
+        "source_text": "2. Patients in their first episode of psychosis;",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "3",
+        "text": "Treatment-resistant schizophrenia over the last 2 years (little or no response to at least 2 adequate antipsychotic courses of at least 6 weeks at therapeutic dose)",
+        "page": 31,
+        "source_text": "3. Treatment-resistant schizophrenia over the last 2 years, defined as little or no",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "4",
+        "text": "History of intolerance or hypersensitivity to a typical or atypical antipsychotic or to designated rescue medications or any history of severe drug allergy or hypersensitivity",
+        "page": 31,
+        "source_text": "4. History of intolerance or hypersensitivity to a typical or atypical antipsychotic or to",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "5",
+        "text": "Significant risk for suicidal behavior, or: a. C-SSRS ideation item 4 or 5 yes within 6 months prior to screening; b. 1 or more suicide attempts within 2 years; c. C-SSRS item 4 or 5 yes at Baseline since Screening; d. imminent danger to self or others",
+        "page": 31,
+        "source_text": "5. In the opinion of the Investigator, the patient has significant risk for suicidal behavior",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "6",
+        "text": "Electroconvulsive therapy (ECT) in the 3 months before Visit 1",
+        "page": 31,
+        "source_text": "6. Electroconvulsive therapy (ECT) in the 3 months before Visit 1;",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "7",
+        "text": "Previous lack of response to ECT",
+        "page": 31,
+        "source_text": "7. Previous lack of response to ECT;",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "8",
+        "text": "Treatment with a depot neuroleptic within 1 cycle before Visit 1",
+        "page": 31,
+        "source_text": "8. Treatment with a depot neuroleptic within 1 cycle before Visit 1;",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "9",
+        "text": "Treatment with clozapine in the past 10 years (with non-US exceptions for low-dose episodic or non-resistant use with Study Physician approval)",
+        "page": 32,
+        "source_text": "9. Treatment with clozapine in the past 10 years (EXCEPTIONS FOR NON-US",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "10",
+        "text": "Requiring concomitant prohibited medications including psychotropic drugs, except: a. lorazepam (or other approved benzodiazepines) for agitation etc.; b. zolpidem or other approved hypnotics for insomnia; c. diphenhydramine, benztropine or equivalent, or propranolol for EPS or akathisia",
+        "page": 32,
+        "source_text": "10. Requiring concomitant treatment with any of the prohibited medications, supplements,",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "11",
+        "text": "At Visit 2, requiring pharmacologic treatment for the control of EPS",
+        "page": 32,
+        "source_text": "11.  At Visit 2, requiring pharmacologic treatment for the control of EPS;",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "12",
+        "text": "Prior participation in any investigational study of lumateperone with a last dose within 1 year prior to Visit 1",
+        "page": 32,
+        "source_text": "12. Prior participation in any investigational study of lumateperone (ITI-007) with a last",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "13",
+        "text": "Positive blood alcohol test or UDS for prohibited medications or substances (with listed exceptions)",
+        "page": 32,
+        "source_text": "13. Positive result from the blood alcohol test or from the urine drug screen (UDS) for",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "14",
+        "text": "Female patients who: a. are pregnant, breastfeeding, or planning to; b. are not at least 1 year postmenopausal, surgically sterile, or practicing highly effective contraception for the study duration",
+        "page": 33,
+        "source_text": "14.  Female patients who meet the following criteria:",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "15",
+        "text": "Any concurrent medical condition that might interfere with study conduct, confound results, or endanger the patient",
+        "page": 33,
+        "source_text": "15. Any concurrent medical condition that, in the judgment of the Investigator, might",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "16",
+        "text": "Clinically significant, unstable, or decompensated cardiovascular disease, including: a. QTc prolongation (QTcF >450 men, >470 women); b. second-degree Mobitz II or third-degree AV block; c. ischemic heart disease within 1 year; d. HR <50 or >120 bpm or symptomatic; e. symptomatic/complex PVCs; f. problematic atrial fibrillation/flutter; g. symptomatic or clinically significant BP",
+        "page": 33,
+        "source_text": "16.  Any cardiovascular disease that is clinically significant, unstable, or decompensated.",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "17",
+        "text": "Hypo- or hyperthyroidism, unless stabilized on pharmacotherapy with no dose change for at least 3 months before Visit 1",
+        "page": 33,
+        "source_text": "17. Hypo- or hyperthyroidism, unless stabilized on appropriate pharmacotherapy with no",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "18",
+        "text": "Psychiatric symptoms possibly secondary to any other general medical condition",
+        "page": 33,
+        "source_text": "18. Psychiatric symptoms possibly secondary to any other general medical condition (eg,",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "19",
+        "text": "Gastric bypass or any condition expected to affect drug absorption",
+        "page": 34,
+        "source_text": "19. Gastric bypass or any condition that would be expected to affect drug absorption (gastric",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "20",
+        "text": "History of seizure disorder, stroke, significant head injury, CNS tumor, or other condition predisposing to seizure",
+        "page": 34,
+        "source_text": "20.  History of seizure disorder, stroke, significant head injury, tumor of the central nervous",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "21",
+        "text": "Known human immunodeficiency virus infection",
+        "page": 34,
+        "source_text": "21.  Known human immunodeficiency virus infection;",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "22",
+        "text": "Positive hepatitis B surface antigen and/or hepatitis B core antibody IgM at Screening",
+        "page": 34,
+        "source_text": "22.  Positive test for hepatitis B surface antigen and/or hepatitis B core antibody",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "23",
+        "text": "Positive hepatitis C antibody at Screening, except if reflex HCV RNA negative",
+        "page": 34,
+        "source_text": "23. Positive hepatitis C antibody at Screening (Visit 1), with the exception of patients for",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "24",
+        "text": "Clinically significant abnormal labs at Screening including: a. ALT/AST >2×ULN; b. total bilirubin >1.5 ULN; c. hemoglobin <8 g/dL females, ≤9 g/dL males; d. ANC <1200 cells/µL; e. clinically significant abnormal TSH/free T3/T4; f. any other clinically significant abnormal lab",
+        "page": 34,
+        "source_text": "24. The patient has abnormal laboratory values or clinical findings at the Screening Visit",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "25",
+        "text": "History of tardive dyskinesia (except mild cases from conventional agents), serotonin syndrome, or neuroleptic malignant syndrome",
+        "page": 34,
+        "source_text": "25.  History of tardive dyskinesia (except for mild cases attributed to use of conventional",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "26",
+        "text": "History of syndrome of inappropriate antidiuretic hormone secretion",
+        "page": 34,
+        "source_text": "26.  History of syndrome of inappropriate antidiuretic hormone secretion.",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "27",
+        "text": "Patient is homeless",
+        "page": 34,
+        "source_text": "27.  Patient is homeless;",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "28",
+        "text": "Treatment with any investigational product within 6 months (or 5 half-lives, whichever longer) before Visit 1",
+        "page": 34,
+        "source_text": "28. Treatment with any investigational product within the 6 months (or at least 5 half-lives,",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "29",
+        "text": "Employee or immediate relative of an employee of Intra-Cellular Therapies, its affiliates or partners, or the study center",
+        "page": 34,
+        "source_text": "29.  Employee or immediate relative of an employee of Intra-Cellular Therapies, Inc., any",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "30",
+        "text": "Unable or unlikely to comply with the study protocol or unsuitable for any other reason, as judged by the Investigator",
+        "page": 35,
+        "source_text": "30. Unable or unlikely to comply with the study protocol or is unsuitable for any other",
+        "verified": true
+      }
+    ],
+    "interventions": [
+      {
+        "name": "Lumateperone",
+        "role": "investigational",
+        "type": "drug",
+        "dose": "42 mg",
+        "route": "oral",
+        "frequency": "once daily",
+        "page": 14,
+        "source_text": "Lumateperone 42 mg capsules, oral administration; 42 mg once daily",
+        "verified": true
+      },
+      {
+        "name": "Placebo",
+        "role": "placebo",
+        "type": "drug",
+        "dose": "Placebo capsules",
+        "route": "oral",
+        "frequency": "once daily (DBTP only)",
+        "page": 14,
+        "source_text": "Placebo capsules, oral administration, once daily (DBTP only)",
+        "verified": true
+      }
+    ],
+    "arms": [
+      {
+        "name": "Lumateperone",
+        "type": "investigational",
+        "description": "Lumateperone 42 mg once daily during the 26-week DBTP after open-label run-in and stabilization",
+        "interventions": [
+          "Lumateperone"
+        ],
+        "page": 13,
+        "source_text": "during which patients receive either lumateperone 42 mg or placebo",
+        "verified": true
+      },
+      {
+        "name": "Placebo",
+        "type": "placebo control",
+        "description": "Placebo once daily during the 26-week DBTP after open-label lumateperone run-in and stabilization",
+        "interventions": [
+          "Placebo",
+          "Lumateperone"
+        ],
+        "page": 13,
+        "source_text": "during which patients receive either lumateperone 42 mg or placebo",
+        "verified": true
+      }
+    ],
+    "epochs": [
+      {
+        "name": "Screening Phase",
+        "type": "screening",
+        "description": "No-drug screening up to 7 days",
+        "page": 13,
+        "source_text": "• A no-drug Screening Phase up to 7 days in duration during which",
+        "verified": true
+      },
+      {
+        "name": "Run-in Phase",
+        "type": "open label treatment",
+        "description": "6-week open-label lumateperone 42 mg/day",
+        "page": 13,
+        "source_text": "• A 6-week, open-label Run-in Phase (RIP) during which all patients",
+        "verified": true
+      },
+      {
+        "name": "Stabilization Phase",
+        "type": "open label treatment",
+        "description": "12-week open-label lumateperone 42 mg/day",
+        "page": 13,
+        "source_text": "• A 12-week, open-label Stabilization Phase (SP) during which all",
+        "verified": true
+      },
+      {
+        "name": "Double-blind Treatment Phase",
+        "type": "blinded treatment",
+        "description": "26-week randomized lumateperone 42 mg or placebo (1:1)",
+        "page": 13,
+        "source_text": "• A Double-blind Treatment Phase (DBTP) 26 weeks in duration",
+        "verified": true
+      },
+      {
+        "name": "Safety Follow-up Phase",
+        "type": "follow-up",
+        "description": "2-week safety follow-up",
+        "page": 13,
+        "source_text": "• A 2-week Safety Follow-up (SFU) Phase.",
+        "verified": true
+      }
+    ],
+    "design": {
+      "model": "parallel",
+      "blinding": "double blind",
+      "randomized": true,
+      "planned_enrollment": 800,
+      "healthy_volunteers": false,
+      "page": 13,
+      "source_text": "Approximately 800 patients will be enrolled to allow for 200 randomized",
+      "verified": true
+    },
+    "pages_read": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+    ]
+  },
+  "reviewed": []
+}

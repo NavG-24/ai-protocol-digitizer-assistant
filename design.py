@@ -13,6 +13,7 @@ import llm
 import parse
 
 MAX_PAGES = 32
+MAX_ELIGIBILITY_PAGES = 12
 
 _CITE = {"page": {"type": "integer"}, "source_text": {"type": "string"}}
 _REQ = ["page", "source_text"]
@@ -74,15 +75,86 @@ def pages_to_read(texts):
     """Synopsis pages, plus the pages after headings for objectives, eligibility and
     design, skipping the table of contents. Returns sorted 1-based page numbers."""
     pages = set(range(1, min(F.FIRST_PAGES, len(texts)) + 1))
-    headings = [(r"objectives\s+and\s+endpoints", 3), (r"inclusion\s+criteria", 7),
-                (r"overall\s+design", 3), (r"study\s+intervention\(?s?\)?\s+administered", 2),
+    headings = [(r"objectives\s+and\s+endpoints", 3), (r"overall\s+design", 3), (r"study\s+intervention\(?s?\)?\s+administered", 2),
                 (r"scientific\s+rationale\s+for\s+study\s+design", 1)]
+    eligibility = eligibility_sections(texts)
+    if not eligibility:  # no clear headings: first mention, as a last resort
+        headings.append((r"inclusion\s+criteria", 7))
     for pattern, span in headings:
         for i, t in enumerate(texts, start=1):
             if i > F.FIRST_PAGES and not _is_toc(t) and re.search(pattern, t, re.I):
                 pages.update(range(i, min(i + span, len(texts) + 1)))
                 break
-    return sorted(pages)[:MAX_PAGES]
+    must = {p for start, end, _ in eligibility.values() for p in range(start, end + 1)}
+    rest = [p for p in sorted(pages) if p not in must]
+    return sorted(must | set(rest[:max(MAX_PAGES - len(must), 0)]))
+
+
+def _heading(texts, word, start):
+    """(page, position after it, section number) of a line that is only the heading,
+    for example '5.2 Exclusion Criteria'. A mention inside a sentence does not count."""
+    pattern = rf"^[ \t]*(?:(\d+(?:\.\d+)*)\.?\s+)?{word}\s+criteria[ \t]*:?[ \t]*$"
+    for p in range(start, len(texts) + 1):
+        if not _is_toc(texts[p - 1]):
+            m = re.search(pattern, texts[p - 1], re.I | re.M)
+            if m:
+                return p, m.end(), m.group(1) or ""
+    return None
+
+
+def eligibility_sections(texts):
+    """{"inclusion": (first page, last page, text), "exclusion": ...}, or {} when the two
+    headings are not found. Exclusion runs to the next section number, such as 5.3 after 5.2."""
+    inc = _heading(texts, "inclusion", F.FIRST_PAGES + 1)
+    exc = inc and _heading(texts, "exclusion", inc[0])
+    if not exc or exc[0] - inc[0] > MAX_ELIGIBILITY_PAGES:
+        return {}
+
+    def join(first, start, last, end):
+        parts = [texts[p - 1] for p in range(first, last + 1)]
+        parts[-1] = parts[-1][:end]
+        parts[0] = parts[0][start:]
+        return "\n".join(parts)
+
+    nums = [int(n) for n in exc[2].split(".")] if exc[2] else []
+    nexts = [".".join(map(str, nums[:i] + [nums[i] + 1])) for i in range(len(nums) - 1, 0, -1)]
+    last, end = min(exc[0] + MAX_ELIGIBILITY_PAGES - 1, len(texts)), None
+    if nexts:
+        stop = re.compile(rf"^[ \t]*(?:{'|'.join(map(re.escape, nexts))})\.?[ \t]*\n?[ \t]*[A-Z]", re.M)
+        for p in range(exc[0], last + 1):
+            m = stop.search(texts[p - 1], exc[1] if p == exc[0] else 0)
+            if m:
+                last, end = p, m.start()
+                break
+    return {"inclusion": (inc[0], exc[0], join(inc[0], inc[1], exc[0], exc[1])),
+            "exclusion": (exc[0], last, join(exc[0], exc[1], last, end))}
+
+
+def source_counts(texts):
+    """How many numbered criteria the protocol itself lists (1, 2, 3... or I 01, E 01...).
+    A rough count to catch missing ones; a category is left out when none are numbered."""
+    counts = {}
+    for cat, (_, _, text) in eligibility_sections(texts).items():
+        n = 0
+        for m in re.finditer(r"^[ \t]*(?:[IE][ \t]*)?0?(\d{1,2})[.)](?!\d)", text, re.M):
+            n += int(m.group(1)) == n + 1
+        if n:
+            counts[cat] = n
+    return counts
+
+
+def completeness_warnings(d, texts):
+    """Plain messages when eligibility criteria look missing from the extracted design."""
+    source = source_counts(texts)
+    out = []
+    for cat in ["inclusion", "exclusion"]:
+        got, want = sum(c["category"] == cat for c in d["eligibility"]), source.get(cat)
+        if got == 0:
+            out.append(f"No {cat} criteria were extracted"
+                       + (f", but the protocol lists about {want}." if want else "."))
+        elif want and want - got > max(1, 0.1 * want):
+            out.append(f"Only {got} {cat} criteria were extracted; the protocol lists about {want}.")
+    return out
 
 
 def extract(pdf_bytes):

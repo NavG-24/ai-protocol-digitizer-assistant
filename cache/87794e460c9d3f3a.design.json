@@ -1,0 +1,478 @@
+{
+  "name": "NCT06238817",
+  "design": {
+    "objectives": [
+      {
+        "level": "primary",
+        "text": "To establish the efficacy of ruxolitinib cream in participants with moderate AD who had an inadequate response to, or are intolerant to, or contraindicated to TCSs and TCIs.",
+        "endpoints": [
+          {
+            "text": "Proportion of participants with EASI75 from baseline at Week 8.",
+            "page": 25,
+            "source_text": "• Proportion of participants with EASI75 from",
+            "verified": true
+          },
+          {
+            "text": "Proportion of participants with IGA-TS at Week 8.",
+            "page": 25,
+            "source_text": "• Proportion of participants with IGA-TS at Week 8.",
+            "verified": true
+          }
+        ],
+        "page": 25,
+        "source_text": "To establish the efficacy of ruxolitinib cream in",
+        "verified": true
+      },
+      {
+        "level": "secondary",
+        "text": "Key Secondary: To further assess the treatment effects of ruxolitinib cream in participants with moderate AD who had an inadequate response to, or are intolerant to, or contraindicated to TCSs and TCIs.",
+        "endpoints": [
+          {
+            "text": "Proportion of participants with ITCH4 from baseline to Week 8.",
+            "page": 25,
+            "source_text": "to Week 8.",
+            "verified": true
+          },
+          {
+            "text": "Proportion of participants with ITCH4 from baseline to Day 7.",
+            "page": 25,
+            "source_text": "to Day 7.",
+            "verified": true
+          },
+          {
+            "text": "Proportion of participants with ITCH4 from baseline to Day 3.",
+            "page": 25,
+            "source_text": "to Day 3.",
+            "verified": true
+          },
+          {
+            "text": "Proportion of participants with ITCH4 from baseline to Day 2.",
+            "page": 25,
+            "source_text": "to Day 2.",
+            "verified": true
+          }
+        ],
+        "page": 25,
+        "source_text": "To further assess the treatment effects of ruxolitinib",
+        "verified": true
+      },
+      {
+        "level": "secondary",
+        "text": "To evaluate the safety and tolerability of ruxolitinib cream in participants with moderate AD who had an inadequate response to, or are intolerant to, or contraindicated to TCSs and TCIs.",
+        "endpoints": [
+          {
+            "text": "The type, frequency, and severity of AEs as well as changes from baseline in vital signs and laboratory data for hematology and serum chemistry.",
+            "page": 25,
+            "source_text": "• The type, frequency, and severity of AEs as well as",
+            "verified": true
+          }
+        ],
+        "page": 25,
+        "source_text": "To evaluate the safety and tolerability of ruxolitinib",
+        "verified": true
+      },
+      {
+        "level": "secondary",
+        "text": "To further evaluate the efficacy of ruxolitinib cream in participants with moderate AD who had an inadequate response to, or are intolerant to, or contraindicated to TCSs and TCIs.",
+        "endpoints": [
+          {
+            "text": "Proportion of participants with EASI75 from baseline at each postbaseline visit except Week 8.",
+            "page": 25,
+            "source_text": "baseline at each postbaseline visit except Week 8.",
+            "verified": true
+          },
+          {
+            "text": "Proportion of participants with IGA-TS from baseline at each postbaseline visit except Week 8.",
+            "page": 25,
+            "source_text": "• Proportion of participants with IGA-TS from",
+            "verified": true
+          },
+          {
+            "text": "Proportion of participants with ITCH4 from baseline at each postbaseline visit except Week 8.",
+            "page": 25,
+            "source_text": "at each postbaseline visit except Week 8.",
+            "verified": true
+          },
+          {
+            "text": "Time to achieve ITCH4 during the VC period.",
+            "page": 25,
+            "source_text": "• Time to achieve ITCH4 during the VC period.",
+            "verified": true
+          },
+          {
+            "text": "Time to achieve ITCH2 during the VC period.",
+            "page": 25,
+            "source_text": "• Time to achieve ITCH2 during the VC period.",
+            "verified": true
+          },
+          {
+            "text": "Change from baseline in current Itch NRS score at 5, 15, 30, 45, and 60 minutes and 2, 4, and 6 hours post–initial dose on Day 1.",
+            "page": 25,
+            "source_text": "• Change from baseline (pre–study cream application)",
+            "verified": true
+          },
+          {
+            "text": "Proportion of participants achieving at least a 2-point decrease from baseline in current Itch NRS score at 5, 15, 30, 45, and 60 minutes and 2, 4, and 6 hours post–initial dose on Day 1.",
+            "page": 25,
+            "source_text": "• Proportion of participants achieving at least a 2-point",
+            "verified": true
+          }
+        ],
+        "page": 25,
+        "source_text": "To further evaluate the efficacy of ruxolitinib cream in",
+        "verified": true
+      }
+    ],
+    "eligibility": [
+      {
+        "category": "inclusion",
+        "number": "1",
+        "text": "Adults aged ≥ 18 years at screening (Note: Legal adult age for Korea is ≥ 19 years).",
+        "page": 31,
+        "source_text": "1. Adults aged ≥ 18 years at screening (Note: Legal adult age for Korea is ≥ 19 years).",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "2",
+        "text": "Diagnosis of AD as defined by the Hanifin and Rajka (1980) criteria.",
+        "page": 31,
+        "source_text": "2. Diagnosis of AD as defined by the Hanifin and Rajka (1980) criteria.",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "3",
+        "text": "AD duration of at least 2 years.",
+        "page": 31,
+        "source_text": "3. AD duration of at least 2 years.",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "4",
+        "text": "IGA score of 3 at screening and Day 1.",
+        "page": 31,
+        "source_text": "4. IGA score of 3 at screening and Day 1.",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "5",
+        "text": "EASI score > 7 at screening and Day 1.",
+        "page": 31,
+        "source_text": "5. EASI score > 7 at screening and Day 1.",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "6",
+        "text": "Itch NRS score ≥ 4 at Day 1, defined as the average of the 7 days directly before Day 1, with Itch NRS values available for at least 4 of the 7 days.",
+        "page": 31,
+        "source_text": "6. Itch NRS score ≥ 4 at Day 1, defined as the average of the 7 days directly before Day 1,",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "7",
+        "text": "%BSA (excluding the scalp) with AD involvement of at least 10% and up to 20% at screening and Day 1.",
+        "page": 31,
+        "source_text": "7. %BSA (excluding the scalp) with AD involvement of at least 10% and up to 20% at",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "8",
+        "text": "DLQI score > 10 at screening and Day 1.",
+        "page": 31,
+        "source_text": "8. DLQI score > 10 at screening and Day 1.",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "9",
+        "text": "Documented recent history (within 12 months before the screening visit) of inadequate response, intolerance, or contraindication to TCSs and TCIs as follows: a. Inadequate response: For TCSs: inability of a given TCS to induce and maintain remission or contain AD severity at an acceptable level (comparable to IGA 0 or 1) despite treatment for 28 days or the maximum duration recommended by prescribing information (eg, 14 days for superpotent TCSs), whichever is shorter; and for TCIs: inability of a given TCI to induce and maintain remission or contain AD severity at an acceptable level despite treatment according to prescribing information. Note: documented (within 12 months) systemic treatment for AD or phototherapy/photo(chemo)therapy can be considered a surrogate for inadequate response. b. Intolerance: Clinically relevant side effects, safety risks, or skin tolerability issues that outweigh potential benefits and are the reason a topical treatment could not be restarted or continued. Note: documented history (more than 12 months prior) of clinically significant adverse reactions with TCSs and/or TCIs that outweigh benefits of restarting would also be considered intolerance. c. Contraindication: As defined in the product prescribing information.",
+        "page": 31,
+        "source_text": "9. Documented recent history (within 12 months before the screening visit) of inadequate",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "10",
+        "text": "Agree to discontinue all agents used to treat AD from screening through the final follow-up visit, except as outlined in Section 6.6.2 and Section 6.6.3.",
+        "page": 32,
+        "source_text": "10. Agree to discontinue all agents used to treat AD from screening through the final",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "11",
+        "text": "Willingness to avoid pregnancy, breastfeeding, or fathering children: a. Male participants with reproductive potential must take appropriate precautions to avoid fathering children from screening through 90 days after last application of study cream and refrain from donating sperm. b. Female WOCBP must not be lactating or breastfeeding, have negative serum pregnancy test at screening and negative urine pregnancy test before first application on Day 1, and take appropriate precautions to avoid pregnancy from screening through 30 days after last application and refrain from donating oocytes. c. Female participants not of childbearing potential are eligible.",
+        "page": 32,
+        "source_text": "11. Willingness to avoid pregnancy, breastfeeding, or fathering children based on the criteria",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "12",
+        "text": "Ability to comprehend and willingness to sign an ICF.",
+        "page": 32,
+        "source_text": "12. Ability to comprehend and willingness to sign an ICF. (Note: A signed written ICF must",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "1",
+        "text": "Unstable course of AD (spontaneously improving or rapidly deteriorating) as determined by the investigator in the 4 weeks prior to Day 1.",
+        "page": 32,
+        "source_text": "1. Unstable course of AD (spontaneously improving or rapidly deteriorating) as determined",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "2",
+        "text": "Concurrent conditions and history of other diseases: a. Immunocompromised; b. Chronic or acute infection requiring systemic antibiotics, antivirals, antiparasitics, antiprotozoals, or antifungals within 2 weeks before Day 1; c. Active acute bacterial, fungal, or viral skin infection within 1 week before Day 1; d. Any other concomitant skin disorder, pigmentation, or extensive scarring that may interfere with evaluation or compromise safety; e. AD lesions only on hands or feet without prior history of other classic areas; f. Other types of eczema within 6 months prior to screening (seborrheic dermatitis on scalp allowed); g. Current or history of hepatitis B or C virus infection.",
+        "page": 32,
+        "source_text": "2. Concurrent conditions and history of other diseases as follows:",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "3",
+        "text": "Any serious illness or medical, physical, or psychiatric condition(s) that would interfere with full participation, pose significant risk, or interfere with data interpretation, eg: a. clinically significant or uncontrolled cardiovascular disease (unstable angina, MI, or stroke within 6 months; NYHA Class III/IV CHF; arrhythmia requiring therapy or uncontrolled hypertension >150/90 mmHg unless approved); b. malignancy in 5 years preceding Day 1 except adequately treated nonmetastatic nonmelanoma skin cancer; c. current/history of arterial or venous thrombosis; d. current/history of active tuberculosis or latent tuberculosis unless adequately treated; e. history of severe anemia, thrombocytopenia, or neutropenia.",
+        "page": 33,
+        "source_text": "3. Any serious illness or medical, physical, or psychiatric condition(s) that, in the",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "4",
+        "text": "Any of the following laboratory results at screening: a. Hemoglobin < 10 g/dL; b. AST or ALT ≥ 2 × ULN, alkaline phosphatase > 1.5 × ULN, bilirubin > 1.5 × ULN (exceptions for fractionated with direct < 35%, Gilbert's disease); c. eGFR < 30 mL/min/1.73 m2; d. Positive HIV antibody; e. Any other clinically significant laboratory result posing significant risk.",
+        "page": 33,
+        "source_text": "4. Any of the following clinical laboratory test results at screening:",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "5",
+        "text": "Use of any of the following within the washout period before Day 1: a. biologic agents (5 half-lives or 12 weeks, whichever longer); b. 4 weeks: systemic corticosteroids or ACTH analogs, cyclosporine, methotrexate, azathioprine, or other systemic immunosuppressive or immunomodulating agents; c. 2 weeks or 5 half-lives: strong systemic CYP3A4 inhibitors; d. 2 weeks: live-attenuated vaccines; sedating antihistamines unless long-term stable (COVID-19 vaccination allowed); e. 1 week: other topical AD treatments other than bland emollients (diluted bleach baths ≤2/week allowed).",
+        "page": 34,
+        "source_text": "5. Use of any of the following treatments within the indicated washout period before Day 1:",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "6",
+        "text": "History of treatment failure with any systemic or topical JAK inhibitor (eg, ruxolitinib, tofacitinib, baricitinib, abrocitinib, upadacitinib) for AD or any other inflammatory condition.",
+        "page": 34,
+        "source_text": "6. History of treatment failure with any systemic or topical JAK inhibitor (eg, ruxolitinib,",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "7",
+        "text": "Ultraviolet light therapy or prolonged exposure to natural or artificial UV radiation within 2 weeks prior to baseline and/or intention to have such exposure during the study that may impact AD.",
+        "page": 34,
+        "source_text": "7. Ultraviolet light therapy or prolonged exposure to natural or artificial sources of UV",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "8",
+        "text": "History of alcoholism or drug addiction within 1 year before screening or current alcohol or drug use that will interfere with compliance.",
+        "page": 34,
+        "source_text": "8. History of alcoholism or drug addiction within 1 year before screening or current alcohol",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "9",
+        "text": "Current treatment or treatment within 30 days or 5 half-lives (whichever is longer) before baseline with another investigational medication or current enrollment in another investigational drug Protocol.",
+        "page": 34,
+        "source_text": "9. Current treatment or treatment within 30 days or 5 half-lives (whichever is longer) before",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "11",
+        "text": "Known allergy or reaction to any component of the study cream formulation.",
+        "page": 34,
+        "source_text": "11. Known allergy or reaction to any component of the study cream formulation.",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "12",
+        "text": "In the opinion of the investigator, are unable or unlikely to comply with the administration schedule, study evaluations, and procedures (eg, eDiary compliance).",
+        "page": 34,
+        "source_text": "12. In the opinion of the investigator, are unable or unlikely to comply with the",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "13",
+        "text": "Committed to a mental health institution by virtue of an order issued either by the judicial or the administrative authorities.",
+        "page": 34,
+        "source_text": "13. Committed to a mental health institution by virtue of an order issued either by the judicial",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "14",
+        "text": "Employees of the sponsor, sponsor delegates, or investigator or are otherwise dependents of them.",
+        "page": 34,
+        "source_text": "14. Employees of the sponsor, sponsor delegates (eg, contract research organizations), or",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "15",
+        "text": "In France: vulnerable populations per article L.1121-6, adults under legal protection or unable to express consent per L.1121-8, not affiliated to social security per L.1121-8-1 of the French Public Health Code.",
+        "page": 35,
+        "source_text": "15. The following participants are excluded in France: vulnerable populations according to",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "16",
+        "text": "In the EU, participants considered incapacitated (according to CTR Article 31).",
+        "page": 35,
+        "source_text": "16. In the EU, participants considered incapacitated (according to CTR Article 31).",
+        "verified": true
+      }
+    ],
+    "interventions": [
+      {
+        "name": "Ruxolitinib 1.5% cream",
+        "role": "investigational",
+        "type": "drug",
+        "dose": "1.5%",
+        "route": "topical",
+        "frequency": "BID",
+        "page": 28,
+        "source_text": "randomized 2:1 to blinded treatment with ruxolitinib 1.5% cream BID or vehicle cream BID,",
+        "verified": true
+      },
+      {
+        "name": "Vehicle cream",
+        "role": "placebo",
+        "type": "drug",
+        "dose": "N/A",
+        "route": "topical",
+        "frequency": "BID",
+        "page": 28,
+        "source_text": "randomized 2:1 to blinded treatment with ruxolitinib 1.5% cream BID or vehicle cream BID,",
+        "verified": true
+      }
+    ],
+    "arms": [
+      {
+        "name": "Ruxolitinib 1.5% cream BID",
+        "type": "investigational",
+        "description": "Blinded ruxolitinib 1.5% cream BID for 8-week VC period, continuing in VCE period as needed if EASI50 achieved",
+        "interventions": [
+          "Ruxolitinib 1.5% cream"
+        ],
+        "page": 28,
+        "source_text": "randomized 2:1 to blinded treatment with ruxolitinib 1.5% cream BID or vehicle cream BID,",
+        "verified": true
+      },
+      {
+        "name": "Vehicle cream BID",
+        "type": "placebo control",
+        "description": "Blinded vehicle cream BID for 8-week VC period, continuing in VCE period as needed if EASI50 achieved",
+        "interventions": [
+          "Vehicle cream"
+        ],
+        "page": 28,
+        "source_text": "randomized 2:1 to blinded treatment with ruxolitinib 1.5% cream BID or vehicle cream BID,",
+        "verified": true
+      },
+      {
+        "name": "Open-label escape arm",
+        "type": "other",
+        "description": "Ruxolitinib 1.5% cream open-label for participants not achieving EASI50 at Week 8 or losing EASI50 during VCE",
+        "interventions": [
+          "Ruxolitinib 1.5% cream"
+        ],
+        "page": 28,
+        "source_text": "response. Participants will be eligible to enter the ruxolitinib 1.5% cream open-label escape arm",
+        "verified": true
+      }
+    ],
+    "epochs": [
+      {
+        "name": "Screening",
+        "type": "screening",
+        "description": "28 (+ 7) days",
+        "page": 29,
+        "source_text": "28 (+ 7) days in the screening period, 8 weeks in the VC period, 16 weeks in the VCE period,",
+        "verified": true
+      },
+      {
+        "name": "Vehicle-controlled (VC) period",
+        "type": "blinded treatment",
+        "description": "8 weeks of continuous BID treatment",
+        "page": 28,
+        "source_text": "During the 8-week VC period, participants will apply study cream BID to all areas identified for",
+        "verified": true
+      },
+      {
+        "name": "Vehicle-controlled extension (VCE) period",
+        "type": "blinded treatment",
+        "description": "16 weeks as-needed blinded treatment; open-label escape arm option",
+        "page": 28,
+        "source_text": "allocation and will be evaluated during an additional 16-week VCE period for durability of",
+        "verified": true
+      },
+      {
+        "name": "Safety follow-up",
+        "type": "follow-up",
+        "description": "30 (+ 7) days after Week 24 or ET",
+        "page": 29,
+        "source_text": "All participants will have a safety follow-up visit 30 days after their Week 24 or ET visit. An",
+        "verified": true
+      }
+    ],
+    "design": {
+      "model": "parallel",
+      "blinding": "double blind",
+      "randomized": true,
+      "planned_enrollment": 225,
+      "healthy_volunteers": false,
+      "page": 28,
+      "source_text": "cream will be assigned at the Day 1/baseline visit. Approximately 225 participants will be",
+      "verified": true
+    },
+    "pages_read": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      22,
+      23,
+      24,
+      25,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  "reviewed": []
+}

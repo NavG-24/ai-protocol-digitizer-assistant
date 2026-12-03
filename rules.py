@@ -36,9 +36,10 @@ def _chain(items, label):
     return out
 
 
-def check(doc):
-    """List of dicts: severity, rule, detail. Empty means every rule passed."""
-    res = []
+def check(doc, missing=()):
+    """List of dicts: severity, rule, detail. Empty means every rule passed. missing is the
+    output of design.completeness_warnings, which compares the extraction with the PDF."""
+    res = [(ERROR, "Eligibility complete", m) for m in missing]
     objs = list(_walk(doc))
     ids = {}
     for path, o in objs:
@@ -131,6 +132,6 @@ def check(doc):
 RULES = ["Unique ids", "References resolve", "Official title present", "Study identifier present",
          "Registry number present", "Primary objective present", "Primary endpoint present", "Objective text",
          "Epoch order", "Encounter order", "Eligibility criterion order", "Arm x epoch grid", "Blinding vs arms",
-         "Inclusion criteria present", "Criterion numbering", "Population uses all criteria", "Planned enrollment",
+         "Inclusion criteria present", "Eligibility complete", "Criterion numbering", "Population uses all criteria", "Planned enrollment",
          "Timeline entry", "Timeline exit", "Visit has activities", "Timing value", "Timing window", "One anchor",
          "Activity scheduled"]
