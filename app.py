@@ -88,20 +88,23 @@ def load(pdf_bytes, name):
     key = hashlib.sha256(pdf_bytes).hexdigest()[:16]
     data = {"key": key, "name": name, "soa": None, "pages": [], "reviewed": [],
             "soa_done": False, "fields": None, "fields_reviewed": [], "design": None,
-            "design_reviewed": []}
+            "design_reviewed": [], "models": {}}
     saved = _read(CACHE / f"{key}.json")
     if saved:
         data.update(soa=saved["soa"], pages=saved["pages"], soa_done=True)
         data["name"] = saved.get("name", name)
+        data["models"]["soa"] = saved.get("model")
     reviewed = _read(CACHE / f"{key}.reviewed.json")
     if reviewed:  # corrections saved in review mode replace the raw extraction
         data["soa"], data["reviewed"] = reviewed["soa"], reviewed["reviewed"]
     saved_fields = _read(CACHE / f"{key}.fields.json")
     if saved_fields:
         data["fields"], data["fields_reviewed"] = saved_fields["fields"], saved_fields["reviewed"]
+        data["models"]["fields"] = saved_fields.get("model")
     saved_design = _read(CACHE / f"{key}.design.json")
     if saved_design:
         data["design"], data["design_reviewed"] = saved_design["design"], saved_design["reviewed"]
+        data["models"]["design"] = saved_design.get("model")
     st.session_state.protocol = data
     st.session_state.pdf = pdf_bytes
     st.session_state.chat = []
@@ -128,12 +131,25 @@ def paid_button(label, extract, data, box=st, **kw):
         st.rerun()
 
 
+def note_model(data, part):
+    """Remember which model read this part; it is saved with the extraction."""
+    data.setdefault("models", {})[part] = llm.model_for("strong")
+
+
+def show_model(data, part):
+    model = data.get("models", {}).get(part)
+    st.caption(f"Read by model: {model}" if model else
+               "Read by model: not recorded (saved before the model setting was added)")
+
+
 def extract_soa(data):
     with st.spinner("Finding the Schedule of Activities and extracting it (about a minute)..."):
         table, pages, spent = soa.process(st.session_state.pdf)
     st.session_state.spent += spent
     data.update(soa=table, pages=pages, soa_done=True)
-    _write(CACHE / f"{data['key']}.json", {"name": data["name"], "pages": pages, "soa": table})
+    note_model(data, "soa")
+    _write(CACHE / f"{data['key']}.json", {"name": data["name"], "pages": pages, "soa": table,
+                                           "model": data["models"]["soa"]})
 
 
 def extract_fields(data):
@@ -141,6 +157,7 @@ def extract_fields(data):
         found, spent = F.extract(st.session_state.pdf)
     st.session_state.spent += spent
     data.update(fields=found, fields_reviewed=[])
+    note_model(data, "fields")
     save_fields(data)
 
 
@@ -149,17 +166,20 @@ def extract_design(data):
         found, spent = D.extract(st.session_state.pdf)
     st.session_state.spent += spent
     data.update(design=found, design_reviewed=[])
+    note_model(data, "design")
     save_design(data)
 
 
 def save_design(data):
     _write(CACHE / f"{data['key']}.design.json",
-           {"name": data["name"], "design": data["design"], "reviewed": data["design_reviewed"]})
+           {"name": data["name"], "design": data["design"], "reviewed": data["design_reviewed"],
+            "model": data.get("models", {}).get("design")})
 
 
 def save_fields(data):
     _write(CACHE / f"{data['key']}.fields.json",
-           {"name": data["name"], "fields": data["fields"], "reviewed": data["fields_reviewed"]})
+           {"name": data["name"], "fields": data["fields"], "reviewed": data["fields_reviewed"],
+            "model": data.get("models", {}).get("fields")})
 
 
 @st.cache_data(show_spinner=False)
@@ -197,6 +217,10 @@ with st.sidebar:
         except Exception as e:  # shown to the user rather than crashing the page
             st.error(str(e))
     st.divider()
+    st.selectbox("Claude model for new extractions and questions", list(llm.CHOICES),
+                 format_func=llm.CHOICES.get, key="model",
+                 help="Saved extractions keep the model that made them. The quick search for the "
+                      "schedule pages always uses Claude Haiku 5.5. Prices on buttons are for the default.")
     st.metric("API cost this session", f"${st.session_state.spent:.2f}")
 
 data = st.session_state.get("protocol")
@@ -219,6 +243,7 @@ with main_fields:
         paid_button("Extract study fields (a few cents)", extract_fields, data, type="primary")
     else:
         fl = data["fields"]
+        show_model(data, "fields")
         found = sum(1 for f in fl.values() if f["value"] != F.NOT_STATED)
         verified = sum(1 for f in fl.values() if f.get("verified"))
         doc, notes = usdm.build(fl, data["soa"] if st.session_state.get("include_soa") else None,
@@ -371,6 +396,7 @@ with main_design:
         paid_button("Extract study design (about a minute, roughly $0.25)", extract_design, data, type="primary")
     else:
         d = data["design"]
+        show_model(data, "design")
         items = list(D._items(d))
         n_end = sum(len(o["endpoints"]) for o in d["objectives"])
         n_inc = sum(1 for c in d["eligibility"] if c["category"] == "inclusion")
@@ -562,6 +588,7 @@ with main_soa:
     elif not data["soa"]:
         st.warning("No Schedule of Activities table was found in this protocol.")
     else:
+        show_model(data, "soa")
         soa_section(data)
 
 
