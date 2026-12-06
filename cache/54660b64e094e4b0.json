@@ -5,240 +5,453 @@
     22,
     23,
     24,
-    25
+    25,
+    26,
+    27,
+    28
   ],
   "soa": {
     "study": "SAR440340/REGN3500-EFC16750 - itepekimab (Amended Clinical Trial Protocol 02)",
     "visits": [
       {
         "visit": "Visit 1A",
-        "period": "Screening",
+        "period": "Screening (Main SoA)",
         "timing": "Week -5 to -3",
         "window": "",
         "page": 21
       },
       {
         "visit": "Visit 1B",
-        "period": "Screening (Run-in)",
+        "period": "Run-in (Main SoA)",
         "timing": "Week -2 (recommended)",
         "window": "",
         "page": 21
       },
       {
         "visit": "Visit 2",
-        "period": "Randomization/Baseline",
+        "period": "Randomization/Baseline (Main SoA)",
         "timing": "Week 0",
         "window": "",
         "page": 21
       },
       {
         "visit": "Visit 3",
-        "period": "Interventional treatment period",
+        "period": "Interventional treatment period (Main SoA)",
         "timing": "Week 2",
         "window": "±3 days",
         "page": 21
       },
       {
         "visit": "Visit 4",
-        "period": "Interventional treatment period",
+        "period": "Interventional treatment period (Main SoA)",
         "timing": "Week 4",
         "window": "±3 days",
         "page": 21
       },
       {
         "visit": "Visit 5",
-        "period": "Interventional treatment period",
+        "period": "Interventional treatment period (Main SoA)",
         "timing": "Week 6 (phone if home IMP administration)",
         "window": "±3 days",
         "page": 21
       },
       {
         "visit": "Visit 6",
-        "period": "Interventional treatment period",
+        "period": "Interventional treatment period (Main SoA)",
         "timing": "Week 8",
         "window": "±3 days",
         "page": 21
       },
       {
         "visit": "Visit 7",
-        "period": "Interventional treatment period",
+        "period": "Interventional treatment period (Main SoA)",
         "timing": "Week 10 (phone if home IMP administration)",
         "window": "±3 days",
         "page": 21
       },
       {
         "visit": "Visit 8",
-        "period": "Interventional treatment period",
+        "period": "Interventional treatment period (Main SoA)",
         "timing": "Week 12",
         "window": "±3 days",
         "page": 21
       },
       {
         "visit": "Visit 9",
-        "period": "Interventional treatment period",
+        "period": "Interventional treatment period (Main SoA)",
         "timing": "Week 14 (phone if home IMP administration)",
         "window": "±3 days",
         "page": 21
       },
       {
         "visit": "Visit 10",
-        "period": "Interventional treatment period",
+        "period": "Interventional treatment period (Main SoA)",
         "timing": "Week 16",
         "window": "±3 days",
         "page": 21
       },
       {
         "visit": "Visit 11",
-        "period": "Interventional treatment period",
+        "period": "Interventional treatment period (Main SoA)",
         "timing": "Week 18 (phone if home IMP administration)",
         "window": "±3 days",
         "page": 21
       },
       {
         "visit": "Visit 12",
-        "period": "Interventional treatment period",
+        "period": "Interventional treatment period (Main SoA)",
         "timing": "Week 20 (phone if home IMP administration)",
         "window": "±3 days",
         "page": 21
       },
       {
         "visit": "Visit 13",
-        "period": "Interventional treatment period",
+        "period": "Interventional treatment period (Main SoA)",
         "timing": "Week 22 (phone if home IMP administration)",
         "window": "±3 days",
         "page": 21
       },
       {
         "visit": "Visit 14",
-        "period": "Interventional treatment period",
+        "period": "Interventional treatment period (Main SoA)",
         "timing": "Week 24 (may be replaced by early EOT visit)",
         "window": "±3 days",
         "page": 21
       },
       {
         "visit": "Visit 15",
-        "period": "Interventional treatment period",
+        "period": "Interventional treatment period (Main SoA)",
         "timing": "Week 26 (phone if home IMP administration)",
         "window": "±3 days",
         "page": 21
       },
       {
         "visit": "Visit 16",
-        "period": "Interventional treatment period",
+        "period": "Interventional treatment period (Main SoA)",
         "timing": "Week 28 (phone if home IMP administration)",
         "window": "±3 days",
         "page": 21
       },
       {
         "visit": "Visit 17",
-        "period": "Interventional treatment period",
+        "period": "Interventional treatment period (Main SoA)",
         "timing": "Week 30 (phone if home IMP administration)",
         "window": "±3 days",
         "page": 21
       },
       {
         "visit": "Visit 18",
-        "period": "Interventional treatment period",
+        "period": "Interventional treatment period (Main SoA)",
         "timing": "Week 32 (may be replaced by early EOT visit)",
         "window": "±3 days",
         "page": 21
       },
       {
         "visit": "Visit 19",
-        "period": "Interventional treatment period",
+        "period": "Interventional treatment period (Main SoA)",
         "timing": "Week 34 (phone if home IMP administration)",
         "window": "±3 days",
         "page": 21
       },
       {
         "visit": "Visit 20",
-        "period": "Interventional treatment period",
+        "period": "Interventional treatment period (Main SoA)",
         "timing": "Week 36 (may be replaced by early EOT visit)",
         "window": "±3 days",
         "page": 21
       },
       {
         "visit": "Visit 21",
-        "period": "Interventional treatment period",
+        "period": "Interventional treatment period (Main SoA)",
         "timing": "Week 38 (phone if home IMP administration)",
         "window": "±3 days",
         "page": 21
       },
       {
         "visit": "Visit 22",
-        "period": "Interventional treatment period",
+        "period": "Interventional treatment period (Main SoA)",
         "timing": "Week 40 (may be replaced by early EOT visit)",
         "window": "±3 days",
         "page": 21
       },
       {
         "visit": "Visit 23",
-        "period": "Interventional treatment period",
+        "period": "Interventional treatment period (Main SoA)",
         "timing": "Week 42 (phone if home IMP administration)",
         "window": "±3 days",
         "page": 21
       },
       {
         "visit": "Visit 24",
-        "period": "Interventional treatment period",
+        "period": "Interventional treatment period (Main SoA)",
         "timing": "Week 44 (phone if home IMP administration)",
         "window": "±3 days",
         "page": 21
       },
       {
         "visit": "Visit 25",
-        "period": "Interventional treatment period",
+        "period": "Interventional treatment period (Main SoA)",
         "timing": "Week 46 (phone if home IMP administration)",
         "window": "±3 days",
         "page": 21
       },
       {
         "visit": "Visit 26",
-        "period": "Interventional treatment period",
+        "period": "Interventional treatment period (Main SoA)",
         "timing": "Week 48 (may be replaced by early EOT visit)",
         "window": "±3 days",
         "page": 21
       },
       {
         "visit": "Visit 27",
-        "period": "Interventional treatment period",
+        "period": "Interventional treatment period (Main SoA)",
         "timing": "Week 50 (phone if home IMP administration)",
         "window": "±3 days",
         "page": 21
       },
       {
         "visit": "Visit 28",
-        "period": "Interventional treatment period (EOT)",
+        "period": "EOT (Main SoA)",
         "timing": "Week 52",
         "window": "±3 days",
         "page": 21
       },
       {
         "visit": "Visit 29",
-        "period": "Follow-up period",
+        "period": "Follow-up period (Main SoA)",
         "timing": "EOT + 6 weeks",
         "window": "±5 days",
         "page": 21
       },
       {
         "visit": "Visit 30",
-        "period": "Follow-up period",
-        "timing": "EOT + 14 weeks (by phone)",
+        "period": "Follow-up period (Main SoA)",
+        "timing": "EOT + 14 weeks (phone)",
         "window": "±5 days",
         "page": 21
       },
       {
         "visit": "Visit 31",
-        "period": "Follow-up period (EOS)",
+        "period": "EOS (Main SoA)",
         "timing": "EOT + 20 weeks",
         "window": "±5 days",
         "page": 21
+      },
+      {
+        "visit": "ETD",
+        "period": "Reduced SoA after early treatment discontinuation",
+        "timing": "As soon as possible after treatment discontinuation",
+        "window": "",
+        "page": 26
+      },
+      {
+        "visit": "Visit 3",
+        "period": "Reduced SoA after early treatment discontinuation",
+        "timing": "Week 2",
+        "window": "±5 days",
+        "page": 26
+      },
+      {
+        "visit": "Visit 4",
+        "period": "Reduced SoA after early treatment discontinuation",
+        "timing": "Week 4",
+        "window": "±5 days",
+        "page": 26
+      },
+      {
+        "visit": "Visit 5",
+        "period": "Reduced SoA after early treatment discontinuation",
+        "timing": "Week 6",
+        "window": "±5 days",
+        "page": 26
+      },
+      {
+        "visit": "Visit 6",
+        "period": "Reduced SoA after early treatment discontinuation",
+        "timing": "Week 8",
+        "window": "±5 days",
+        "page": 26
+      },
+      {
+        "visit": "Visit 7",
+        "period": "Reduced SoA after early treatment discontinuation",
+        "timing": "Week 10",
+        "window": "±5 days",
+        "page": 26
+      },
+      {
+        "visit": "Visit 8",
+        "period": "Reduced SoA after early treatment discontinuation",
+        "timing": "Week 12",
+        "window": "±5 days",
+        "page": 26
+      },
+      {
+        "visit": "Visit 9",
+        "period": "Reduced SoA after early treatment discontinuation",
+        "timing": "Week 14",
+        "window": "±5 days",
+        "page": 26
+      },
+      {
+        "visit": "Visit 10",
+        "period": "Reduced SoA after early treatment discontinuation",
+        "timing": "Week 16",
+        "window": "±5 days",
+        "page": 26
+      },
+      {
+        "visit": "Visit 11",
+        "period": "Reduced SoA after early treatment discontinuation",
+        "timing": "Week 18",
+        "window": "±5 days",
+        "page": 26
+      },
+      {
+        "visit": "Visit 12",
+        "period": "Reduced SoA after early treatment discontinuation",
+        "timing": "Week 20",
+        "window": "±5 days",
+        "page": 26
+      },
+      {
+        "visit": "Visit 13",
+        "period": "Reduced SoA after early treatment discontinuation",
+        "timing": "Week 22",
+        "window": "±5 days",
+        "page": 26
+      },
+      {
+        "visit": "Visit 14",
+        "period": "Reduced SoA after early treatment discontinuation",
+        "timing": "Week 24 (may be replaced by early EOT visit)",
+        "window": "±5 days",
+        "page": 26
+      },
+      {
+        "visit": "Visit 15",
+        "period": "Reduced SoA after early treatment discontinuation",
+        "timing": "Week 26",
+        "window": "±5 days",
+        "page": 26
+      },
+      {
+        "visit": "Visit 16",
+        "period": "Reduced SoA after early treatment discontinuation",
+        "timing": "Week 28",
+        "window": "±5 days",
+        "page": 26
+      },
+      {
+        "visit": "Visit 17",
+        "period": "Reduced SoA after early treatment discontinuation",
+        "timing": "Week 30",
+        "window": "±5 days",
+        "page": 26
+      },
+      {
+        "visit": "Visit 18",
+        "period": "Reduced SoA after early treatment discontinuation",
+        "timing": "Week 32 (may be replaced by early EOT visit)",
+        "window": "±5 days",
+        "page": 26
+      },
+      {
+        "visit": "Visit 19",
+        "period": "Reduced SoA after early treatment discontinuation",
+        "timing": "Week 34",
+        "window": "±5 days",
+        "page": 26
+      },
+      {
+        "visit": "Visit 20",
+        "period": "Reduced SoA after early treatment discontinuation",
+        "timing": "Week 36 (may be replaced by early EOT visit)",
+        "window": "±5 days",
+        "page": 26
+      },
+      {
+        "visit": "Visit 21",
+        "period": "Reduced SoA after early treatment discontinuation",
+        "timing": "Week 38",
+        "window": "±5 days",
+        "page": 26
+      },
+      {
+        "visit": "Visit 22",
+        "period": "Reduced SoA after early treatment discontinuation",
+        "timing": "Week 40 (may be replaced by early EOT visit)",
+        "window": "±5 days",
+        "page": 26
+      },
+      {
+        "visit": "Visit 23",
+        "period": "Reduced SoA after early treatment discontinuation",
+        "timing": "Week 42",
+        "window": "±5 days",
+        "page": 26
+      },
+      {
+        "visit": "Visit 24",
+        "period": "Reduced SoA after early treatment discontinuation",
+        "timing": "Week 44",
+        "window": "±5 days",
+        "page": 26
+      },
+      {
+        "visit": "Visit 25",
+        "period": "Reduced SoA after early treatment discontinuation",
+        "timing": "Week 46",
+        "window": "±5 days",
+        "page": 26
+      },
+      {
+        "visit": "Visit 26",
+        "period": "Reduced SoA after early treatment discontinuation",
+        "timing": "Week 48 (may be replaced by early EOT visit)",
+        "window": "±5 days",
+        "page": 26
+      },
+      {
+        "visit": "Visit 27",
+        "period": "Reduced SoA after early treatment discontinuation",
+        "timing": "Week 50",
+        "window": "±5 days",
+        "page": 26
+      },
+      {
+        "visit": "Visit 28 (EOT)",
+        "period": "Reduced SoA after early treatment discontinuation",
+        "timing": "Week 52",
+        "window": "±5 days",
+        "page": 26
+      },
+      {
+        "visit": "Visit 29",
+        "period": "Reduced SoA after early treatment discontinuation - Follow-up",
+        "timing": "EOT + 6 weeks",
+        "window": "±5 days",
+        "page": 26
+      },
+      {
+        "visit": "Visit 30",
+        "period": "Reduced SoA after early treatment discontinuation - Follow-up",
+        "timing": "EOT + 14 weeks (phone)",
+        "window": "±5 days",
+        "page": 26
+      },
+      {
+        "visit": "Visit 31 (EOS)",
+        "period": "Reduced SoA after early treatment discontinuation - Follow-up",
+        "timing": "EOT + 20 weeks",
+        "window": "±5 days",
+        "page": 26
       }
     ],
     "assessments": [
       {
         "assessment": "Informed consent",
-        "category": "Screening/Baseline",
+        "category": "Screening",
         "visits": [
           "Visit 1A"
         ],
@@ -247,7 +460,7 @@
       },
       {
         "assessment": "Participant demographics",
-        "category": "Screening/Baseline",
+        "category": "Screening",
         "visits": [
           "Visit 1A"
         ],
@@ -256,7 +469,7 @@
       },
       {
         "assessment": "Previous medical and surgical history",
-        "category": "Screening/Baseline",
+        "category": "Screening",
         "visits": [
           "Visit 1A"
         ],
@@ -265,16 +478,16 @@
       },
       {
         "assessment": "Chest X-ray",
-        "category": "Screening/Baseline",
+        "category": "Screening",
         "visits": [
           "Visit 1B"
         ],
-        "notes": "To be performed unless a <6-month-old chest X-ray/chest CT scan/chest MRI scan is available. If chest X-ray not feasible due to local regulations, an MRI scan will be performed.",
+        "notes": "To be performed unless a <6-month-old chest X-ray/CT/MRI is available; MRI if X-ray not feasible due to local regulations.",
         "page": 21
       },
       {
         "assessment": "Inclusion/exclusion criteria",
-        "category": "Screening/Baseline",
+        "category": "Screening",
         "visits": [
           "Visit 1A",
           "Visit 2"
@@ -284,7 +497,7 @@
       },
       {
         "assessment": "CAT",
-        "category": "Screening/Baseline",
+        "category": "Screening",
         "visits": [
           "Visit 1A",
           "Visit 2"
@@ -294,7 +507,7 @@
       },
       {
         "assessment": "Participant-reported smoking status",
-        "category": "Screening/Baseline",
+        "category": "Screening",
         "visits": [
           "Visit 1A",
           "Visit 2",
@@ -328,12 +541,12 @@
           "Visit 30",
           "Visit 31"
         ],
-        "notes": "By phone in case of IMP administration at participant's home (Visits 5, 7, 9, 11, 12, 13, 15, 16, 17, 19, 21, 23, 24, 25, 27, 30).",
+        "notes": "By phone in case of IMP administration at home (visits 5,7,9,11,12,13,15,16,17,19,21,23,24,25,27,30).",
         "page": 21
       },
       {
         "assessment": "Prior and concomitant medications",
-        "category": "Screening/Baseline",
+        "category": "Screening",
         "visits": [
           "Visit 1A",
           "Visit 2",
@@ -367,7 +580,7 @@
           "Visit 30",
           "Visit 31"
         ],
-        "notes": "By phone in case of IMP administration at participant's home.",
+        "notes": "By phone in case of IMP administration at home.",
         "page": 21
       },
       {
@@ -432,7 +645,7 @@
           "Visit 26",
           "Visit 27"
         ],
-        "notes": "IMP (itepekimab or placebo) administered every 2 weeks; last dose 2 weeks prior to planned EOT Visit (Week 24 to 52) unless participant enters LTS18133. Monitor at least 30 minutes after administration. Starting from Visit 5 (Week 6), IMP may be administered at home by participant, caregiver, or healthcare professional, or in a healthcare facility.",
+        "notes": "IMP (itepekimab or placebo) every 2 weeks; last dose 2 weeks prior to planned EOT unless entering LTS18133. Monitor at least 30 minutes after administration. From Visit 5 (Week 6), may be administered at home by participant/caregiver/HCP or at healthcare facility; site verifies compliance by phone.",
         "page": 21
       },
       {
@@ -454,7 +667,7 @@
           "Visit 28",
           "Visit 31"
         ],
-        "notes": "eDiary records EQ-5D-5L, SGRQ, PGIC, PGIS, E-RS:COPD and puffs of controller/reliever medication; dispensed at Run-in (Visit 1B), returned at EOS (or at EOT for participants entering LTS18133).",
+        "notes": "eDiary records EQ-5D-5L, SGRQ, PGIC, PGIS, E-RS:COPD and controller/reliever puffs; dispensed at Visit 1B, returned at EOS (or EOT for participants entering LTS18133).",
         "page": 21
       },
       {
@@ -469,7 +682,7 @@
           "Visit 28",
           "Visit 31"
         ],
-        "notes": "Complete physical exam. Height at Screening (Visit 1A) only. Body weight at Visit 1A, Visit 2, Week 24 (Visit 14), EOT and EOS.",
+        "notes": "Complete exam. Height at Visit 1A only. Body weight at Visit 1A, Visit 2, Week 24 (Visit 14), EOT and EOS.",
         "page": 21
       },
       {
@@ -505,7 +718,7 @@
           "Visit 28",
           "Visit 31"
         ],
-        "notes": "Single 12-lead ECG centrally read, preferably before lab assessments and spirometry. ECG at Visit 2 only required if screening ECG performed >6 weeks prior to Baseline.",
+        "notes": "Single 12-lead ECG centrally read, preferably before labs and spirometry. Visit 2 ECG only required if screening ECG performed >6 weeks prior to Baseline.",
         "page": 22
       },
       {
@@ -524,7 +737,7 @@
           "Visit 29",
           "Visit 31"
         ],
-        "notes": "Fasting glucose; abnormal dipstick urinalysis sent to central lab; microscopic analysis if abnormal for protein/RBC.",
+        "notes": "Fasting glucose; abnormal dipstick urinalysis sent to central lab; microscopic analysis if abnormal for protein/RBC. China: urine may be sent to central lab if local regulations restrict dipstick.",
         "page": 22
       },
       {
@@ -567,7 +780,7 @@
         "visits": [
           "Visit 1A"
         ],
-        "notes": "HBsAg, HBsAb, HBcAb (IgM and Total), HCVAb, anti-HIV-1/2; HBV DNA or HCV RNA testing if indicated to rule out false positivity.",
+        "notes": "HBsAg, HBsAb, HBcAb (IgM and Total), HCVAb, anti-HIV-1/2. HBV DNA if HBsAg negative and HBcAb total positive; HCV RNA if HCVAb positive.",
         "page": 22
       },
       {
@@ -576,7 +789,7 @@
         "visits": [
           "Visit 1A"
         ],
-        "notes": "Per local guidelines or, if not available, central laboratory Quantiferon test.",
+        "notes": "Per local guidelines or, if not available, central lab Quantiferon test.",
         "page": 22
       },
       {
@@ -585,7 +798,7 @@
         "visits": [
           "Visit 1A"
         ],
-        "notes": "Only for women of childbearing potential; negative result required at Visit 1A.",
+        "notes": "Only for women of childbearing potential.",
         "page": 22
       },
       {
@@ -610,7 +823,7 @@
           "Visit 29",
           "Visit 31"
         ],
-        "notes": "Only for women of childbearing potential; negative result required at Visit 2 prior to randomization. Tests at Week 20, 28 and 44 (home IMP/phone visits) performed by participant at home. Positive urine test: withhold treatment and confirm by serum test.",
+        "notes": "Only for WOCBP. Negative result required at Visit 2 prior to randomization. Weeks 20, 28 and 44 performed by participant at home. Positive urine test: withhold treatment and confirm with serum test.",
         "page": 22
       },
       {
@@ -619,7 +832,7 @@
         "visits": [
           "Visit 1A"
         ],
-        "notes": "Nasopharyngeal/oropharyngeal swab with quantitative PCR or antigen test at local or central lab.",
+        "notes": "Nasopharyngeal/oropharyngeal swab with PCR or antigen test at local or central lab.",
         "page": 22
       },
       {
@@ -659,7 +872,7 @@
           "Visit 30",
           "Visit 31"
         ],
-        "notes": "By phone in case of IMP administration at participant's home.",
+        "notes": "By phone in case of IMP administration at home.",
         "page": 22
       },
       {
@@ -705,7 +918,7 @@
           "Visit 29",
           "Visit 31"
         ],
-        "notes": "For China: if local regulations restrict sample exportation, this biomarker can be considered optional.",
+        "notes": "China: optional if local regulations restrict sample exportation.",
         "page": 23
       },
       {
@@ -718,7 +931,7 @@
           "Visit 20",
           "Visit 28"
         ],
-        "notes": "",
+        "notes": "Optional.",
         "page": 23
       },
       {
@@ -739,7 +952,7 @@
           "Visit 14",
           "Visit 28"
         ],
-        "notes": "Optional archived samples may be used for research related to respiratory/inflammatory diseases, pathway biology, safety assessments, or bioassay development.",
+        "notes": "Optional; may be used for research related to respiratory/inflammatory diseases, safety, bioassay development.",
         "page": 23
       },
       {
@@ -777,7 +990,7 @@
           "Visit 30",
           "Visit 31"
         ],
-        "notes": "By phone in case of IMP administration at participant's home.",
+        "notes": "By phone in case of IMP administration at home.",
         "page": 23
       },
       {
@@ -800,7 +1013,7 @@
           "Visit 29",
           "Visit 31"
         ],
-        "notes": "Per ERS/ATS 2005 guidance, during washout of bronchodilators per ERS/ATS 2019 guidance.",
+        "notes": "Per ERS/ATS 2005; performed during BD washout per ERS/ATS 2019 (e.g., SABA ≥6 h, ipratropium ≥12 h, LABA ≥24 h, ultralong-acting LABA/LAMA ≥36 h).",
         "page": 23
       },
       {
@@ -818,7 +1031,7 @@
           "Visit 28",
           "Visit 31"
         ],
-        "notes": "Performed after 4 actuations of SABA, at least 15 minutes after last actuation.",
+        "notes": "After 4 actuations of SABA; reversibility at least 15 minutes after last actuation.",
         "page": 23
       },
       {
@@ -832,7 +1045,7 @@
           "Visit 28",
           "Visit 31"
         ],
-        "notes": "Recorded via eDiary.",
+        "notes": "Recorded in eDiary.",
         "page": 23
       },
       {
@@ -870,7 +1083,7 @@
           "Visit 29",
           "Visit 31"
         ],
-        "notes": "Daily from Run-in and throughout treatment period via eDiary; score over 7 days needed prior to Baseline/Randomization (Visit 2).",
+        "notes": "Daily from Run-in through EOT, and at Visits 29 and 31; recorded in eDiary. Score over 7 days needed prior to Baseline/Randomization.",
         "page": 23
       },
       {
@@ -880,7 +1093,7 @@
           "Visit 14",
           "Visit 28"
         ],
-        "notes": "Recorded via eDiary.",
+        "notes": "Recorded in eDiary.",
         "page": 23
       },
       {
@@ -891,7 +1104,7 @@
           "Visit 14",
           "Visit 28"
         ],
-        "notes": "Recorded via eDiary.",
+        "notes": "Recorded in eDiary.",
         "page": 23
       },
       {
@@ -901,7 +1114,7 @@
           "Visit 2",
           "Visit 28"
         ],
-        "notes": "mMRC measured as part of BODE Index; oxygen saturation and respiratory rate at start and end of 6MWD. BMI calculated at Screening (Visit 1A) for eligibility, and at Visit 2 and EOT for BODE Index. Supplemental oxygen continued at same rate if used.",
+        "notes": "mMRC part of BODE; oxygen saturation and respiratory rate at start and end of 6MWD; BMI at Visit 1A (eligibility), Visit 2 and EOT; supplemental oxygen continued at same rate.",
         "page": 23
       },
       {
@@ -912,7 +1125,7 @@
           "Visit 28",
           "Visit 31"
         ],
-        "notes": "Recorded via eDiary.",
+        "notes": "Recorded in eDiary.",
         "page": 24
       },
       {
@@ -933,9 +1146,441 @@
           "Visit 29",
           "Visit 31"
         ],
-        "notes": "Healthcare resource utilization/productivity recorded in the eCRF.",
+        "notes": "Recorded in the eCRF.",
         "page": 24
+      },
+      {
+        "assessment": "BODE Index score, includes 6-minute walk test, and mMRC; pulse oximetry (Reduced SoA)",
+        "category": "Reduced SoA after early treatment discontinuation",
+        "visits": [
+          "Visit 28 (EOT)"
+        ],
+        "notes": "",
+        "page": 26
+      },
+      {
+        "assessment": "Smoking status (Reduced SoA)",
+        "category": "Reduced SoA after early treatment discontinuation",
+        "visits": [
+          "ETD",
+          "Visit 4",
+          "Visit 6",
+          "Visit 8",
+          "Visit 10",
+          "Visit 14",
+          "Visit 18",
+          "Visit 20",
+          "Visit 22",
+          "Visit 26",
+          "Visit 28 (EOT)",
+          "Visit 29",
+          "Visit 30",
+          "Visit 31 (EOS)"
+        ],
+        "notes": "Visit 30 is a phone visit.",
+        "page": 26
+      },
+      {
+        "assessment": "Prior and concomitant medications (Reduced SoA)",
+        "category": "Reduced SoA after early treatment discontinuation",
+        "visits": [
+          "ETD",
+          "Visit 4",
+          "Visit 6",
+          "Visit 8",
+          "Visit 10",
+          "Visit 14",
+          "Visit 18",
+          "Visit 20",
+          "Visit 22",
+          "Visit 26",
+          "Visit 28 (EOT)",
+          "Visit 29",
+          "Visit 30",
+          "Visit 31 (EOS)"
+        ],
+        "notes": "Visit 30 is a phone visit.",
+        "page": 26
+      },
+      {
+        "assessment": "IVRS/IWRS (Reduced SoA)",
+        "category": "Reduced SoA after early treatment discontinuation",
+        "visits": [
+          "ETD",
+          "Visit 31 (EOS)"
+        ],
+        "notes": "",
+        "page": 26
+      },
+      {
+        "assessment": "Dispense or review of eDiary (Reduced SoA)",
+        "category": "Reduced SoA after early treatment discontinuation",
+        "visits": [
+          "ETD",
+          "Visit 4",
+          "Visit 6",
+          "Visit 8",
+          "Visit 10",
+          "Visit 14",
+          "Visit 18",
+          "Visit 20",
+          "Visit 22",
+          "Visit 26",
+          "Visit 28 (EOT)",
+          "Visit 31 (EOS)"
+        ],
+        "notes": "eDiary records EQ-5D-5L, SGRQ, PGIC, PGIS, E-RS:COPD and medication puffs; returned at EOS.",
+        "page": 26
+      },
+      {
+        "assessment": "Physical examination (Reduced SoA)",
+        "category": "Reduced SoA after early treatment discontinuation",
+        "visits": [
+          "ETD",
+          "Visit 8",
+          "Visit 14",
+          "Visit 20",
+          "Visit 28 (EOT)",
+          "Visit 31 (EOS)"
+        ],
+        "notes": "Complete exam; body weight at EOT and EOS.",
+        "page": 26
+      },
+      {
+        "assessment": "Vital signs (Reduced SoA)",
+        "category": "Reduced SoA after early treatment discontinuation",
+        "visits": [
+          "ETD",
+          "Visit 4",
+          "Visit 6",
+          "Visit 8",
+          "Visit 10",
+          "Visit 14",
+          "Visit 18",
+          "Visit 20",
+          "Visit 22",
+          "Visit 26",
+          "Visit 28 (EOT)",
+          "Visit 29",
+          "Visit 31 (EOS)"
+        ],
+        "notes": "Pulse oximetry at EOT as part of BODE Index.",
+        "page": 26
+      },
+      {
+        "assessment": "Electrocardiogram (12-lead) (Reduced SoA)",
+        "category": "Reduced SoA after early treatment discontinuation",
+        "visits": [
+          "Visit 14",
+          "Visit 28 (EOT)",
+          "Visit 31 (EOS)"
+        ],
+        "notes": "Single 12-lead ECG centrally read.",
+        "page": 26
+      },
+      {
+        "assessment": "Hematology, clinical chemistry, urinalysis (Reduced SoA)",
+        "category": "Reduced SoA after early treatment discontinuation",
+        "visits": [
+          "ETD",
+          "Visit 8",
+          "Visit 14",
+          "Visit 20",
+          "Visit 28 (EOT)",
+          "Visit 29",
+          "Visit 31 (EOS)"
+        ],
+        "notes": "",
+        "page": 26
+      },
+      {
+        "assessment": "Routine urine cotinine dipstick (Reduced SoA)",
+        "category": "Reduced SoA after early treatment discontinuation",
+        "visits": [
+          "ETD",
+          "Visit 8",
+          "Visit 14",
+          "Visit 20",
+          "Visit 28 (EOT)",
+          "Visit 31 (EOS)"
+        ],
+        "notes": "",
+        "page": 26
+      },
+      {
+        "assessment": "High sensitivity urine cotinine/anabasine test (Reduced SoA)",
+        "category": "Reduced SoA after early treatment discontinuation",
+        "visits": [
+          "Visit 14",
+          "Visit 28 (EOT)"
+        ],
+        "notes": "",
+        "page": 26
+      },
+      {
+        "assessment": "Urine pregnancy test (Reduced SoA)",
+        "category": "Reduced SoA after early treatment discontinuation",
+        "visits": [
+          "ETD",
+          "Visit 8",
+          "Visit 14",
+          "Visit 20",
+          "Visit 28 (EOT)",
+          "Visit 31 (EOS)"
+        ],
+        "notes": "",
+        "page": 26
+      },
+      {
+        "assessment": "Adverse event reporting, including SAEs (Reduced SoA)",
+        "category": "Reduced SoA after early treatment discontinuation",
+        "visits": [
+          "ETD",
+          "Visit 3",
+          "Visit 4",
+          "Visit 6",
+          "Visit 8",
+          "Visit 10",
+          "Visit 14",
+          "Visit 18",
+          "Visit 20",
+          "Visit 22",
+          "Visit 26",
+          "Visit 28 (EOT)",
+          "Visit 29",
+          "Visit 30",
+          "Visit 31 (EOS)"
+        ],
+        "notes": "Visit 30 is a phone visit.",
+        "page": 26
+      },
+      {
+        "assessment": "Serum PK samples for itepekimab concentration (Reduced SoA)",
+        "category": "Reduced SoA after early treatment discontinuation",
+        "visits": [
+          "ETD",
+          "Visit 8",
+          "Visit 14",
+          "Visit 20",
+          "Visit 28 (EOT)",
+          "Visit 29",
+          "Visit 31 (EOS)"
+        ],
+        "notes": "",
+        "page": 26
+      },
+      {
+        "assessment": "Anti-itepekimab antibody (Reduced SoA)",
+        "category": "Reduced SoA after early treatment discontinuation",
+        "visits": [
+          "ETD",
+          "Visit 8",
+          "Visit 14",
+          "Visit 28 (EOT)",
+          "Visit 31 (EOS)"
+        ],
+        "notes": "",
+        "page": 27
+      },
+      {
+        "assessment": "Total IL-33 (Reduced SoA)",
+        "category": "Reduced SoA after early treatment discontinuation",
+        "visits": [
+          "ETD",
+          "Visit 4",
+          "Visit 8",
+          "Visit 14",
+          "Visit 28 (EOT)",
+          "Visit 29",
+          "Visit 31 (EOS)"
+        ],
+        "notes": "China: optional if local regulations restrict sample exportation.",
+        "page": 27
+      },
+      {
+        "assessment": "Whole blood RNA (optional) (Reduced SoA)",
+        "category": "Reduced SoA after early treatment discontinuation",
+        "visits": [
+          "ETD",
+          "Visit 28 (EOT)"
+        ],
+        "notes": "Optional.",
+        "page": 27
+      },
+      {
+        "assessment": "Serum/plasma for archival samples (Reduced SoA)",
+        "category": "Reduced SoA after early treatment discontinuation",
+        "visits": [
+          "ETD"
+        ],
+        "notes": "",
+        "page": 27
+      },
+      {
+        "assessment": "COPD exacerbation reporting by the Investigator (Reduced SoA)",
+        "category": "Reduced SoA after early treatment discontinuation",
+        "visits": [
+          "ETD",
+          "Visit 3",
+          "Visit 4",
+          "Visit 6",
+          "Visit 8",
+          "Visit 10",
+          "Visit 14",
+          "Visit 18",
+          "Visit 20",
+          "Visit 22",
+          "Visit 26",
+          "Visit 28 (EOT)",
+          "Visit 29",
+          "Visit 30",
+          "Visit 31 (EOS)"
+        ],
+        "notes": "Visit 30 is a phone visit.",
+        "page": 27
+      },
+      {
+        "assessment": "Spirometry (pre-BD) (Reduced SoA)",
+        "category": "Reduced SoA after early treatment discontinuation",
+        "visits": [
+          "ETD",
+          "Visit 4",
+          "Visit 6",
+          "Visit 8",
+          "Visit 10",
+          "Visit 14",
+          "Visit 18",
+          "Visit 20",
+          "Visit 22",
+          "Visit 26",
+          "Visit 28 (EOT)",
+          "Visit 29",
+          "Visit 31 (EOS)"
+        ],
+        "notes": "Performed during BD washout per ERS/ATS 2019.",
+        "page": 27
+      },
+      {
+        "assessment": "Spirometry (post-BD) (Reduced SoA)",
+        "category": "Reduced SoA after early treatment discontinuation",
+        "visits": [
+          "ETD",
+          "Visit 4",
+          "Visit 6",
+          "Visit 8",
+          "Visit 14",
+          "Visit 20",
+          "Visit 28 (EOT)",
+          "Visit 31 (EOS)"
+        ],
+        "notes": "After 4 actuations of SABA; reversibility at least 15 minutes after last actuation.",
+        "page": 27
+      },
+      {
+        "assessment": "SGRQ (Reduced SoA)",
+        "category": "Reduced SoA after early treatment discontinuation",
+        "visits": [
+          "ETD",
+          "Visit 8",
+          "Visit 14",
+          "Visit 20",
+          "Visit 28 (EOT)",
+          "Visit 31 (EOS)"
+        ],
+        "notes": "Recorded in eDiary.",
+        "page": 27
+      },
+      {
+        "assessment": "E-RS:COPD (Reduced SoA)",
+        "category": "Reduced SoA after early treatment discontinuation",
+        "visits": [
+          "ETD",
+          "Visit 3",
+          "Visit 4",
+          "Visit 5",
+          "Visit 6",
+          "Visit 7",
+          "Visit 8",
+          "Visit 9",
+          "Visit 10",
+          "Visit 11",
+          "Visit 12",
+          "Visit 13",
+          "Visit 14",
+          "Visit 15",
+          "Visit 16",
+          "Visit 17",
+          "Visit 18",
+          "Visit 19",
+          "Visit 20",
+          "Visit 21",
+          "Visit 22",
+          "Visit 23",
+          "Visit 24",
+          "Visit 25",
+          "Visit 26",
+          "Visit 27",
+          "Visit 28 (EOT)",
+          "Visit 29",
+          "Visit 31 (EOS)"
+        ],
+        "notes": "Daily through EOT; recorded in eDiary.",
+        "page": 27
+      },
+      {
+        "assessment": "PGIC (Reduced SoA)",
+        "category": "Reduced SoA after early treatment discontinuation",
+        "visits": [
+          "Visit 14",
+          "Visit 28 (EOT)"
+        ],
+        "notes": "Recorded in eDiary.",
+        "page": 27
+      },
+      {
+        "assessment": "PGIS (Reduced SoA)",
+        "category": "Reduced SoA after early treatment discontinuation",
+        "visits": [
+          "ETD",
+          "Visit 14",
+          "Visit 28 (EOT)"
+        ],
+        "notes": "Recorded in eDiary.",
+        "page": 27
+      },
+      {
+        "assessment": "EQ-5D-5L (Reduced SoA)",
+        "category": "Reduced SoA after early treatment discontinuation",
+        "visits": [
+          "ETD",
+          "Visit 28 (EOT)",
+          "Visit 31 (EOS)"
+        ],
+        "notes": "Recorded in eDiary.",
+        "page": 27
+      },
+      {
+        "assessment": "Health care utilization (Reduced SoA)",
+        "category": "Reduced SoA after early treatment discontinuation",
+        "visits": [
+          "ETD",
+          "Visit 4",
+          "Visit 6",
+          "Visit 8",
+          "Visit 10",
+          "Visit 14",
+          "Visit 18",
+          "Visit 20",
+          "Visit 22",
+          "Visit 26",
+          "Visit 28 (EOT)",
+          "Visit 29",
+          "Visit 31 (EOS)"
+        ],
+        "notes": "Recorded in the eCRF.",
+        "page": 27
       }
     ]
-  }
+  },
+  "model": "claude-opus-5-5"
 }

@@ -47,6 +47,14 @@ def visits_for(assessment, cols):
     found = []
     for label in assessment["visits"]:
         options = by_label.get(label, [])
+        row_page = assessment.get("page") or 0
+        if len(options) > 1 and row_page:
+            # several tables reuse the label: take the table that starts last at or before
+            # this row's page (its columns are cited on the table's first page)
+            starts = [c.get("page") or 0 for c in options]
+            before = [p for p in starts if p and p <= row_page]
+            if before and len(set(starts)) > 1:
+                options = [c for c, p in zip(options, starts) if p == max(before)]
         if len(options) > 1:
             scores = [len(category & _words(c["period"])) for c in options]
             best = max(scores)
