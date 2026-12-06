@@ -1,0 +1,419 @@
+{
+  "name": "NCT06195930",
+  "design": {
+    "objectives": [
+      {
+        "level": "primary",
+        "text": "To evaluate the tolerability of 5 mg as a starting dose of vericiguat",
+        "endpoints": [
+          {
+            "text": "Treatment tolerability, defined as the completion of the two-week 5 mg dose without discontinuation of study intervention and without moderate to severe symptomatic hypotension between Visit 1 and Visit 2.",
+            "page": 13,
+            "source_text": "Treatment tolerability, defined as the completion of the two-week 5 mg dose without discontinuation of study intervention and without moderate to severe symptomatic hypotension between Visit 1 and Visit 2.",
+            "verified": true
+          }
+        ],
+        "page": 13,
+        "source_text": "To evaluate the tolerability of 5 mg as a starting dose of vericiguat",
+        "verified": true
+      },
+      {
+        "level": "secondary",
+        "text": "To describe safety events of initiation of 5 mg dose",
+        "endpoints": [
+          {
+            "text": "Any AE reported between Visit 1 and Visit 2.",
+            "page": 13,
+            "source_text": "Any AE reported between Visit 1 and Visit 2.",
+            "verified": true
+          },
+          {
+            "text": "Absence of AE related to study intervention between Visit 1 and Visit 2.",
+            "page": 13,
+            "source_text": "Absence of AE related to study intervention between Visit 1 and Visit 2.",
+            "verified": true
+          }
+        ],
+        "page": 13,
+        "source_text": "To describe safety events of initiation of 5 mg dose",
+        "verified": true
+      },
+      {
+        "level": "secondary",
+        "text": "To further evaluate the tolerability of 5 mg as a starting dose of vericiguat",
+        "endpoints": [
+          {
+            "text": "Continuous intake of study intervention between Visit 1 and Visit 2 or restart of study intervention after any temporary interruption.",
+            "page": 13,
+            "source_text": "Continuous intake of study intervention between Visit 1 and Visit 2 or restart of study intervention after any temporary interruption.",
+            "verified": true
+          }
+        ],
+        "page": 13,
+        "source_text": "To further evaluate the tolerability of 5 mg as a starting dose of vericiguat",
+        "verified": true
+      }
+    ],
+    "eligibility": [
+      {
+        "category": "inclusion",
+        "number": "1",
+        "text": "Participants (male and female) must be ≥18 years of age at the time of signing the informed consent.",
+        "page": 16,
+        "source_text": "1. Participants (male and female) must be ≥18 years of age at the time of signing the informed consent.",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "2",
+        "text": "Has an LVEF of <45% assessed within 12 months before Visit 1 by local any imaging method, and no subsequent LVEF measurement > 45%. The most recent measurement must be used to determine eligibility. NOTE: Participants who have undergone a coronary revascularization (PCI or CABG), valve repair/replacement, or implantation of CRT device or any other surgical, device, or pharmacological intervention (i.e., initiation of a GDMT) that might improve LVEF, must have a measurement of LVEF <45% at least 3 months after the intervention to be eligible.",
+        "page": 16,
+        "source_text": "2. Has an LVEF of <45% assessed within 12 months before Visit 1 by local any imaging method",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "3",
+        "text": "SBP ≥ 100 mmHg at screening and Visit 1 (pre-treatment).",
+        "page": 16,
+        "source_text": "3. SBP ≥ 100 mmHg at screening and Visit 1 (pre-treatment).",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "4",
+        "text": "No changes in GDMT dosing (including beta blockers, ACEI/ARBs, ARNI, MRAs, hydralazine-nitrate combinations, SGLT2 inhibitors, ivabradine, or oral diuretics): within 4 weeks of screening for participants without a HF event ≤6 months prior to screening; within 2 weeks of screening for participants with a HF event ≤6 months prior to screening; planned during study participation",
+        "page": 16,
+        "source_text": "4. No changes in GDMT dosing (including beta blockers, ACEI/ARBs, ARNI, MRAs, hydralazine-nitrate combinations, SGLT2 inhibitors, ivabradine, or oral diuretics)",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "5",
+        "text": "No expected medical procedures to occur 2 weeks before screening or during study participation.",
+        "page": 16,
+        "source_text": "5. No expected medical procedures to occur 2 weeks before screening or during study participation.",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "6",
+        "text": "Participants with (group 1) OR without (group 2) recent worsening HF event. Group 1: History of chronic HF (NYHA class II symptomatic-IV) on GDMT with recent HF event within 6 months of screening or outpatient IV / SC diuretic use within 3 months before screening. OR Group 2: History of chronic HF (NYHA class II symptomatic-IV) on GDMT without recent HF event within 6 months of screening or outpatient IV / SC diuretic use within 3 months before screening.",
+        "page": 16,
+        "source_text": "6. Participants with ( group 1) OR without (group 2) recent worsening HF event",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "7",
+        "text": "Male or female. Male participants: No measures. Female participants: eligible if not pregnant or breastfeeding and is a WONCBP, OR is a WOCBP using a highly effective contraceptive method (failure rate <1% per year) with low user dependency during the study intervention period and for at least 1 month after the last dose. A WOCBP must have a negative highly sensitive pregnancy test within 24h before the first dose; if a urine test cannot be confirmed negative, a serum pregnancy test is required and the participant excluded if positive. The investigator is responsible for review of medical history, menstrual history, and recent sexual activity.",
+        "page": 16,
+        "source_text": "7. Male or female",
+        "verified": true
+      },
+      {
+        "category": "inclusion",
+        "number": "8",
+        "text": "Capable of giving signed informed consent as described in Section 10.1.3 which includes compliance with the requirements and restrictions listed in the informed consent form (ICF) and in this protocol.",
+        "page": 17,
+        "source_text": "8. Capable of giving signed informed consent as described in Section 10.1.3",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "1",
+        "text": "History of symptomatic hypotension 4 weeks before screening.",
+        "page": 17,
+        "source_text": "History of symptomatic hypotension 4 weeks before screening.",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "2",
+        "text": "Primary valvular heart disease requiring surgical procedure or intervention or has undergone a valvular surgical procedure or intervention within 3 months before Visit 1.",
+        "page": 17,
+        "source_text": "Primary valvular heart disease requiring surgical procedure or intervention or has",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "3",
+        "text": "Hypertrophic cardiomyopathy.",
+        "page": 17,
+        "source_text": "Hypertrophic cardiomyopathy.",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "4",
+        "text": "Acute myocarditis or Takotsubo cardiomyopathy.",
+        "page": 17,
+        "source_text": "Acute myocarditis or Takotsubo cardiomyopathy.",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "5",
+        "text": "Awaiting heart transplantation (United Network for Organ Sharing Class 1A /1B or equivalent) or has or anticipates receiving an implanted ventricular assist device, or has received a heart transplant.",
+        "page": 18,
+        "source_text": "Awaiting heart transplantation (United Network for Organ Sharing Class 1A /1B",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "6",
+        "text": "Tachycardia-induced cardiomyopathy and/or uncontrolled tachyarrhythmia.",
+        "page": 18,
+        "source_text": "Tachycardia-induced cardiomyopathy and/or uncontrolled tachyarrhythmia.",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "7",
+        "text": "Acute coronary syndrome (unstable angina, NSTEMI, or STEMI), undergone CABG or PCI within 3 months before Visit 1, or indication for coronary revascularization at the time of treatment assignment.",
+        "page": 18,
+        "source_text": "Acute coronary syndrome (unstable angina, NSTEMI, or STEMI), undergone",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "8",
+        "text": "Symptomatic carotid stenosis, TIA, or stroke within 3 months before Visit 1.",
+        "page": 18,
+        "source_text": "Symptomatic carotid stenosis, TIA, or stroke within 3 months before Visit 1.",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "9",
+        "text": "History of repaired or unrepaired simple congenital heart disease (e.g., atrial or ventricular septal defects, or patent ductus arteriosus) with ongoing hemodynamically significant residual lesions, or any history of complex congenital heart disease (e.g. tetralogy of Fallot, transposition of the great arteries, single ventricle disease) regardless of repair status.",
+        "page": 18,
+        "source_text": "History of repaired or unrepaired simple congenital heart disease (e.g., atrial or",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "10",
+        "text": "Active endocarditis or constrictive pericarditis.",
+        "page": 18,
+        "source_text": "Active endocarditis or constrictive pericarditis.",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "11",
+        "text": "Hemodynamic instability or hypovolemia within 4 weeks of screening and during the screening period.",
+        "page": 18,
+        "source_text": "Hemodynamic instability or hypovolemia within 4 weeks of screening and during",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "12",
+        "text": "Currently hospitalized.",
+        "page": 18,
+        "source_text": "Currently hospitalized.",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "13",
+        "text": "eGFR based on the CKD-EPI Creatinine Equation of <15 mL/min/1.73 m2 within 30 days before Visit 1 or on chronic dialysis. For participants with multiple eGFR results during screening, the most recent value will be used to determine eligibility.",
+        "page": 18,
+        "source_text": "eGFR based on the CKD-EPI Creatinine Equation of <15 mL/min/1.73 m2 within",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "14",
+        "text": "Severe hepatic insufficiency defined as ALBI Grade 3 or hepatic encephalopathy, or has hepatic laboratory abnormalities (ALT or AST ≥3 × ULN or total bilirubin ≥2 × ULN). Exceptions for Gilbert's syndrome will be considered. Albumin, ALT, AST, and total bilirubin results within 30 days before Visit 1 may be used for assessment of laboratory abnormalities or the calculation of the ALBI score. For participants with multiple albumin and/or total bilirubin results during screening, the most recent value for each test will be used to calculate ALBI score.",
+        "page": 18,
+        "source_text": "Severe hepatic insufficiency defined as ALBI Grade 3 or hepatic encephalopathy,",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "15",
+        "text": "Malignancy or other noncardiac condition limiting life expectancy to <3 years.",
+        "page": 18,
+        "source_text": "Malignancy or other noncardiac condition limiting life expectancy to <3 years.",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "16",
+        "text": "Requires continuous home oxygen for severe pulmonary disease.",
+        "page": 18,
+        "source_text": "Requires continuous home oxygen for severe pulmonary disease.",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "17",
+        "text": "Interstitial lung disease.",
+        "page": 18,
+        "source_text": "Interstitial lung disease.",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "18",
+        "text": "Known allergy or hypersensitivity to vericiguat, any of its constituents, or any other sGC stimulator.",
+        "page": 18,
+        "source_text": "Known allergy or hypersensitivity to vericiguat, any of its constituents, or any",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "19",
+        "text": "Amyloidosis or sarcoidosis.",
+        "page": 18,
+        "source_text": "Amyloidosis or sarcoidosis.",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "20",
+        "text": "Concurrent or anticipated concomitant use of PDE5 inhibitors such as vardenafil, tadalafil, and sildenafil during the study.",
+        "page": 19,
+        "source_text": "Concurrent or anticipated concomitant use of PDE5 inhibitors such as vardenafil,",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "21",
+        "text": "Concurrent use of an sGC stimulator such as riociguat or vericiguat.",
+        "page": 19,
+        "source_text": "Concurrent use of an sGC stimulator such as riociguat or vericiguat.",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "22",
+        "text": "Prior (within 2 weeks prior to screening) or anticipated concomitant administration of IV / SC diuretics or inotropes.",
+        "page": 19,
+        "source_text": "Prior (within 2 weeks prior to screening) or anticipated concomitant",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "23",
+        "text": "Participated in another interventional clinical study or has been treated with another investigational product ≤30 days before Visit 1 or plans to participate in any other study or study intervention during this study.",
+        "page": 19,
+        "source_text": "Participated in another interventional clinical study or has been treated with",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "24",
+        "text": "Recent history (within the last year) of drug or alcohol abuse or dependence.",
+        "page": 19,
+        "source_text": "Recent history (within the last year) of drug or alcohol abuse or dependence.",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "25",
+        "text": "Is pregnant or breastfeeding or plans to become pregnant or to breastfeed during the study.",
+        "page": 19,
+        "source_text": "Is pregnant or breastfeeding or plans to become pregnant or to breastfeed during",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "26",
+        "text": "Medical disorder, condition, or history thereof that in the opinion of the investigator would impair the participant's ability to participate in or complete the study.",
+        "page": 19,
+        "source_text": "Medical disorder, condition, or history thereof that in the opinion of the",
+        "verified": true
+      },
+      {
+        "category": "exclusion",
+        "number": "27",
+        "text": "Is or has an immediate family member (e.g., spouse, parent/legal guardian, sibling, or child) who is investigational site or Sponsor staff directly involved with this study.",
+        "page": 19,
+        "source_text": "Is or has an immediate family member (e.g., spouse, parent/legal guardian,",
+        "verified": true
+      }
+    ],
+    "interventions": [
+      {
+        "name": "Vericiguat",
+        "role": "investigational",
+        "type": "drug",
+        "dose": "5 mg",
+        "route": "Oral",
+        "frequency": "1 x 5 mg daily for 14 (+4) days",
+        "page": 20,
+        "source_text": "1 x 5 mg daily for 14 (+4) days",
+        "verified": true
+      }
+    ],
+    "arms": [
+      {
+        "name": "Vericiguat 5 mg",
+        "type": "investigational",
+        "description": "Single arm: vericiguat 5 mg once daily (on top of standard of care) for 2 weeks",
+        "interventions": [
+          "Vericiguat"
+        ],
+        "page": 13,
+        "source_text": "Treatment: At Visit 1, participants will receive vericiguat 5 mg (on top of standard of care) with directions to take once daily for 2 weeks.",
+        "verified": true
+      }
+    ],
+    "epochs": [
+      {
+        "name": "Screening",
+        "type": "screening",
+        "description": "2-week screening period; mandatory 2-week wait before Visit 1",
+        "page": 13,
+        "source_text": "The total study duration is approximately 4 weeks, including a 2-week screening period and a 2-week treatment period.",
+        "verified": true
+      },
+      {
+        "name": "Treatment",
+        "type": "open label treatment",
+        "description": "2-week treatment with vericiguat 5 mg once daily from Visit 1 to Visit 2",
+        "page": 13,
+        "source_text": "The total study duration is approximately 4 weeks, including a 2-week screening period and a 2-week treatment period.",
+        "verified": true
+      }
+    ],
+    "design": {
+      "model": "single group",
+      "blinding": "open label",
+      "randomized": false,
+      "planned_enrollment": 100,
+      "healthy_volunteers": false,
+      "page": 13,
+      "source_text": "Screening: Approximately 120 participants will be screened to achieve at least 100 participants who are assigned to study intervention and complete the treatment period of up to 2 weeks.",
+      "verified": true
+    },
+    "pages_read": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ]
+  },
+  "reviewed": [],
+  "model": "claude-opus-5-5"
+}

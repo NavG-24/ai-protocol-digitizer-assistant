@@ -15,7 +15,8 @@ import parse
 FIELDS = [
     ("full_title", "Full title", "StudyVersion.titles (Official)", "the full official protocol title"),
     ("short_title", "Short title / acronym", "StudyVersion.titles (Brief / Acronym)",
-     "the short or brief title; put the study acronym (for example ARANOTE) in 'acronym'"),
+     "the short or brief title, only if the protocol labels one as such (a running page header "
+     "is not a short title); put the study acronym (for example ARANOTE) in 'acronym'"),
     ("sponsor_protocol_number", "Sponsor protocol number", "StudyIdentifier",
      "the sponsor's protocol number or code, not the NCT or EudraCT number"),
     ("nct_number", "NCT number", "StudyIdentifier", "the ClinicalTrials.gov number, NCT + 8 digits"),
@@ -91,9 +92,9 @@ def rule_fields(texts):
         number = m.group(1)
         parts.append(f"{'EU CT' if number.count('-') == 3 else 'EudraCT'}: {number}")
         first_page, sources = page, sources + [m.group(0)]
-    m, page = _find(texts, r"\bIND(?:\s*(?:No\.?|Number|#))?\s*[:#]?\s*(\d{5,6})\b")
+    m, page = _find(texts, r"\bIND(?:\s*(?:No\.?|Number|#))?\s*[:#]?\s*(\d{5,6}|\d{2,3},\d{3})\b")
     if m:
-        parts.append(f"IND: {m.group(1)}")
+        parts.append(f"IND: {m.group(1).replace(',', '')}")
         first_page, sources = first_page or page, sources + [m.group(0)]
     if parts:
         out["other_ids"] = {"value": "; ".join(parts), "page": first_page,
@@ -115,7 +116,7 @@ def llm_fields(texts, pages):
         f"protocol does not state a field, use value \"{NOT_STATED}\", page 0, empty "
         "source_text and confidence high. Use only the text below; do not guess.\n\n" + doc)
     text, spent = llm.call_json("strong", [{"type": "text", "text": prompt}], SCHEMA, max_tokens=6000)
-    return json.loads(text), spent
+    return llm.parse_json(text), spent
 
 
 # ---------- checking against the page ----------

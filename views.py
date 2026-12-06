@@ -47,6 +47,14 @@ def visits_for(assessment, cols):
     found = []
     for label in assessment["visits"]:
         options = by_label.get(label, [])
+        row_page = assessment.get("page") or 0
+        if len(options) > 1 and row_page:
+            # several tables reuse the label: take the table that starts last at or before
+            # this row's page (its columns are cited on the table's first page)
+            starts = [c.get("page") or 0 for c in options]
+            before = [p for p in starts if p and p <= row_page]
+            if before and len(set(starts)) > 1:
+                options = [c for c, p in zip(options, starts) if p == max(before)]
         if len(options) > 1:
             scores = [len(category & _words(c["period"])) for c in options]
             best = max(scores)
@@ -143,16 +151,35 @@ def _day_numbers(text):
     Day 1 is the first dose; Week N is taken as Day 1 + 7N days. Returns [] when the
     timing is not a fixed day (for example 'Early termination')."""
     text = text or ""
-    days = [int(d) for d in re.findall(r"\bday\s*(-?\d+)", text, re.I)]
+    days = [int(d.replace(" ", "")) for d in re.findall(r"\b(?:day|d)\s*(-\s*\d+|\d+)\b", text, re.I)]
     days += [1 + 7 * int(w) for w in re.findall(r"\bweek\s*(\d+)", text, re.I)]
     days += [1 + 30 * int(m) for m in re.findall(r"\bmonth\s*(\d+)", text, re.I)]
     return days
 
 
+def window_range(text):
+    """Days allowed before and after the target day, as (before, after).
+    '+3 days' -> (0, 3); '-2 days' -> (2, 0); '±7 days' or '+/- 7 days' -> (7, 7);
+    '-2/+4 days' -> (2, 4); a window in weeks or months is converted to days.
+    (0, 0) when no window is stated. PDF text often turns '±' into an unknown character,
+    which is read as '±'."""
+    t = (text or "").replace("�", "±").replace("+/-", "±").replace("+/−", "±").replace("−", "-")
+    unit = r"(days?|d(?![a-z])|weeks?|wks?|months?)"
+    scale = lambda u: 7 if u.lower().startswith("w") else 30 if u.lower().startswith("m") else 1
+    m = re.search(r"-\s*(\d+)\s*(?:days?|d)?\s*/\s*\+\s*(\d+)\s*" + unit, t, re.I)
+    if m:
+        k = scale(m.group(3))
+        return int(m.group(1)) * k, int(m.group(2)) * k
+    m = re.search(r"([±+\-])?\s*(\d+)\s*" + unit, t, re.I)
+    if not m:
+        return 0, 0
+    n = int(m.group(2)) * scale(m.group(3))
+    return {"+": (0, n), "-": (n, 0)}.get(m.group(1), (n, n))
+
+
 def _window_days(text):
-    """'±3 days' or '+/- 2 days' -> 3 or 2; 0 when no window is stated."""
-    m = re.search(r"(\d+)\s*d", text or "", re.I)
-    return int(m.group(1)) if m else 0
+    """The larger side of the window, in days (kept for older callers)."""
+    return max(window_range(text))
 
 
 def calendar(soa, first_dose):
@@ -161,7 +188,7 @@ def calendar(soa, first_dose):
     rows = []
     for c in visit_columns(soa):
         days = _day_numbers(c["timing"]) or _day_numbers(c["visit"])
-        window = _window_days(c["window"])
+        before, after = window_range(c["window"])
         if not days:
             rows.append({"Visit": c["name"], "Period": c["period"], "Timing": c["timing"],
                          "Earliest": None, "Target": None, "Latest": None,
@@ -171,10 +198,12 @@ def calendar(soa, first_dose):
             return first_dose + dt.timedelta(days=d - 1 if d > 0 else d)
         lo, hi = min(days), max(days)
         rows.append({"Visit": c["name"], "Period": c["period"], "Timing": c["timing"],
-                     "Earliest": date(lo) - dt.timedelta(days=window),
+                     "Earliest": date(lo) - dt.timedelta(days=before),
                      "Target": date(lo) if lo == hi else None,
-                     "Latest": date(hi) + dt.timedelta(days=window),
-                     "Note": "Range" if lo != hi else (f"±{window} days" if window else "")})
+                     "Latest": date(hi) + dt.timedelta(days=after),
+                     "Note": "Range" if lo != hi else (
+                         "" if not (before or after) else f"±{after} days" if before == after
+                         else f"-{before} / +{after} days")})
     return pd.DataFrame(rows)
 
 

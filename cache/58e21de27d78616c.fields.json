@@ -10,11 +10,11 @@
       "verified": true
     },
     "short_title": {
-      "value": "Schizophrenia Relapse Prevention Study",
-      "page": 2,
-      "source_text": "Schizophrenia Relapse Prevention Study",
-      "confidence": "medium",
-      "acronym": "not stated",
+      "value": "not stated",
+      "page": 0,
+      "source_text": "",
+      "confidence": "high",
+      "acronym": "",
       "method": "llm",
       "verified": true
     },
@@ -75,9 +75,9 @@
       "verified": true
     },
     "indication": {
-      "value": "Schizophrenia (relapse prevention)",
+      "value": "Schizophrenia (prevention of relapse)",
       "page": 13,
-      "source_text": "A Randomized, Double-blind, Placebo-controlled, Parallel-group Study of Lumateperone for the Prevention of Relapse in Patients with Schizophrenia",
+      "source_text": "To evaluate the efficacy and safety of lumateperone relative to placebo in the prevention of relapse of symptoms in patients with schizophrenia.",
       "confidence": "high",
       "method": "llm",
       "verified": true
@@ -91,7 +91,7 @@
       "verified": true
     },
     "primary_objective": {
-      "value": "To evaluate the efficacy and safety of lumateperone relative to placebo in the prevention of relapse of symptoms in patients with schizophrenia.",
+      "value": "The primary objective of this study is to evaluate the efficacy and safety of lumateperone relative to placebo in the prevention of relapse of symptoms in patients with schizophrenia.",
       "page": 25,
       "source_text": "The primary objective of this study is to evaluate the efficacy and safety of lumateperone relative to placebo in the prevention of relapse of symptoms in patients with schizophrenia.",
       "confidence": "high",
@@ -99,5 +99,6 @@
       "verified": true
     }
   },
-  "reviewed": []
+  "reviewed": [],
+  "model": "claude-opus-5-5"
 }

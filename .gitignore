@@ -16,3 +16,6 @@ Thumbs.db
 .idea/
 
 # Keep cache/ and protocols/: the saved extractions make the hosted demo cheap.
+
+# Audit logs are written while the app runs; keep test and demo logs out of git.
+cache/*.audit.jsonl

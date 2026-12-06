@@ -5,59 +5,88 @@
     19,
     20,
     21,
-    22
+    22,
+    23
   ],
   "soa": {
     "study": "BAY 1841788 / 21140",
     "visits": [
       {
-        "visit": "Screening (within 28 days before randomization)",
-        "period": "Screening Period",
+        "visit": "Screening (Within 28 days before randomization)",
+        "period": "Double-blind phase: Screening Period",
         "timing": "Within 28 days before randomization",
         "window": "",
         "page": 19
       },
       {
-        "visit": "Screening (within 7 days before randomization)",
-        "period": "Screening Period",
+        "visit": "Screening (Within 7 days before randomization)",
+        "period": "Double-blind phase: Screening Period",
         "timing": "Within 7 days before randomization",
         "window": "",
         "page": 19
       },
       {
         "visit": "Visit 1",
-        "period": "Treatment Period",
+        "period": "Double-blind phase: Treatment Period",
         "timing": "Day 1",
         "window": "+3 days",
         "page": 19
       },
       {
         "visit": "Visit 2 and subsequent visits",
-        "period": "Treatment Period",
-        "timing": "Week 12, Every 12 weeks",
-        "window": "±7 days; date of visit is to be calculated based on the previous visit date",
+        "period": "Double-blind phase: Treatment Period",
+        "timing": "Week 12, every 12 weeks (date calculated based on the previous visit date)",
+        "window": "±7 days",
         "page": 19
       },
       {
         "visit": "EOT Visit",
-        "period": "Follow-up Period - Active Follow-up Period",
-        "timing": "30 days after last dose of study drug",
-        "window": "+7 days; EOT visit will be completed before starting a new anti-cancer therapy if it starts sooner than 30 days (+7 days) after the last dose of study drug",
+        "period": "Double-blind phase: Follow-up Period (Active Follow-up Period)",
+        "timing": "30 days after last dose of study drug (completed before starting a new anti-cancer therapy if it starts sooner)",
+        "window": "+7 days",
         "page": 19
       },
       {
         "visit": "Active Follow-up Visits",
-        "period": "Follow-up Period - Active Follow-up Period",
+        "period": "Double-blind phase: Follow-up Period (Active Follow-up Period)",
         "timing": "Approximately every 12 weeks from discontinuation of treatment for approximately 1 year",
         "window": "12 ±1 months",
         "page": 19
       },
       {
         "visit": "Long-term Follow-up Period",
-        "period": "Follow-up Period - Long-term Follow-up Period",
+        "period": "Double-blind phase: Follow-up Period (Long-term Follow-up Period)",
         "timing": "Approximately every 12 weeks after Active Follow-up, until death, lost to follow-up, consent withdrawal, or end-of-study",
         "window": "",
         "page": 19
+      },
+      {
+        "visit": "Visit 2 and subsequent visits",
+        "period": "Open-label phase",
+        "timing": "Week 12, every 12 weeks",
+        "window": "±7 days",
+        "page": 23
+      },
+      {
+        "visit": "EOT Visit",
+        "period": "Open-label phase: Follow-up Period (Active Follow-up Period)",
+        "timing": "30 days after last dose of study drug",
+        "window": "+7 days",
+        "page": 23
+      },
+      {
+        "visit": "Active Follow-up Visits",
+        "period": "Open-label phase: Follow-up Period (Active Follow-up Period)",
+        "timing": "Approximately every 12 weeks from discontinuation of treatment for approximately 1 year",
+        "window": "12 ±1 months",
+        "page": 23
+      },
+      {
+        "visit": "Long-term Follow-up Period",
+        "period": "Open-label phase: Follow-up Period (Long-term Follow-up Period)",
+        "timing": "Approximately every 12 weeks after Active Follow-up, until death, lost to follow-up, consent withdrawal, or end-of-study",
+        "window": "",
+        "page": 23
       }
     ],
     "assessments": [
@@ -65,7 +94,7 @@
         "assessment": "Signed and dated informed consent",
         "category": "Administrative",
         "visits": [
-          "Screening (within 28 days before randomization)"
+          "Screening (Within 28 days before randomization)"
         ],
         "notes": "",
         "page": 19
@@ -74,7 +103,7 @@
         "assessment": "Informed consent for WGS (optional) (not applicable for China)",
         "category": "Administrative",
         "visits": [
-          "Screening (within 28 days before randomization)"
+          "Screening (Within 28 days before randomization)"
         ],
         "notes": "Optional; not applicable for China",
         "page": 19
@@ -83,7 +112,7 @@
         "assessment": "Demography",
         "category": "Baseline",
         "visits": [
-          "Screening (within 28 days before randomization)"
+          "Screening (Within 28 days before randomization)"
         ],
         "notes": "",
         "page": 19
@@ -92,7 +121,7 @@
         "assessment": "Medical history",
         "category": "Baseline",
         "visits": [
-          "Screening (within 28 days before randomization)"
+          "Screening (Within 28 days before randomization)"
         ],
         "notes": "",
         "page": 19
@@ -101,17 +130,17 @@
         "assessment": "Prostate cancer history",
         "category": "Baseline",
         "visits": [
-          "Screening (within 28 days before randomization)"
+          "Screening (Within 28 days before randomization)"
         ],
-        "notes": "Including prior treatments and procedures.",
+        "notes": "Including prior treatments and procedures",
         "page": 19
       },
       {
         "assessment": "Eligibility criteria",
         "category": "Administrative",
         "visits": [
-          "Screening (within 28 days before randomization)",
-          "Screening (within 7 days before randomization)"
+          "Screening (Within 28 days before randomization)",
+          "Screening (Within 7 days before randomization)"
         ],
         "notes": "",
         "page": 19
@@ -120,39 +149,39 @@
         "assessment": "Symptom/QoL by FACT-P questionnaire",
         "category": "Patient-reported outcomes",
         "visits": [
-          "Screening (within 7 days before randomization)",
+          "Screening (Within 7 days before randomization)",
           "Visit 1",
           "Visit 2 and subsequent visits",
           "EOT Visit",
           "Active Follow-up Visits"
         ],
-        "notes": "Questionnaires administered at start of visit prior to any study-related procedure or other clinical activities. In screening 7 days prior to randomization: daily record completion (7 copies), 7th day may correspond to V1D1. Visit 1: (X) optional, if not collected at the Screening visit.",
+        "notes": "Administered at start of visit prior to any study-related procedure. In screening 7 days prior to randomization: daily record completion (7 copies), 7th day may correspond to V1D1. Visit 1 optional, only if not collected at Screening visit.",
         "page": 19
       },
       {
         "assessment": "Pain questionnaire BPI-SF",
         "category": "Patient-reported outcomes",
         "visits": [
-          "Screening (within 7 days before randomization)",
+          "Screening (Within 7 days before randomization)",
           "Visit 1",
           "Visit 2 and subsequent visits",
           "EOT Visit",
           "Active Follow-up Visits"
         ],
-        "notes": "Questionnaires administered at start of visit prior to any study-related procedure or other clinical activities. In screening 7 days prior to randomization: daily record completion (7 copies), 7th day may correspond to V1D1. Analgesic consumption and pain assessment questionnaires must be collected on the same day.",
+        "notes": "Administered at start of visit prior to any study-related procedure; screening daily record completion (7 copies), 7th day may correspond to V1D1. Analgesic consumption and pain assessment questionnaires must be collected on the same day.",
         "page": 19
       },
       {
         "assessment": "Analgesic 24 hour consumption log - eCRF (physician recording analgesic pain meds consumed over last 24 hours)",
         "category": "Patient-reported outcomes",
         "visits": [
-          "Screening (within 7 days before randomization)",
+          "Screening (Within 7 days before randomization)",
           "Visit 1",
           "Visit 2 and subsequent visits",
           "EOT Visit",
           "Active Follow-up Visits"
         ],
-        "notes": "Administered at start of visit prior to any study-related procedure. In screening 7 days prior to randomization: daily record completion (7 copies), 7th day may correspond to V1D1. Visit 1: if not collected at the Screening visit. Must be collected on the same day as pain questionnaire.",
+        "notes": "Administered at start of visit prior to any study-related procedure; screening daily record (7 copies). Visit 1 only if not collected at Screening visit. Must be collected on same day as pain questionnaire.",
         "page": 19
       },
       {
@@ -168,31 +197,31 @@
         "assessment": "Physical examination",
         "category": "Safety",
         "visits": [
-          "Screening (within 28 days before randomization)",
+          "Screening (Within 28 days before randomization)",
           "Visit 1",
           "Visit 2 and subsequent visits",
           "EOT Visit"
         ],
-        "notes": "Including assessments of cardiovascular, respiratory, gastrointestinal, neurological, and skin systems; height (at screening only) and weight. Visit 1: if not previously done within 7 days prior study treatment start.",
+        "notes": "Includes cardiovascular, respiratory, gastrointestinal, neurological and skin systems; height (screening only) and weight. Visit 1: if not previously done within 7 days prior study treatment start.",
         "page": 19
       },
       {
         "assessment": "12-lead ECG",
         "category": "Safety",
         "visits": [
-          "Screening (within 7 days before randomization)",
+          "Screening (Within 7 days before randomization)",
           "Visit 1",
           "Visit 2 and subsequent visits",
           "EOT Visit"
         ],
-        "notes": "Visit 1: (X) optional; only if missed at Visit 1.",
+        "notes": "Visit 1 optional (X)",
         "page": 19
       },
       {
         "assessment": "Vital signs (BT, HR, BP)",
         "category": "Safety",
         "visits": [
-          "Screening (within 7 days before randomization)",
+          "Screening (Within 7 days before randomization)",
           "Visit 1",
           "Visit 2 and subsequent visits",
           "EOT Visit"
@@ -204,48 +233,48 @@
         "assessment": "Laboratory safety assessments (hematology, general chemistry and urinalysis)",
         "category": "Laboratory",
         "visits": [
-          "Screening (within 7 days before randomization)",
+          "Screening (Within 7 days before randomization)",
           "Visit 2 and subsequent visits",
           "EOT Visit"
         ],
-        "notes": "Other laboratory assessments (non-PSA/testosterone) are to be performed by local laboratories.",
+        "notes": "Performed by local laboratories.",
         "page": 19
       },
       {
         "assessment": "Serum PSA",
         "category": "Laboratory",
         "visits": [
-          "Screening (within 28 days before randomization)",
+          "Screening (Within 28 days before randomization)",
           "Visit 2 and subsequent visits",
           "EOT Visit",
           "Active Follow-up Visits",
           "Long-term Follow-up Period"
         ],
-        "notes": "Assessed by central laboratory during treatment period. For participants who discontinue treatment before radiological progression, continue central assessment in Active and Long-term Follow-up until radiological progression by central review or change of anti-cancer therapy. (X) optional in follow-up.",
+        "notes": "Central laboratory during treatment. Follow-up optional (X); for participants discontinuing treatment before radiological progression, continue in Active and Long-term Follow-up until centrally assessed radiological progression or change of anti-cancer therapy.",
         "page": 20
       },
       {
         "assessment": "Testosterone",
         "category": "Laboratory",
         "visits": [
-          "Screening (within 28 days before randomization)",
+          "Screening (Within 28 days before randomization)",
           "Visit 2 and subsequent visits",
           "EOT Visit",
           "Active Follow-up Visits",
           "Long-term Follow-up Period"
         ],
-        "notes": "Assessed by central laboratory during treatment period. For participants who discontinue treatment before radiological progression, continue central assessment in Active and Long-term Follow-up until radiological progression by central review or change of anti-cancer therapy. (X) optional in follow-up.",
+        "notes": "Central laboratory during treatment. Follow-up optional (X); for participants discontinuing treatment before radiological progression, continue in Active and Long-term Follow-up until centrally assessed radiological progression or change of anti-cancer therapy.",
         "page": 20
       },
       {
         "assessment": "Biomarker plasma",
         "category": "Biomarker",
         "visits": [
-          "Screening (within 7 days before randomization)",
+          "Screening (Within 7 days before randomization)",
           "Visit 2 and subsequent visits",
           "EOT Visit"
         ],
-        "notes": "Visit 2 and subsequent visits: to be performed at Visit 2 only.",
+        "notes": "Visit 2 and subsequent: to be performed at Visit 2 only.",
         "page": 20
       },
       {
@@ -255,24 +284,24 @@
           "Visit 1",
           "Visit 2 and subsequent visits"
         ],
-        "notes": "Visit 1: collected pre-dose. Visit 2: (X) optional, only if missed at Visit 1. Not applicable for China.",
+        "notes": "Collected pre-dose on Visit 1. Visit 2 optional, only if missed at Visit 1. Not applicable for China.",
         "page": 20
       },
       {
         "assessment": "Biomarker tumor tissue (e.g. biopsy) (not applicable for China)",
         "category": "Biomarker",
         "visits": [
-          "Screening (within 28 days before randomization)",
+          "Screening (Within 28 days before randomization)",
           "EOT Visit"
         ],
-        "notes": "Screening: provision of archival tumor tissue optional if available; no fresh biopsies required. EOT: tissue sample from tumor biopsy at progression highly encouraged per investigator's decision, if technically feasible (optional). Not applicable for China.",
+        "notes": "Screening: archival tumor tissue optional if available; no fresh biopsies required. EOT: tumor biopsy at progression highly encouraged if feasible (optional). Not applicable for China.",
         "page": 20
       },
       {
         "assessment": "ECOG PS",
-        "category": "Clinical assessment",
+        "category": "Efficacy/Clinical",
         "visits": [
-          "Screening (within 28 days before randomization)",
+          "Screening (Within 28 days before randomization)",
           "Visit 1",
           "Visit 2 and subsequent visits",
           "EOT Visit"
@@ -282,44 +311,44 @@
       },
       {
         "assessment": "CT/MRI",
-        "category": "Efficacy/Imaging",
+        "category": "Imaging",
         "visits": [
-          "Screening (within 28 days before randomization)",
+          "Screening (Within 28 days before randomization)",
           "Visit 2 and subsequent visits",
           "EOT Visit",
           "Active Follow-up Visits",
           "Long-term Follow-up Period"
         ],
-        "notes": "Screening: scans within 42 days prior to start of study treatment acceptable if standard acquisition followed; baseline reviewed locally to confirm metastases before central review. Imaging can also be performed at any time for PSA progression, symptomatic progression, change of anti-cancer therapy or investigator judgment; unscheduled imaging sent for central review. Continue until radiological progression by central review or change of anti-cancer therapy. Not conducted via eTools.",
+        "notes": "Screening scans within 42 days prior to treatment start acceptable; reviewed locally before central review. Unscheduled imaging allowed for PSA/symptomatic progression or therapy change; continue until centrally assessed radiological progression or change of anti-cancer therapy. Not conductible by eTools.",
         "page": 20
       },
       {
         "assessment": "Bone scan",
-        "category": "Efficacy/Imaging",
+        "category": "Imaging",
         "visits": [
-          "Screening (within 28 days before randomization)",
+          "Screening (Within 28 days before randomization)",
           "Visit 2 and subsequent visits",
           "EOT Visit",
           "Active Follow-up Visits",
           "Long-term Follow-up Period"
         ],
-        "notes": "99mTc-phosphonate bone scan. Screening: scans within 42 days prior to start of study treatment acceptable; superscan excludes participant. Imaging can also be performed at any time for PSA progression, symptomatic progression, change of anti-cancer therapy or investigator judgment. Continue until radiological progression by central review or change of anti-cancer therapy. Not conducted via eTools.",
+        "notes": "99mTc-phosphonate bone scan; screening scans within 42 days prior to treatment start acceptable. Unscheduled imaging allowed; continue until centrally assessed radiological progression or change of anti-cancer therapy.",
         "page": 20
       },
       {
         "assessment": "First SSE",
-        "category": "Efficacy",
+        "category": "Efficacy/Clinical",
         "visits": [
           "Visit 2 and subsequent visits",
           "EOT Visit",
           "Active Follow-up Visits"
         ],
-        "notes": "SSE defined as EBRT to relieve skeletal symptoms, or new symptomatic pathologic bone fracture, or spinal cord compression or tumor-related orthopedic surgical intervention.",
+        "notes": "SSE defined as EBRT to relieve skeletal symptoms, new symptomatic pathologic bone fracture, spinal cord compression or tumor-related orthopedic surgical intervention.",
         "page": 20
       },
       {
         "assessment": "Prostate cancer related invasive procedure",
-        "category": "Efficacy",
+        "category": "Efficacy/Clinical",
         "visits": [
           "Visit 1",
           "Visit 2 and subsequent visits",
@@ -327,7 +356,7 @@
           "Active Follow-up Visits",
           "Long-term Follow-up Period"
         ],
-        "notes": "Any procedure needed for alleviation of symptoms, signs or findings caused by progression of prostate cancer; collected at every visit/contact until change of anti-cancer therapy.",
+        "notes": "Collected at every visit/contact until change of anti-cancer therapy.",
         "page": 20
       },
       {
@@ -337,37 +366,37 @@
           "Active Follow-up Visits",
           "Long-term Follow-up Period"
         ],
-        "notes": "Must include start and stop dates of each treatment and reason for treatment changes.",
+        "notes": "Include start and stop dates of each treatment and reason for treatment changes.",
         "page": 20
       },
       {
         "assessment": "AEs/SAEs",
         "category": "Safety",
         "visits": [
-          "Screening (within 28 days before randomization)",
-          "Screening (within 7 days before randomization)",
+          "Screening (Within 28 days before randomization)",
+          "Screening (Within 7 days before randomization)",
           "Visit 1",
           "Visit 2 and subsequent visits",
           "EOT Visit",
           "Active Follow-up Visits",
           "Long-term Follow-up Period"
         ],
-        "notes": "Follow-up: only SAEs considered related to study drug or study participation, with concomitant medications used to treat the event.",
+        "notes": "Follow-up: only SAEs considered related to study drug or study participation.",
         "page": 20
       },
       {
         "assessment": "Concomitant treatments",
         "category": "Safety",
         "visits": [
-          "Screening (within 28 days before randomization)",
-          "Screening (within 7 days before randomization)",
+          "Screening (Within 28 days before randomization)",
+          "Screening (Within 7 days before randomization)",
           "Visit 1",
           "Visit 2 and subsequent visits",
           "EOT Visit",
           "Active Follow-up Visits",
           "Long-term Follow-up Period"
         ],
-        "notes": "Including bone health agents according to local guidelines. Follow-up: only concomitant medications used to treat related SAEs and related AEs unresolved at EOT.",
+        "notes": "Including bone health agents. Follow-up: only medications used to treat related SAEs and related AEs unresolved at EOT.",
         "page": 20
       },
       {
@@ -382,14 +411,107 @@
       },
       {
         "assessment": "Survival status",
-        "category": "Efficacy",
+        "category": "Follow-up",
         "visits": [
           "Active Follow-up Visits",
           "Long-term Follow-up Period"
         ],
-        "notes": "Survival data also collected through an additional survival sweep; participants alive shortly after primary analysis cut-off and prior to subsequent OS analyses will be contacted.",
+        "notes": "Survival data also collected through an additional survival sweep.",
         "page": 20
+      },
+      {
+        "assessment": "Signed and dated informed consent",
+        "category": "Administrative",
+        "visits": [
+          "Visit 2 and subsequent visits"
+        ],
+        "notes": "Open-label phase: at unblinding, if eligible, open-label ICF must be signed before any study-related intervention.",
+        "page": 23
+      },
+      {
+        "assessment": "12-lead ECG",
+        "category": "Safety",
+        "visits": [
+          "Visit 2 and subsequent visits",
+          "EOT Visit"
+        ],
+        "notes": "Open-label phase",
+        "page": 23
+      },
+      {
+        "assessment": "Vital signs (BT, HR, BP)",
+        "category": "Safety",
+        "visits": [
+          "Visit 2 and subsequent visits",
+          "EOT Visit"
+        ],
+        "notes": "Open-label phase",
+        "page": 23
+      },
+      {
+        "assessment": "Laboratory safety assessments (hematology, general chemistry and urinalysis)",
+        "category": "Laboratory",
+        "visits": [
+          "Visit 2 and subsequent visits",
+          "EOT Visit"
+        ],
+        "notes": "Open-label phase",
+        "page": 23
+      },
+      {
+        "assessment": "ECOG PS",
+        "category": "Efficacy/Clinical",
+        "visits": [
+          "Visit 2 and subsequent visits",
+          "EOT Visit"
+        ],
+        "notes": "Open-label phase",
+        "page": 23
+      },
+      {
+        "assessment": "AEs/SAEs",
+        "category": "Safety",
+        "visits": [
+          "Visit 2 and subsequent visits",
+          "EOT Visit",
+          "Active Follow-up Visits",
+          "Long-term Follow-up Period"
+        ],
+        "notes": "Open-label phase. Follow-up: only SAEs considered related to study drug or study participation.",
+        "page": 23
+      },
+      {
+        "assessment": "Concomitant treatments",
+        "category": "Safety",
+        "visits": [
+          "Visit 2 and subsequent visits",
+          "EOT Visit",
+          "Active Follow-up Visits",
+          "Long-term Follow-up Period"
+        ],
+        "notes": "Open-label phase. Including bone health agents. Follow-up: only medications used to treat related SAEs and related AEs unresolved at EOT.",
+        "page": 23
+      },
+      {
+        "assessment": "Study drug dispensing",
+        "category": "Study treatment",
+        "visits": [
+          "Visit 2 and subsequent visits"
+        ],
+        "notes": "Open-label phase",
+        "page": 23
+      },
+      {
+        "assessment": "Survival status",
+        "category": "Follow-up",
+        "visits": [
+          "Active Follow-up Visits",
+          "Long-term Follow-up Period"
+        ],
+        "notes": "Open-label phase",
+        "page": 23
       }
     ]
-  }
+  },
+  "model": "claude-opus-5-5"
 }
