@@ -15,7 +15,8 @@ import parse
 FIELDS = [
     ("full_title", "Full title", "StudyVersion.titles (Official)", "the full official protocol title"),
     ("short_title", "Short title / acronym", "StudyVersion.titles (Brief / Acronym)",
-     "the short or brief title; put the study acronym (for example ARANOTE) in 'acronym'"),
+     "the short or brief title, only if the protocol labels one as such (a running page header "
+     "is not a short title); put the study acronym (for example ARANOTE) in 'acronym'"),
     ("sponsor_protocol_number", "Sponsor protocol number", "StudyIdentifier",
      "the sponsor's protocol number or code, not the NCT or EudraCT number"),
     ("nct_number", "NCT number", "StudyIdentifier", "the ClinicalTrials.gov number, NCT + 8 digits"),

@@ -327,9 +327,9 @@ def _apply_soa(soa, des, ids, code, notes):
                  "value": f"P{abs(off)}D", "valueLabel": c["timing"] or c["visit"],
                  "relativeToFrom": code(*START_TO_START), "relativeFromScheduledInstanceId": inst[i]["id"],
                  "relativeToScheduledInstanceId": a_id, "instanceType": "Timing"}
-            w = V._window_days(c.get("window"))
-            if w:
-                t.update(windowLower=f"P{w}D", windowUpper=f"P{w}D", windowLabel=c["window"])
+            before, after = V.window_range(c.get("window"))
+            if before or after:  # one-sided windows such as "+3 days" stay one-sided
+                t.update(windowLower=f"P{before}D", windowUpper=f"P{after}D", windowLabel=c["window"])
             timings.append(t)
             enc[i]["scheduledAtId"] = t["id"]
     des["encounters"], des["activities"] = enc, acts
