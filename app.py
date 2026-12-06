@@ -11,6 +11,7 @@ burden views, scoring against an answer key) are behind "Show advanced tools".""
 import datetime as dt
 import hashlib
 import hmac
+import importlib
 import io
 import json
 import os
@@ -33,6 +34,15 @@ import rules
 import soa
 import usdm
 import views
+
+# A redeploy pulls new files into the running app, but Python keeps the old version of
+# any module it already imported, so app.py could call a function that is not there
+# yet. Reload a local module once per process and again whenever its file changes.
+for _mod in [llm, parse, audit, F, usdm, D, soa, rules, views, ctgov, answer_key]:
+    _stamp = os.path.getmtime(_mod.__file__)
+    if getattr(_mod, "_loaded_stamp", None) != _stamp:
+        importlib.reload(_mod)
+    _mod._loaded_stamp = _stamp
 
 NO_KEY = "Enter the demo password or your own Anthropic API key in the sidebar first."
 HERE = Path(__file__).parent
