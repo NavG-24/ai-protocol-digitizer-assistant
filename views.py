@@ -143,7 +143,7 @@ def _day_numbers(text):
     Day 1 is the first dose; Week N is taken as Day 1 + 7N days. Returns [] when the
     timing is not a fixed day (for example 'Early termination')."""
     text = text or ""
-    days = [int(d) for d in re.findall(r"\bday\s*(-?\d+)", text, re.I)]
+    days = [int(d.replace(" ", "")) for d in re.findall(r"\b(?:day|d)\s*(-\s*\d+|\d+)\b", text, re.I)]
     days += [1 + 7 * int(w) for w in re.findall(r"\bweek\s*(\d+)", text, re.I)]
     days += [1 + 30 * int(m) for m in re.findall(r"\bmonth\s*(\d+)", text, re.I)]
     return days

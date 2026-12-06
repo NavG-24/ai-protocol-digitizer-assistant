@@ -1,0 +1,104 @@
+{
+  "name": "NCT06195930",
+  "fields": {
+    "full_title": {
+      "value": "A Phase 2b open-label clinical study to evaluate the tolerability and safety of an initiation dose of 5 mg of Vericiguat in participants with chronic heart failure with reduced ejection fraction",
+      "page": 1,
+      "source_text": "Protocol Title: A Phase 2b open-label clinical study to evaluate the tolerability and safety of an initiation dose of 5 mg of Vericiguat in participants with chronic heart failure with reduced ejection fraction",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "short_title": {
+      "value": "Vericiguat 5 mg initiation study",
+      "page": 1,
+      "source_text": "Short Title: Vericiguat 5 mg initiation study",
+      "confidence": "high",
+      "acronym": "VELOCITY HF",
+      "method": "llm",
+      "verified": true
+    },
+    "sponsor_protocol_number": {
+      "value": "21683",
+      "page": 1,
+      "source_text": "Protocol Number: 21683",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "nct_number": {
+      "value": "not stated",
+      "page": 0,
+      "source_text": "",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "other_ids": {
+      "value": "EU CT: 2023-507682-25-00",
+      "page": 1,
+      "source_text": "EU CT:  \n \n \n2023-507682-25-00",
+      "confidence": "high",
+      "method": "rule",
+      "verified": true
+    },
+    "sponsor_name": {
+      "value": "Bayer AG",
+      "page": 1,
+      "source_text": "Sponsor Name: Bayer AG",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "protocol_version": {
+      "value": "Version 1.0",
+      "page": 1,
+      "source_text": "Protocol Version: 1.0",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "protocol_date": {
+      "value": "29 NOV 2023",
+      "page": 1,
+      "source_text": "Protocol Date: 29 NOV 2023",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "study_phase": {
+      "value": "Phase 2b",
+      "page": 1,
+      "source_text": "Protocol Title: A Phase 2b open-label clinical study to evaluate the tolerability and safety of an initiation dose of 5 mg of Vericiguat",
+      "confidence": "medium",
+      "method": "llm",
+      "verified": true
+    },
+    "indication": {
+      "value": "Chronic heart failure with reduced ejection fraction",
+      "page": 7,
+      "source_text": "Envisaged indication: Chronic heart failure with reduced ejection fraction",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "investigational_products": {
+      "value": "Vericiguat (BAY 1021189, Verquvo)",
+      "page": 1,
+      "source_text": "Compound Number: BAY 1021189, Vericiguat, Verquvo",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    },
+    "primary_objective": {
+      "value": "To evaluate the tolerability of 5 mg as a starting dose of vericiguat",
+      "page": 13,
+      "source_text": "To evaluate the tolerability of 5 mg as a starting dose of vericiguat",
+      "confidence": "high",
+      "method": "llm",
+      "verified": true
+    }
+  },
+  "reviewed": [],
+  "model": "claude-opus-5-5"
+}

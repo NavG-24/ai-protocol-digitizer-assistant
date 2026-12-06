@@ -41,6 +41,7 @@ PROTOCOLS = HERE / "protocols"  # public protocols shipped with the app (free to
 COST_HINT = {"fields": "a few cents", "design": "about $0.25", "soa": "about $0.35"}
 SAMPLE_NOTES = {"NCT04736199": "prostate cancer (oncology)", "NCT04701983": "COPD (respiratory)",
                 "NCT04959032": "schizophrenia (psychiatry)", "NCT06238817": "atopic dermatitis (dermatology)",
+                "NCT06195930": "heart failure (cardiology)",
                 "NCT06192108": "schedule only", "NCT05882357": "schedule only"}
 
 st.set_page_config(page_title="Protocol Assistant", layout="wide")

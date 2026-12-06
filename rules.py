@@ -84,7 +84,8 @@ def check(doc, missing=()):
             for e in epochs:
                 if (a["id"], e["id"]) not in cells:
                     res.append((ERROR, "Arm x epoch grid", f"No study cell for arm '{a['name']}' in epoch '{e['name']}'."))
-        if arms and len(arms) < 2 and des.get("blindingSchema"):
+        blind = ((des.get("blindingSchema") or {}).get("standardCode") or {}).get("decode", "")
+        if arms and len(arms) < 2 and blind and "open" not in blind.lower():
             res.append((WARN, "Blinding vs arms", "The study is blinded but has fewer than two arms."))
 
         crit = des.get("eligibilityCriteria", [])

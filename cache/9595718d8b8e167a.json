@@ -1,0 +1,188 @@
+{
+  "name": "NCT06195930",
+  "pages": [
+    9
+  ],
+  "soa": {
+    "study": "BAY 1021189 / 21683",
+    "visits": [
+      {
+        "visit": "Screening",
+        "period": "Screening",
+        "timing": "D -14",
+        "window": "-4 days (Screening must be completed 14-18 days before Visit 1)",
+        "page": 9
+      },
+      {
+        "visit": "V1",
+        "period": "Treatment",
+        "timing": "D1",
+        "window": "",
+        "page": 9
+      },
+      {
+        "visit": "V2",
+        "period": "Treatment",
+        "timing": "D14",
+        "window": "+4 days",
+        "page": 9
+      },
+      {
+        "visit": "UNS",
+        "period": "Unscheduled",
+        "timing": "",
+        "window": "",
+        "page": 9
+      }
+    ],
+    "assessments": [
+      {
+        "assessment": "Informed consent",
+        "category": "",
+        "visits": [
+          "Screening"
+        ],
+        "notes": "",
+        "page": 9
+      },
+      {
+        "assessment": "Inclusion and exclusion criteria",
+        "category": "",
+        "visits": [
+          "Screening",
+          "V1"
+        ],
+        "notes": "Recheck clinical status before assignment and/or 1st dose of study intervention.",
+        "page": 9
+      },
+      {
+        "assessment": "Demography",
+        "category": "",
+        "visits": [
+          "Screening"
+        ],
+        "notes": "",
+        "page": 9
+      },
+      {
+        "assessment": "Full physical examination including height and weight",
+        "category": "",
+        "visits": [
+          "Screening"
+        ],
+        "notes": "",
+        "page": 9
+      },
+      {
+        "assessment": "Optional: local lab- clinical chemistry, hematology",
+        "category": "",
+        "visits": [
+          "Screening"
+        ],
+        "notes": "eGFR, albumin, hemoglobin, total bilirubin, ALT and AST values must be available at screening. Values obtained as part of routine management should be used if measured within 30 days prior to Visit 1. If data is unavailable, values should be determined using a local lab.",
+        "page": 9
+      },
+      {
+        "assessment": "Serum OR urine pregnancy test (WOCBP only)",
+        "category": "",
+        "visits": [
+          "V1"
+        ],
+        "notes": "If a urine test cannot be confirmed as negative (e.g., an ambiguous result), a serum pregnancy test is required.",
+        "page": 9
+      },
+      {
+        "assessment": "Medical history",
+        "category": "",
+        "visits": [
+          "Screening"
+        ],
+        "notes": "Includes substance usage and family history of premature CV disease",
+        "page": 9
+      },
+      {
+        "assessment": "Current status of heart failure medical conditions",
+        "category": "",
+        "visits": [
+          "V1",
+          "V2"
+        ],
+        "notes": "Collect any changes to heart failure medical condition (hospitalization, worsening of condition).",
+        "page": 9
+      },
+      {
+        "assessment": "Prior and current medications",
+        "category": "",
+        "visits": [
+          "Screening",
+          "V1",
+          "V2",
+          "UNS"
+        ],
+        "notes": "Assess at any visit including daily dose, time of intake and dosing regimen",
+        "page": 9
+      },
+      {
+        "assessment": "Local 12-lead ECG",
+        "category": "",
+        "visits": [
+          "Screening"
+        ],
+        "notes": "",
+        "page": 9
+      },
+      {
+        "assessment": "Vital signs",
+        "category": "",
+        "visits": [
+          "Screening",
+          "V1",
+          "V2",
+          "UNS"
+        ],
+        "notes": "Vital signs should be measured before study intervention intake. See Section 8.3.2.",
+        "page": 9
+      },
+      {
+        "assessment": "Study Intervention Assignment",
+        "category": "",
+        "visits": [
+          "V1"
+        ],
+        "notes": "",
+        "page": 9
+      },
+      {
+        "assessment": "Intake of Study Intervention",
+        "category": "",
+        "visits": [
+          "V1"
+        ],
+        "notes": "Study intervention should be taken orally with food at the same time each day, preferably in the morning. Date and time of study intervention intake will be recorded at Visit 1. Participants must remain at the site for 2 h after intake of first dose of study intervention. Study intervention is self-administered between Visit 1 and Visit 2. See Section 6 for additional details.",
+        "page": 9
+      },
+      {
+        "assessment": "Study Intervention Accountability",
+        "category": "",
+        "visits": [
+          "V2",
+          "UNS"
+        ],
+        "notes": "",
+        "page": 9
+      },
+      {
+        "assessment": "AE review",
+        "category": "",
+        "visits": [
+          "V1",
+          "V2",
+          "UNS"
+        ],
+        "notes": "See Section 8.4. Includes AESI. At Visit 1, the AE review should be conducted before and 2h after dosing. If AE review is suggestive of symptomatic hypotension, date, time, and severity will be recorded and vital signs should be re-assessed post dose. For Unscheduled Visits for AE review and reporting, assessments indicated in the SoA are mandatory.",
+        "page": 9
+      }
+    ]
+  },
+  "model": "claude-opus-5-5"
+}

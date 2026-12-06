@@ -92,9 +92,9 @@ def rule_fields(texts):
         number = m.group(1)
         parts.append(f"{'EU CT' if number.count('-') == 3 else 'EudraCT'}: {number}")
         first_page, sources = page, sources + [m.group(0)]
-    m, page = _find(texts, r"\bIND(?:\s*(?:No\.?|Number|#))?\s*[:#]?\s*(\d{5,6})\b")
+    m, page = _find(texts, r"\bIND(?:\s*(?:No\.?|Number|#))?\s*[:#]?\s*(\d{5,6}|\d{2,3},\d{3})\b")
     if m:
-        parts.append(f"IND: {m.group(1)}")
+        parts.append(f"IND: {m.group(1).replace(',', '')}")
         first_page, sources = first_page or page, sources + [m.group(0)]
     if parts:
         out["other_ids"] = {"value": "; ".join(parts), "page": first_page,
