@@ -115,7 +115,7 @@ def llm_fields(texts, pages):
         f"protocol does not state a field, use value \"{NOT_STATED}\", page 0, empty "
         "source_text and confidence high. Use only the text below; do not guess.\n\n" + doc)
     text, spent = llm.call_json("strong", [{"type": "text", "text": prompt}], SCHEMA, max_tokens=6000)
-    return json.loads(text), spent
+    return llm.parse_json(text), spent
 
 
 # ---------- checking against the page ----------

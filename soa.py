@@ -52,7 +52,7 @@ def locate_soa_pages(pdf_bytes):
             "Flow Chart or similar. Exclude the table of contents and pages that only "
             "mention the schedule in prose. Return an empty list if there is none.")},
     ], schema, max_tokens=4000)
-    pages = sorted({p for p in json.loads(text)["pages"] if 1 <= p <= n_pages})
+    pages = sorted({p for p in llm.parse_json(text)["pages"] if 1 <= p <= n_pages})
     return pages[:MAX_SOA_PAGES], spent
 
 
@@ -109,7 +109,7 @@ def extract_soa(pdf_bytes, pages):
         "column appears. Copy what the table says; do not add assessments or visits that "
         "are not in it. Use an empty string when a field is not stated.")})
     text, spent = llm.call_json("strong", content, SOA_SCHEMA, max_tokens=64000, effort="medium")
-    return json.loads(text), spent
+    return llm.parse_json(text), spent
 
 
 # ---------- Step 3: answer questions from the JSON ----------

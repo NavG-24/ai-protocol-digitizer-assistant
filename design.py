@@ -180,7 +180,7 @@ def extract(pdf_bytes):
         "both give the same item, and do not list an item twice.\n\n" + doc)
     text, spent = llm.call_json("strong", [{"type": "text", "text": prompt}], SCHEMA,
                                 max_tokens=32000, effort="low")
-    found = json.loads(text)
+    found = llm.parse_json(text)
     for item in _items(found):
         item["verified"] = _check(item, texts)
     found["pages_read"] = pages
